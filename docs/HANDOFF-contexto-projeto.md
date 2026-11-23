@@ -29,9 +29,11 @@ Partes:
 npm install                      # também gera o client do Prisma
 npm run lint                     # API + web
 npm run typecheck                # shared + API + web
-npm test                         # API (92 testes, num Postgres temporário) + web (52 testes)
+npm test                         # API (92 testes, num Postgres temporário) + web (53 testes)
 npm run build                    # API (esbuild) + web (Vite)
 ```
+
+O GitHub roda os mesmos comandos a cada PR e a cada envio à `main` (`.github/workflows/testes.yml`).
 
 ### Rodar localmente
 
