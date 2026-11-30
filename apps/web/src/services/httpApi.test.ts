@@ -46,3 +46,11 @@ describe('httpApi', () => {
     expect((await api.listDocuments())[0]!.url).toBe('https://api.exemplo.org/api/documents/d1/file')
   })
 })
+
+describe('API no mesmo endereço do site (VITE_API_URL=/)', () => {
+  it('chama /api relativo, sem host', async () => {
+    const fetchMock = vi.fn<typeof fetch>(async () => new Response(JSON.stringify([]), { status: 200, headers: { 'Content-Type': 'application/json' } }))
+    await createHttpApi('/', fetchMock).listProducts()
+    expect(String(fetchMock.mock.calls[0]![0])).toBe('/api/products')
+  })
+})

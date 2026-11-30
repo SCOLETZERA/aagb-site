@@ -56,6 +56,8 @@ const envSchema = z
       .transform((v) => (v === 'false' || v === '0' ? false : Number(v)))
       .default(false),
     UPLOAD_DIR: z.string().default('./uploads'),
+    // Só na branch de teste: pasta do site gerado (apps/web/dist) para a API entregar no mesmo endereço.
+    WEB_DIST_DIR: z.string().min(1).optional(),
     PERSONAL_DATA_RETENTION_DAYS: z.coerce.number().int().min(30).max(3650).default(365),
     FORM_RATE_LIMIT_PER_MINUTE: z.coerce.number().int().min(1).default(5),
     LOGIN_RATE_LIMIT_PER_MINUTE: z.coerce.number().int().min(1).default(10),

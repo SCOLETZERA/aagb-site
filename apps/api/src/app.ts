@@ -4,6 +4,7 @@ import type { Config } from './config.js'
 import { errorHandler, notFoundHandler } from './lib/errors.js'
 import { registerAuth } from './plugins/auth.js'
 import { registerSecurity } from './plugins/security.js'
+import { registerSite } from './plugins/site.js'
 import { adminRoutes } from './routes/admin/index.js'
 import { documentFileRoutes } from './routes/documents.js'
 import { formRoutes } from './routes/forms.js'
@@ -63,6 +64,7 @@ export async function buildApp(config: Config, options: BuildOptions = {}): Prom
   await app.register(formRoutes, { prefix: '/api' })
   await app.register(documentFileRoutes, { prefix: '/api' })
   await app.register(adminRoutes, { prefix: '/api/admin' })
+  if (config.WEB_DIST_DIR) registerSite(app, config.WEB_DIST_DIR)
 
   return app
 }
