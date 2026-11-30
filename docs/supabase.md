@@ -43,14 +43,17 @@ Esses valores vão nas variáveis de ambiente do serviço que hospeda a API, **n
 ### 4. Criar as tabelas
 O ideal é o serviço de hospedagem rodar `npm run db:migrate -w apps/api` a cada publicação, antes de iniciar a API.
 
-Para rodar à mão, de um computador com o projeto, passe os endereços só para aquele comando, sem gravá-los no `.env`. No PowerShell:
+Para rodar à mão, use um computador com o projeto já configurado (com `apps/api/.env`), de preferência Windows com PowerShell. Abra um terminal **só para os passos 4 e 5** e informe os endereços nele, sem gravá-los no `.env`. O `Read-Host` evita que a senha fique no histórico do terminal:
 
 ```powershell
-$env:DATABASE_URL = "<Transaction pooler com os parâmetros>"
-$env:DIRECT_URL = "<Session pooler com os parâmetros>"
+$env:NODE_ENV = "production"
+$env:COOKIE_SECURE = "true"
+$env:DATABASE_URL = Read-Host "Transaction pooler com os parâmetros"
+$env:DIRECT_URL = Read-Host "Session pooler com os parâmetros"
 npm run db:migrate -w apps/api
-Remove-Item Env:DATABASE_URL, Env:DIRECT_URL
 ```
+
+**Não feche esse terminal ainda:** o passo 5 precisa dos mesmos endereços.
 
 O comando aplica as migrações de `apps/api/prisma/migrations`. Rodar de novo não repete nada.
 
@@ -59,10 +62,17 @@ O comando aplica as migrações de `apps/api/prisma/migrations`. Rodar de novo n
 Se a migração parar com "Use um esquema próprio" mesmo com `schema=aagb` no endereço, o pooler pode não ter repassado o esquema. Nesse caso, use em `DIRECT_URL` a "Direct connection" do Connect, com os mesmos parâmetros. Ela exige rede IPv6 ou o complemento IPv4 do Supabase.
 
 ### 5. Criar a primeira conta do painel
+**No mesmo terminal do passo 4:**
 
-```bash
+```powershell
 npm run user:create -w apps/api -- --email voce@exemplo.org --name "Seu Nome"
 ```
+
+Num terminal novo, sem os endereços, o comando usaria o `apps/api/.env` e criaria a conta no **banco local**, não no Supabase. Com `NODE_ENV=production`, ele também confere o esquema próprio e o `sslmode=require` antes de conectar.
+
+Se preferir rodar no servidor da API, depois do build: `node dist/create-user.js --email voce@exemplo.org --name "Seu Nome"`, na pasta `apps/api`.
+
+Ao terminar, **feche o terminal**: os endereços somem com ele.
 
 **Não rode `db:seed` em produção.** Ele grava os dados de exemplo, que não são dados reais da associação.
 

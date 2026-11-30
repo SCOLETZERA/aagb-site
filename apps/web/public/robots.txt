@@ -1,0 +1,4 @@
+# Buscadores podem ler o site; o painel fica de fora. O que protege o painel é o login, não este arquivo.
+# Depois de definir o domínio, acrescente: Sitemap: https://DOMINIO/sitemap.xml
+User-agent: *
+Disallow: /admin

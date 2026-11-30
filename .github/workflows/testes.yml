@@ -1,0 +1,40 @@
+name: Testes
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+# Só leitura do código: os testes não usam segredos nem escrevem no repositório.
+permissions:
+  contents: read
+
+# Um envio novo na mesma branch cancela a rodada anterior.
+concurrency:
+  group: testes-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      # Ações presas ao commit, para uma versão nova não entrar sem revisão.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+          cache: npm
+      # A mesma versão usada no desenvolvimento: bloqueia scripts de instalação fora de allowScripts.
+      - run: npm install -g npm@12.0.2
+      - run: npm ci
+      # O script de instalação do Postgres dos testes fica bloqueado. No Linux ele é necessário: só cria
+      # os links das bibliotecas dentro do próprio pacote.
+      - name: Preparar o Postgres dos testes
+        run: node node_modules/@embedded-postgres/linux-x64/scripts/hydrate-symlinks.js
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
