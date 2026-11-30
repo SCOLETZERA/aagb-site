@@ -10,8 +10,10 @@ import { ApiError } from '@/services/api'
 import { useAdminAuth } from '../AdminAuth'
 import { AdminHeader, useAdminResource } from '../ui'
 import styles from '../admin.module.css'
+import { documentMaxMb } from '../documentLimit'
 
-const MAX_BYTES = 10 * 1024 * 1024
+const MAX_MB = documentMaxMb(import.meta.env.VITE_DOCUMENT_MAX_MB)
+const MAX_BYTES = MAX_MB * 1024 * 1024
 const CATEGORY_OPTIONS = DOCUMENT_CATEGORIES.map((c) => ({ value: c.id, label: c.label }))
 const today = () => new Date().toISOString().slice(0, 10)
 
@@ -100,7 +102,7 @@ function UploadForm({ onUploaded }: { onUploaded(): void }) {
     const local: Record<string, string> = {}
     if (title.trim().length < 3) local.title = 'Informe o título.'
     if (!file) local.file = 'Escolha o arquivo PDF.'
-    else if (file.size > MAX_BYTES) local.file = 'O arquivo passa de 10 MB.'
+    else if (file.size > MAX_BYTES) local.file = `O arquivo passa de ${MAX_MB} MB.`
     else if (!file.name.toLowerCase().endsWith('.pdf')) local.file = 'O arquivo precisa ser um PDF.'
     setErrors(local)
     if (Object.keys(local).length || !file) return
@@ -138,7 +140,7 @@ function UploadForm({ onUploaded }: { onUploaded(): void }) {
         <SelectField label="Categoria" options={CATEGORY_OPTIONS} value={category} error={errors.category} onChange={(e) => setCategory(e.target.value)} />
         <TextField label="Data do documento" type="date" value={publishedAt} error={errors.publishedAt} onChange={(e) => setPublishedAt(e.target.value)} />
         <div className={styles.wide}>
-          <TextField ref={fileRef} label="Arquivo PDF (até 10 MB)" type="file" accept="application/pdf,.pdf" error={errors.file} />
+          <TextField ref={fileRef} label={`Arquivo PDF (até ${MAX_MB} MB)`} type="file" accept="application/pdf,.pdf" error={errors.file} />
         </div>
       </div>
       {formError && <FormError>{formError}</FormError>}
