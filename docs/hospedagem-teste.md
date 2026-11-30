@@ -2,6 +2,8 @@
 
 > **Só para testes.** Esta branch (`teste/hospedagem-unica`) faz a API entregar também o site, para testar tudo numa hospedagem gratuita **sem domínio próprio**. A publicação definitiva continua seguindo `docs/supabase.md`, com domínio.
 
+**Vai usar a Vercel?** Siga `docs/vercel.md`. Este guia é para serviços que rodam um servidor Node comum (como o Render).
+
 ## Por que existe
 O login do painel usa cookies que só voltam para o **mesmo site**. Endereços gratuitos de hospedagem (ex.: `algo.onrender.com` e `algo.vercel.app`) contam como sites diferentes, e o painel não entraria. Com a API entregando o site, tudo fica num endereço só e o login funciona.
 
