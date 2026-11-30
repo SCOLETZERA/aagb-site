@@ -1,8 +1,9 @@
+import { ADMIN_PERMISSIONS } from '@aagb/shared'
 import { Prisma } from '@prisma/client'
 import type { FastifyInstance } from 'fastify'
 import { z } from 'zod'
 import { AppError, notFound } from '../../lib/errors.js'
-import { adminOf, requireAdmin, requireRecentConfirmation } from '../../plugins/auth.js'
+import { adminOf, knownPermissions, requireAdmin, requireRecentConfirmation } from '../../plugins/auth.js'
 import { audit } from '../../services/audit.js'
 import { idParams } from '../public.js'
 
@@ -15,18 +16,23 @@ export const passwordSchema = z
 const email = z.email('E-mail inválido.').trim().toLowerCase().max(254)
 const name = z.string().trim().min(3, 'Informe o nome.').max(120)
 
-const createBody = z.object({ email, name, password: passwordSchema })
+/** Áreas do painel. Repetidas são ignoradas; a ordem gravada é sempre a de ADMIN_PERMISSIONS. */
+const permissions = z.array(z.enum(ADMIN_PERMISSIONS)).max(20).transform(knownPermissions)
+/** Conta nova sem escolha explícita: tudo, menos "Contas e auditoria". */
+const DEFAULT_PERMISSIONS = ADMIN_PERMISSIONS.filter((p) => p !== 'accounts')
+
+const createBody = z.object({ email, name, password: passwordSchema, permissions: permissions.default([...DEFAULT_PERMISSIONS]) })
 const updateBody = z
-  .object({ name: name.optional(), active: z.boolean().optional() })
+  .object({ name: name.optional(), active: z.boolean().optional(), permissions: permissions.optional() })
   .refine((v) => Object.keys(v).length > 0, 'Nada para alterar.')
 const passwordBody = z.object({ password: passwordSchema })
 
-const select = { id: true, email: true, name: true, active: true, createdAt: true } as const
+const select = { id: true, email: true, name: true, active: true, permissions: true, createdAt: true } as const
 
 /** Contas do painel. Criar, alterar e trocar senha exigem senha confirmada há pouco. */
 export async function userRoutes(app: FastifyInstance) {
   const db = app.prisma
-  app.addHook('preHandler', requireAdmin())
+  app.addHook('preHandler', requireAdmin('accounts'))
 
   app.get('/users', async () => db.user.findMany({ select, orderBy: { createdAt: 'asc' } }))
 
@@ -34,7 +40,7 @@ export async function userRoutes(app: FastifyInstance) {
     const input = createBody.parse(req.body)
     try {
       const user = await db.user.create({
-        data: { email: input.email, name: input.name, role: 'admin', passwordHash: await app.authService.hashPassword(input.password) },
+        data: { email: input.email, name: input.name, role: 'admin', permissions: input.permissions, passwordHash: await app.authService.hashPassword(input.password) },
         select,
       })
       await audit(db, adminOf(req).id, 'users.create', `user:${user.id}`)
@@ -54,6 +60,9 @@ export async function userRoutes(app: FastifyInstance) {
     // Evita que o painel fique sem ninguém capaz de administrar.
     if (id === me.id && input.active === false) {
       throw new AppError(409, 'Você não pode desativar a própria conta.')
+    }
+    if (id === me.id && input.permissions && !input.permissions.includes('accounts')) {
+      throw new AppError(409, 'Você não pode tirar de si mesmo a permissão "Contas e auditoria".')
     }
     const exists = await db.user.findUnique({ where: { id } })
     if (!exists) throw notFound('Usuário não encontrado.')

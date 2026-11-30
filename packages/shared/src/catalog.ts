@@ -22,3 +22,11 @@ export const ICON_NAMES = [
   'alert', 'instagram', 'pin', 'minus', 'plus',
 ] as const
 export type IconName = (typeof ICON_NAMES)[number]
+
+/**
+ * Áreas do painel que uma conta pode usar. Quem tem a área pode ver, criar, editar e excluir nela.
+ * `inbox`: pedidos, serviços e doações; `content`: conteúdo do site; `documents`: PDFs da Transparência;
+ * `accounts`: contas e auditoria.
+ */
+export const ADMIN_PERMISSIONS = ['inbox', 'content', 'documents', 'accounts'] as const
+export type AdminPermission = (typeof ADMIN_PERMISSIONS)[number]

@@ -1,6 +1,6 @@
 import type { FastifyInstance } from 'fastify'
 import { z } from 'zod'
-import { requireAdmin } from '../../plugins/auth.js'
+import { requireAdmin, requireArea } from '../../plugins/auth.js'
 
 const instant = z.string().datetime({ offset: true }).transform((v) => new Date(v))
 
@@ -17,12 +17,12 @@ const auditQuery = z.object({
   to: instant.optional(),
 })
 
-/** Auditoria e resumo do painel. */
+/** Auditoria (área "accounts") e resumo do painel (aberto a toda conta ativa). */
 export async function reportRoutes(app: FastifyInstance) {
   const db = app.prisma
   app.addHook('preHandler', requireAdmin())
 
-  app.get('/audit', async (req) => {
+  app.get('/audit', { preHandler: async (req) => requireArea(req, 'accounts') }, async (req) => {
     const { page, userId, what, target, from, to } = auditQuery.parse(req.query)
     return db.auditLog.findMany({
       where: {

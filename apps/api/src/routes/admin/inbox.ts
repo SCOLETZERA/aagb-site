@@ -23,7 +23,7 @@ const statusBody = z.object({ status: z.enum(INBOX_STATUSES, 'Status inválido.'
  */
 export async function inboxRoutes(app: FastifyInstance) {
   const db = app.prisma
-  app.addHook('preHandler', requireAdmin())
+  app.addHook('preHandler', requireAdmin('inbox'))
 
   const page = (query: unknown) => {
     const { status, page } = listQuery.parse(query)

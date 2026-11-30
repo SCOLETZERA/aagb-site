@@ -26,7 +26,7 @@ export async function adminDocumentRoutes(app: FastifyInstance) {
   await app.register(multipart, {
     limits: { fileSize: MAX_DOCUMENT_BYTES, files: 1, fields: 5, fieldSize: 1000, parts: 6, headerPairs: 50 },
   })
-  app.addHook('preHandler', requireAdmin())
+  app.addHook('preHandler', requireAdmin('documents'))
 
   app.post('/documents', async (req, reply) => {
     if (!req.isMultipart()) throw new AppError(415, 'Envie o documento como formulário com arquivo.')

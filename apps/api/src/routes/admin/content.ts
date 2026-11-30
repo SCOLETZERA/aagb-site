@@ -100,7 +100,7 @@ const toData = (input: Record<string, unknown>) =>
 /** CRUD do conteúdo público. Diretoria e administradores podem editar. */
 export async function contentRoutes(app: FastifyInstance) {
   const db = app.prisma
-  app.addHook('preHandler', requireAdmin())
+  app.addHook('preHandler', requireAdmin('content'))
 
   const resources: Record<Path, Resource<unknown>> = {
     news: resource(db.article, toArticle),

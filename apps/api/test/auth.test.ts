@@ -19,7 +19,7 @@ describe('login', () => {
     const user = await createUser(app)
     const res = await login(app, user.email.toUpperCase())
     expect(res.statusCode).toBe(200)
-    expect(res.json()).toEqual({ user: { id: user.id, email: user.email, name: user.name } })
+    expect(res.json()).toEqual({ user: { id: user.id, email: user.email, name: user.name, permissions: ['inbox', 'content', 'documents', 'accounts'] } })
     const access = res.cookies.find((c) => c.name === ACCESS_COOKIE)!
     const refreshCookie = res.cookies.find((c) => c.name === REFRESH_COOKIE)!
     expect(access).toMatchObject({ httpOnly: true, sameSite: 'Strict', path: '/api/admin' })

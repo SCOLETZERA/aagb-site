@@ -1,3 +1,4 @@
+import { ADMIN_PERMISSIONS, type AdminPermission } from '@aagb/shared'
 import { describe, expect, it } from 'vitest'
 import { ORIGIN, loggedIn, makeApp } from './helpers.js'
 
@@ -30,6 +31,18 @@ const PUBLIC_ROUTES = new Set([
   'POST /api/service-requests',
   'POST /api/donation-offers',
 ])
+
+/** Rotas do painel abertas a toda conta logada, sem área específica. */
+const ANY_AREA = new Set(['/api/admin/auth/me', '/api/admin/auth/confirm', '/api/admin/reports/summary'])
+
+/** Área exigida por cada rota do painel. Rota nova sem área conhecida faz o teste falhar, de propósito. */
+function areaOf(url: string): AdminPermission | undefined {
+  if (/^\/api\/admin\/(orders|service-requests|donation-offers)(\/|$)/.test(url)) return 'inbox'
+  if (url.startsWith('/api/admin/content/')) return 'content'
+  if (/^\/api\/admin\/documents(\/|$)/.test(url)) return 'documents'
+  if (/^\/api\/admin\/(users|audit)(\/|$)/.test(url)) return 'accounts'
+  return undefined
+}
 
 const routes: { method: string; url: string }[] = []
 const app = await makeApp({}, undefined, {
@@ -74,5 +87,33 @@ describe('rotas do painel', () => {
       if (res.statusCode !== 403 || res.json().code !== 'confirm_password') unguarded.push(`${method} ${url} -> ${res.statusCode}`)
     }
     expect(unguarded).toEqual([])
+  })
+
+  it('toda rota do painel tem uma área, e só quem tem a área entra nela', async () => {
+    const guarded = adminRoutes.filter((r) => !PUBLIC_ADMIN_ROUTES.has(r.url) && !ANY_AREA.has(r.url))
+    expect(guarded.filter((r) => !areaOf(r.url)).map((r) => `${r.method} ${r.url}`)).toEqual([])
+
+    const wrong: string[] = []
+    for (const only of [...ADMIN_PERMISSIONS, null]) {
+      const who = await loggedIn(app, only ? [only] : [])
+      for (const { method, url } of guarded) {
+        const res = await app.inject({
+          method: method as 'GET',
+          url: sample(url),
+          headers: { cookie: who.cookie, origin: ORIGIN },
+          ...(method === 'GET' ? {} : { payload: {} }),
+        })
+        const forbidden = res.statusCode === 403 && res.json().code === 'forbidden'
+        if (forbidden !== (areaOf(url) !== only)) wrong.push(`[${only ?? 'nenhuma'}] ${method} ${url} -> ${res.statusCode}`)
+      }
+    }
+    expect(wrong).toEqual([])
+  })
+
+  it('o resumo e a própria conta ficam abertos a toda conta ativa, mesmo sem nenhuma área', async () => {
+    const who = await loggedIn(app, [])
+    for (const url of ['/api/admin/auth/me', '/api/admin/reports/summary']) {
+      expect((await app.inject({ url, headers: { cookie: who.cookie } })).statusCode, url).toBe(200)
+    }
   })
 })

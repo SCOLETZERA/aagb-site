@@ -1,5 +1,6 @@
 import cookie from '@fastify/cookie'
 import jwt from '@fastify/jwt'
+import { ADMIN_PERMISSIONS, type AdminPermission } from '@aagb/shared'
 import type { FastifyInstance, FastifyReply, FastifyRequest } from 'fastify'
 import type { Config } from '../config.js'
 import { AppError } from '../lib/errors.js'
@@ -8,7 +9,15 @@ export interface AdminUser {
   id: string
   email: string
   name: string
+  /** Áreas do painel liberadas para a conta, relidas do banco a cada requisição. */
+  permissions: AdminPermission[]
 }
+
+/** Só as áreas conhecidas, na ordem de ADMIN_PERMISSIONS e sem repetição. */
+export const knownPermissions = (values: readonly string[]): AdminPermission[] =>
+  ADMIN_PERMISSIONS.filter((p) => values.includes(p))
+
+export const FORBIDDEN_AREA = 'Você não tem permissão para esta área.'
 
 declare module '@fastify/jwt' {
   interface FastifyJWT {
@@ -58,10 +67,11 @@ export function clearAuthCookies(reply: FastifyReply, config: Config) {
 }
 
 /**
- * Exige login. Toda conta ativa do painel é administradora. Usuário e sessão são relidos do banco
- * a cada requisição, então desativar alguém ou sair vale na hora, sem esperar o token expirar.
+ * Exige login e, se `area` for dada, que a conta tenha essa área do painel (senão, 403 `forbidden`).
+ * Usuário, permissões e sessão são relidos do banco a cada requisição: desativar alguém, tirar uma
+ * área ou sair vale na hora, sem esperar o token expirar. As permissões nunca vêm do token.
  */
-export function requireAdmin() {
+export function requireAdmin(area?: AdminPermission) {
   return async function (this: FastifyInstance, request: FastifyRequest) {
     try {
       await request.jwtVerify({ onlyCookie: true })
@@ -74,9 +84,15 @@ export function requireAdmin() {
       this.prisma.session.findFirst({ where: { userId: sub, familyId: fam, revokedAt: null, expiresAt: { gt: new Date() } } }),
     ])
     if (!user || !user.active || !session) throw new AppError(401, 'Sua sessão expirou. Entre de novo.')
-    request.admin = { id: user.id, email: user.email, name: user.name }
+    request.admin = { id: user.id, email: user.email, name: user.name, permissions: knownPermissions(user.permissions) }
     request.adminSession = { familyId: session.familyId }
+    if (area) requireArea(request, area)
   }
+}
+
+/** Para rotas de um grupo aberto a toda conta, mas que exigem uma área própria. Usar depois de `requireAdmin`. */
+export function requireArea(request: FastifyRequest, area: AdminPermission) {
+  if (!adminOf(request).permissions.includes(area)) throw new AppError(403, FORBIDDEN_AREA, 'forbidden')
 }
 
 /** Por quanto tempo a senha confirmada libera as ações sobre contas. */
