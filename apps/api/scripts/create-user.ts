@@ -7,6 +7,7 @@
 import 'dotenv/config'
 import { parseArgs } from 'node:util'
 import { createInterface } from 'node:readline'
+import { ADMIN_PERMISSIONS } from '@aagb/shared'
 import { PrismaClient } from '@prisma/client'
 import bcrypt from 'bcrypt'
 import { z } from 'zod'
@@ -43,8 +44,9 @@ const prisma = new PrismaClient({ datasourceUrl: config.DATABASE_URL })
 const passwordHash = await bcrypt.hash(password, config.BCRYPT_COST)
 const user = await prisma.user.upsert({
   where: { email: args.email },
-  create: { ...args, role: 'admin', passwordHash },
-  update: { name: args.name, role: 'admin', passwordHash, active: true, failedLogins: 0, lockedUntil: null },
+  // Conta criada pelo terminal pode tudo: é o caminho para recuperar o acesso ao painel.
+  create: { ...args, role: 'admin', permissions: [...ADMIN_PERMISSIONS], passwordHash },
+  update: { name: args.name, role: 'admin', permissions: [...ADMIN_PERMISSIONS], passwordHash, active: true, failedLogins: 0, lockedUntil: null },
 })
 // Senha nova encerra as sessões abertas.
 await prisma.session.updateMany({ where: { userId: user.id, revokedAt: null }, data: { revokedAt: new Date() } })

@@ -2,7 +2,7 @@ import type { User } from '@prisma/client'
 import type { FastifyInstance, FastifyReply } from 'fastify'
 import { z } from 'zod'
 import { AppError } from '../../lib/errors.js'
-import { REFRESH_COOKIE, adminOf, adminSessionOf, clearAuthCookies, requireAdmin, setAuthCookies } from '../../plugins/auth.js'
+import { REFRESH_COOKIE, adminOf, knownPermissions, adminSessionOf, clearAuthCookies, requireAdmin, setAuthCookies } from '../../plugins/auth.js'
 import { audit } from '../../services/audit.js'
 
 const loginBody = z.object({
@@ -12,7 +12,12 @@ const loginBody = z.object({
 
 const confirmBody = z.object({ password: z.string().min(1).max(200) })
 
-const publicUser = (u: Pick<User, 'id' | 'email' | 'name'>) => ({ id: u.id, email: u.email, name: u.name })
+const publicUser = (u: Pick<User, 'id' | 'email' | 'name' | 'permissions'>) => ({
+  id: u.id,
+  email: u.email,
+  name: u.name,
+  permissions: knownPermissions(u.permissions),
+})
 
 /** Login, renovação e saída do painel. */
 export async function adminAuthRoutes(app: FastifyInstance) {

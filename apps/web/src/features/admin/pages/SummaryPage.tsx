@@ -3,7 +3,7 @@ import { ResourceState } from '@/components/ui/States'
 import { formatMoney } from '@/lib/format'
 import { AdminHeader, useAdminResource } from '../ui'
 import { useAdminUser } from '../AdminAuth'
-import type { Summary } from '../types'
+import { can, type Summary } from '../types'
 import styles from '../admin.module.css'
 
 const countOf = (rows: { status: string; count: number }[], status: string) => rows.find((r) => r.status === status)?.count ?? 0
@@ -27,11 +27,18 @@ export function SummaryPage() {
       <AdminHeader title={`Olá, ${user.name.split(' ')[0]}`} description="O que chegou pelo site e ainda espera resposta." />
 
       <div className={styles.stats}>
-        {waiting.map((w) => (
-          <Link key={w.to} to={w.to} className={styles.stat}>
-            <strong>{w.count}</strong> <span>{w.label}</span>
-          </Link>
-        ))}
+        {waiting.map((w) =>
+          // Sem a área "Pedidos, serviços e doações", o número aparece, mas não leva a uma página bloqueada.
+          can(user, 'inbox') ? (
+            <Link key={w.to} to={w.to} className={styles.stat}>
+              <strong>{w.count}</strong> <span>{w.label}</span>
+            </Link>
+          ) : (
+            <div key={w.to} className={styles.stat}>
+              <strong>{w.count}</strong> <span>{w.label}</span>
+            </div>
+          ),
+        )}
         <div className={styles.stat}>
           <strong>{formatMoney(sold)}</strong> <span>Em pedidos não cancelados</span>
         </div>

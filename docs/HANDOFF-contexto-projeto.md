@@ -80,10 +80,13 @@ apps/web/src/
 - **Cookies:** `HttpOnly; SameSite=Strict`, com `Secure` obrigatório em produção. Consequência: **o front e a API precisam estar no mesmo site** (ex.: `aagb.org.br` e `api.aagb.org.br`).
 - **Front:** `adminClient.ts` faz **uma única renovação compartilhada** quando várias requisições recebem 401 ao mesmo tempo. Duas renovações paralelas seriam vistas como reuso e derrubariam a sessão; não remova isso.
 
-**Autorização** (mudou no PR #3, `feat/painel-unico-admin`)
-- **Existe um único papel.** Toda conta ativa do painel é administradora e acessa tudo: caixa de entrada, conteúdo, documentos, relatório, contas e auditoria. A separação entre `admin` e `diretoria`, que existia antes, foi removida a pedido do usuário.
-- A coluna `role` continua no banco, sempre gravada como `"admin"`, mas **não é consultada**. Contas antigas com `"diretoria"` entram como administradoras.
-- Login, `/me` e a lista de contas não devolvem papel. Ninguém desativa a própria conta.
+**Autorização** (permissões por área desde 30/11/2026, branch `feat/permissoes-painel`; antes, papel único do PR #3)
+- Cada conta tem `User.permissions`, uma lista de áreas (`ADMIN_PERMISSIONS` em `packages/shared/src/catalog.ts`): `inbox` (pedidos, serviços e doações), `content` (conteúdo do site), `documents` (PDFs) e `accounts` (contas e auditoria). Quem tem a área pode ver, criar, editar e excluir nela. O Resumo fica aberto a toda conta ativa.
+- `requireAdmin(area)` relê usuário, permissões e sessão do banco **a cada requisição** (nunca do token). Sem a área: 403 com `code: "forbidden"`. Mudar permissões vale na hora. A auditoria usa `requireArea(req, 'accounts')` na própria rota, porque o grupo de relatórios também tem o Resumo.
+- A migração `20261202000000_user_permissions` deu as quatro áreas às contas que já existiam; `user:create` e o seed também dão as quatro. Conta nova criada pelo painel nasce com as áreas marcadas no formulário (padrão: tudo menos `accounts`).
+- Ninguém tira de si mesmo `accounts` nem desativa a própria conta (409), para o painel não ficar sem quem administre.
+- A coluna `role` continua no banco, sempre `"admin"`, e **não é consultada**.
+- No front, `can(user, area)` só decide o que mostrar (menu, páginas com aviso "Sem permissão", links do Resumo). Quem protege é o servidor.
 - **Confirmação de senha** (17/11/2026, depois da revisão do papel único):
   - criar conta, alterar conta e trocar senha (`POST /users`, `PATCH /users/:id`, `PUT /users/:id/password`) exigem que a senha tenha sido confirmada **há no máximo 5 minutos naquele login**;
   - a confirmação é feita em `POST /api/admin/auth/confirm` e gravada em `Session.confirmedAt` de **todas** as linhas da família de sessões; a checagem lê a mais recente da família. Assim, ela sobrevive à renovação do token (inclusive se as duas coisas acontecerem ao mesmo tempo), mas outro login da mesma pessoa não aproveita a confirmação;
@@ -91,8 +94,7 @@ apps/web/src/
   - senha errada na confirmação conta para o mesmo bloqueio do login e responde 403, nunca 401 (com 401, o painel tentaria renovar a sessão e deslogaria a pessoa); cada tentativa errada ou bloqueada grava `auth.confirm-failed` na auditoria;
   - no painel, várias ações podem esperar a mesma confirmação; fechar a janela ou sair da tela cancela todas;
   - objetivo: uma sessão roubada, sozinha, não basta para trocar a senha dos outros nem criar uma conta própria.
-- Cada grupo de rotas é registrado com `app.register` próprio e coloca `requireAdmin()` como hook do grupo. O teste `test/admin-routes.test.ts` percorre **todas** as rotas registradas e falha se: alguma rota sob `/api/admin`, fora login/refresh/logout, responder sem login; aparecer rota fora de `/api/admin` que não esteja no inventário de rotas públicas (`PUBLIC_ROUTES`); ou alguma escrita em `/api/admin/users` não exigir senha confirmada. Rota pública nova exige incluir no inventário, de propósito. **Não use `fastify-plugin` nesses grupos**: isso vazaria o hook para outros grupos. Rotas sem login no prefixo `/api/admin`: só `auth/login`, `auth/refresh` e `auth/logout`.
-- Se a próxima tarefa reintroduzir papéis ou permissões finas, siga o padrão anterior: checagem no servidor em cada grupo de rotas, papel relido do banco (nunca do token) e testes de 403 por papel.
+- Cada grupo de rotas é registrado com `app.register` próprio e coloca `requireAdmin('<área>')` como hook do grupo. O teste `test/admin-routes.test.ts` percorre **todas** as rotas registradas e falha se: alguma rota sob `/api/admin`, fora login/refresh/logout, responder sem login; alguma rota do painel não tiver área conhecida (`areaOf`) ou deixar entrar quem não tem a área; aparecer rota fora de `/api/admin` que não esteja no inventário de rotas públicas (`PUBLIC_ROUTES`); ou alguma escrita em `/api/admin/users` não exigir senha confirmada. Rota nova exige classificá-la no teste, de propósito. **Não use `fastify-plugin` nesses grupos**: isso vazaria o hook para outros grupos. Rotas sem login no prefixo `/api/admin`: só `auth/login`, `auth/refresh` e `auth/logout`.
 
 **CSRF e rede** (`plugins/security.ts`)
 - Todo POST/PUT/PATCH/DELETE em `/api/admin/` exige `Origin` dentro de `CORS_ORIGINS`.
@@ -173,7 +175,7 @@ Também existe `/security-review`, que precisa do remoto `origin`.
   - disco persistente para `UPLOAD_DIR`, com backup;
   - conteúdo real no lugar dos dados de exemplo.
 - **Decisões do usuário (não mudar sem perguntar):**
-  - painel com um único papel: toda conta é administradora;
+  - permissões por área (substituiu o papel único em 30/11/2026); quem cria a conta escolhe as áreas;
   - avisos de pedido só pelo painel;
   - pedidos pelo WhatsApp ficam fora do painel (o botão só aparece com `VITE_WHATSAPP_NUMBER`);
   - contato para pedidos sobre dados: Instagram e sede;

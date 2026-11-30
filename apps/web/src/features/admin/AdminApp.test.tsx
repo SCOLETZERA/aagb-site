@@ -9,7 +9,7 @@ import type { AdminUser } from './types'
 const json = (status: number, body?: unknown) =>
   new Response(body === undefined ? null : JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json' } })
 
-const board: AdminUser = { id: 'u1', email: 'ana@aagb.test', name: 'Ana Souza' }
+const board: AdminUser = { id: 'u1', email: 'ana@aagb.test', name: 'Ana Souza', permissions: ['inbox', 'content', 'documents', 'accounts'] }
 const summary = {
   orders: [{ status: 'novo', count: 3, totalCents: 5400 }],
   serviceRequests: [{ status: 'novo', count: 1 }],

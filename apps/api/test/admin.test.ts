@@ -1,6 +1,6 @@
 import { beforeAll, describe, expect, it } from 'vitest'
 import { anonymizeExpired, purgeOldSessions, REMOVED } from '../src/services/retention.js'
-import { ORIGIN, confirm, loggedIn, makeApp } from './helpers.js'
+import { ORIGIN, confirm, createUser, loggedIn, login, makeApp } from './helpers.js'
 
 const app = await makeApp()
 const admin = await loggedIn(app)
@@ -282,6 +282,64 @@ describe('contas e relatórios', () => {
     expect((await asAdmin('POST', '/api/admin/users', payload)).statusCode).toBe(409)
     expect((await asAdmin('POST', '/api/admin/users', { ...payload, email: 'x@aagb.test', password: 'curta' })).statusCode).toBe(400)
     expect((await app.inject({ method: 'POST', url: '/api/admin/users', headers: { origin: ORIGIN }, payload: { ...payload, email: 'y@aagb.test' } })).statusCode).toBe(401)
+  })
+
+  describe('permissões por área', () => {
+    const newAccount = (extra: object = {}) => ({
+      email: `perm-${Math.random().toString(36).slice(2)}@aagb.test`,
+      name: 'Pessoa Permissões',
+      password: 'senha-bem-comprida',
+      ...extra,
+    })
+
+    it('cria a conta com as áreas escolhidas, e sem escolha fica tudo menos contas', async () => {
+      const chosen = await asAdmin('POST', '/api/admin/users', newAccount({ permissions: ['content', 'content', 'documents'] }))
+      expect(chosen.statusCode).toBe(201)
+      expect(chosen.json().permissions).toEqual(['content', 'documents'])
+
+      const standard = await asAdmin('POST', '/api/admin/users', newAccount())
+      expect(standard.json().permissions).toEqual(['inbox', 'content', 'documents'])
+
+      const list = (await asAdmin('GET', '/api/admin/users')).json() as { id: string; permissions: string[] }[]
+      expect(list.find((a) => a.id === chosen.json().id)?.permissions).toEqual(['content', 'documents'])
+    })
+
+    it('recusa área desconhecida', async () => {
+      expect((await asAdmin('POST', '/api/admin/users', newAccount({ permissions: ['tudo'] }))).statusCode).toBe(400)
+      const target = await loggedIn(app)
+      expect((await asAdmin('PATCH', `/api/admin/users/${target.user.id}`, { permissions: ['admin'] })).statusCode).toBe(400)
+      expect((await asAdmin('PATCH', `/api/admin/users/${target.user.id}`, { permissions: 'inbox' })).statusCode).toBe(400)
+    })
+
+    it('mudar as permissões vale na hora, sem a pessoa sair', async () => {
+      const target = await loggedIn(app)
+      const ordersAs = () => app.inject({ url: '/api/admin/orders', headers: { cookie: target.cookie } })
+      expect((await ordersAs()).statusCode).toBe(200)
+
+      const res = await asAdmin('PATCH', `/api/admin/users/${target.user.id}`, { permissions: ['content'] })
+      expect(res.statusCode).toBe(200)
+      expect(res.json().permissions).toEqual(['content'])
+
+      const denied = await ordersAs()
+      expect(denied.statusCode).toBe(403)
+      expect(denied.json()).toMatchObject({ code: 'forbidden', message: 'Você não tem permissão para esta área.' })
+      const me = await app.inject({ url: '/api/admin/auth/me', headers: { cookie: target.cookie } })
+      expect(me.json().user.permissions).toEqual(['content'])
+      expect(await auditActions()).toContain('users.update')
+    })
+
+    it('ninguém tira de si mesmo "Contas e auditoria"', async () => {
+      const res = await asAdmin('PATCH', `/api/admin/users/${admin.user.id}`, { permissions: ['inbox'] })
+      expect(res.statusCode).toBe(409)
+      expect(res.json().message).toMatch(/Contas e auditoria/)
+      expect((await app.prisma.user.findUniqueOrThrow({ where: { id: admin.user.id } })).permissions).toContain('accounts')
+    })
+
+    it('o login devolve as áreas da conta', async () => {
+      const user = await createUser(app, undefined, ['documents'])
+      const res = await login(app, user.email)
+      expect(res.json().user.permissions).toEqual(['documents'])
+    })
   })
 
   it('ninguém desativa a própria conta', async () => {

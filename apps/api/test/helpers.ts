@@ -1,4 +1,5 @@
 import { createHmac, randomUUID } from 'node:crypto'
+import { ADMIN_PERMISSIONS, type AdminPermission } from '@aagb/shared'
 import path from 'node:path'
 import type { FastifyInstance, LightMyRequestResponse } from 'fastify'
 import { PrismaClient } from '@prisma/client'
@@ -68,9 +69,14 @@ export async function makeApp(env: Record<string, string> = {}, before?: (app: F
   return app
 }
 
-export async function createUser(app: FastifyInstance, email = `pessoa-${randomUUID()}@aagb.test`) {
+/** Conta de teste. Por padrão com todas as áreas do painel. */
+export async function createUser(
+  app: FastifyInstance,
+  email = `pessoa-${randomUUID()}@aagb.test`,
+  permissions: readonly AdminPermission[] = ADMIN_PERMISSIONS,
+) {
   return app.prisma.user.create({
-    data: { email, name: 'Pessoa de teste', role: 'admin', passwordHash: await app.authService.hashPassword(PASSWORD) },
+    data: { email, name: 'Pessoa de teste', role: 'admin', permissions: [...permissions], passwordHash: await app.authService.hashPassword(PASSWORD) },
   })
 }
 
@@ -84,8 +90,8 @@ export async function login(app: FastifyInstance, email: string, password = PASS
 }
 
 /** Usuário logado: devolve o cabeçalho Cookie pronto. */
-export async function loggedIn(app: FastifyInstance) {
-  const user = await createUser(app)
+export async function loggedIn(app: FastifyInstance, permissions: readonly AdminPermission[] = ADMIN_PERMISSIONS) {
+  const user = await createUser(app, undefined, permissions)
   const res = await login(app, user.email)
   if (res.statusCode !== 200) throw new Error(`login falhou: ${res.body}`)
   return { user, cookie: cookieHeader(res) }

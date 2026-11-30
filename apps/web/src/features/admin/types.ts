@@ -1,10 +1,25 @@
+import { ADMIN_PERMISSIONS, type AdminPermission } from '@aagb/shared'
+
 /** Formatos devolvidos pelas rotas do painel (`/api/admin`). Datas completas vêm em ISO 8601. */
 
 export interface AdminUser {
   id: string
   email: string
   name: string
+  /** Áreas do painel liberadas. O servidor confere de novo a cada ação; aqui só decide o que mostrar. */
+  permissions: AdminPermission[]
 }
+
+export { ADMIN_PERMISSIONS, type AdminPermission }
+
+export const PERMISSION_LABEL: Record<AdminPermission, string> = {
+  inbox: 'Pedidos, serviços e doações',
+  content: 'Conteúdo do site',
+  documents: 'Documentos',
+  accounts: 'Contas e auditoria',
+}
+
+export const can = (user: Pick<AdminUser, 'permissions'>, area: AdminPermission) => (user.permissions ?? []).includes(area)
 
 export const INBOX_STATUSES = ['novo', 'em-andamento', 'concluido', 'cancelado'] as const
 export type InboxStatus = (typeof INBOX_STATUSES)[number]

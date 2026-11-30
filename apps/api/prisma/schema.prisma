@@ -201,6 +201,8 @@ model User {
   name         String
   passwordHash String
   role         String // sempre "admin": o papel não é mais consultado (contas antigas podem ter "diretoria")
+  /// Áreas do painel que a conta pode usar (ADMIN_PERMISSIONS em packages/shared).
+  permissions  String[]   @default([])
   active       Boolean    @default(true)
   failedLogins Int        @default(0)
   lockedUntil  DateTime?
