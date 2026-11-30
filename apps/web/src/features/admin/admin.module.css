@@ -32,6 +32,8 @@
 .brand img {
   width: 2.4rem;
   height: 2.4rem;
+  /* A logo é mais larga que alta (300 × 216): encaixa no círculo sem deformar, como no topo do site. */
+  object-fit: contain;
   border-radius: 50%;
   background: #fff;
 }
@@ -491,6 +493,7 @@ dialog.editor {
 .loginBox img {
   width: 4rem;
   height: 4rem;
+  object-fit: contain;
   margin-bottom: var(--space-4);
   border-radius: 50%;
   background: #fff;
