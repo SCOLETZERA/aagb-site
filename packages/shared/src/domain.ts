@@ -24,6 +24,9 @@ export interface Project {
   summary: string
   body: string[]
   icon: IconName
+  /** Caminho ou URL da imagem (opcional). */
+  image?: string
+  imageAlt?: string
 }
 
 export interface Partner {
@@ -46,6 +49,9 @@ export interface Product {
   description: string
   stock: number
   icon: IconName
+  /** Caminho ou URL da foto do produto (opcional). */
+  image?: string
+  imageAlt?: string
 }
 
 export interface ServiceOffer {

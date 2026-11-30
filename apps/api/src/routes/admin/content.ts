@@ -37,7 +37,15 @@ const schemas = {
     image: imagePath.nullable().default(null),
     imageAlt: text(300).nullable().default(null),
   }),
-  projects: z.object({ title: text(200), status: z.enum(PROJECT_STATUSES), summary: text(400), body: paragraphs, icon }),
+  projects: z.object({
+    title: text(200),
+    status: z.enum(PROJECT_STATUSES),
+    summary: text(400),
+    body: paragraphs,
+    icon,
+    image: imagePath.nullable().default(null),
+    imageAlt: text(300).nullable().default(null),
+  }),
   partners: z.object({ name: text(200), kind: text(100), summary: text(400), body: paragraphs, icon }),
   products: z.object({
     name: text(120),
@@ -48,6 +56,8 @@ const schemas = {
     description: text(1000),
     stock: count,
     icon,
+    image: imagePath.nullable().default(null),
+    imageAlt: text(300).nullable().default(null),
     active: z.boolean().default(true),
   }),
   services: z.object({

@@ -8,6 +8,7 @@ import { registerSite } from './plugins/site.js'
 import { adminRoutes } from './routes/admin/index.js'
 import { cronRoutes } from './routes/cron.js'
 import { documentFileRoutes } from './routes/documents.js'
+import { imageRoutes } from './routes/images.js'
 import { formRoutes } from './routes/forms.js'
 import { publicRoutes } from './routes/public.js'
 import { createAuthService, type AuthService } from './services/auth.js'
@@ -67,6 +68,7 @@ export async function buildApp(config: Config, options: BuildOptions = {}): Prom
   await app.register(publicRoutes, { prefix: '/api' })
   await app.register(formRoutes, { prefix: '/api' })
   await app.register(documentFileRoutes, { prefix: '/api' })
+  await app.register(imageRoutes, { prefix: '/api' })
   await app.register(adminRoutes, { prefix: '/api/admin' })
   if (config.CRON_SECRET) await app.register(cronRoutes, { prefix: '/api', secret: config.CRON_SECRET })
   if (config.WEB_DIST_DIR) registerSite(app, config.WEB_DIST_DIR)

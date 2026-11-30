@@ -1,6 +1,7 @@
 import { createHash, timingSafeEqual } from 'node:crypto'
 import type { FastifyInstance } from 'fastify'
 import { AppError } from '../lib/errors.js'
+import { purgeUnusedImages } from '../services/images.js'
 import { anonymizeExpired, purgeOldSessions } from '../services/retention.js'
 
 const digest = (value: string) => createHash('sha256').update(value).digest()
@@ -20,7 +21,8 @@ export async function cronRoutes(app: FastifyInstance, options: { secret: string
     }
     const anonymized = await anonymizeExpired(app.prisma, app.config.PERSONAL_DATA_RETENTION_DAYS)
     const sessionsRemoved = await purgeOldSessions(app.prisma)
-    request.log.info({ anonymized, sessionsRemoved }, 'retenção de dados pessoais aplicada (agendador)')
-    return reply.header('cache-control', 'no-store').send({ anonymized, sessionsRemoved })
+    const imagesRemoved = await purgeUnusedImages(app.prisma)
+    request.log.info({ anonymized, sessionsRemoved, imagesRemoved }, 'retenção de dados pessoais aplicada (agendador)')
+    return reply.header('cache-control', 'no-store').send({ anonymized, sessionsRemoved, imagesRemoved })
   })
 }

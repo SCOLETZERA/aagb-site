@@ -39,6 +39,8 @@ model Project {
   summary   String
   body      String // JSON: string[]
   icon      String
+  image     String?
+  imageAlt  String?
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
 }
@@ -64,6 +66,8 @@ model Product {
   description String
   stock       Int
   icon        String
+  image       String?
+  imageAlt    String?
   active      Boolean     @default(true)
   /// Produto excluído que já teve pedido: some do painel e da vitrine, mas continua no banco para os pedidos antigos.
   /// Produto sem pedidos é apagado de verdade.
@@ -120,6 +124,16 @@ model TransparencyDocument {
 }
 
 /// Conteúdo dos PDFs quando DOCUMENT_STORAGE=database (hospedagem sem disco, como a Vercel).
+/// Imagens enviadas pelo painel (notícias, projetos e produtos), servidas em /api/images/:id.
+/// Ficam no banco para funcionar em hospedagem sem disco. Sem uso há mais de um dia, a limpeza diária apaga.
+model ContentImage {
+  id        String   @id
+  mime      String
+  data      Bytes
+  sizeBytes Int
+  createdAt DateTime @default(now())
+}
+
 model DocumentFile {
   storedName String   @id
   data       Bytes

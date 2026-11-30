@@ -36,6 +36,8 @@ export const toProject = (p: Db.Project): Project => ({
   summary: p.summary,
   body: list(p.body),
   icon: p.icon as IconName,
+  ...(p.image ? { image: p.image } : {}),
+  ...(p.imageAlt ? { imageAlt: p.imageAlt } : {}),
 })
 
 export const toPartner = (p: Db.Partner): Partner => ({
@@ -57,6 +59,8 @@ export const toProduct = (p: Db.Product): Product => ({
   description: p.description,
   stock: p.stock,
   icon: p.icon as IconName,
+  ...(p.image ? { image: p.image } : {}),
+  ...(p.imageAlt ? { imageAlt: p.imageAlt } : {}),
 })
 
 export const toService = (s: Db.ServiceOffer): ServiceOffer => ({

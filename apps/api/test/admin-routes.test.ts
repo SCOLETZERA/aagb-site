@@ -26,6 +26,7 @@ const PUBLIC_ROUTES = new Set([
   'GET /api/donations',
   'GET /api/documents',
   'GET /api/documents/:id/file',
+  'GET /api/images/:id',
   // Formulários públicos (validados e com limite por IP).
   'POST /api/orders',
   'POST /api/service-requests',
@@ -39,6 +40,7 @@ const ANY_AREA = new Set(['/api/admin/auth/me', '/api/admin/auth/confirm', '/api
 function areaOf(url: string): AdminPermission | undefined {
   if (/^\/api\/admin\/(orders|service-requests|donation-offers)(\/|$)/.test(url)) return 'inbox'
   if (url.startsWith('/api/admin/content/')) return 'content'
+  if (/^\/api\/admin\/images(\/|$)/.test(url)) return 'content'
   if (/^\/api\/admin\/documents(\/|$)/.test(url)) return 'documents'
   if (/^\/api\/admin\/(users|audit)(\/|$)/.test(url)) return 'accounts'
   return undefined
