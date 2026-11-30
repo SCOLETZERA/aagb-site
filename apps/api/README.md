@@ -11,7 +11,7 @@ cp apps/api/.env.example apps/api/.env       # preencha JWT_SECRET
 npm run db:local -w apps/api                 # Postgres local; deixe aberto e use outro terminal
 npm run db:migrate -w apps/api               # cria as tabelas (aplica prisma/migrations)
 npm run db:seed -w apps/api                  # dados de exemplo (não são dados reais); com SEED_ADMIN_* no .env, cria uma conta de teste do painel
-npm run user:create -w apps/api -- --email voce@exemplo.org --name "Seu Nome"
+npm run user:create -w apps/api -- --email voce@exemplo.org --name "Seu Nome"   # no PowerShell: npm.cmd em vez de npm
 npm run dev:api                              # http://localhost:3333
 ```
 
