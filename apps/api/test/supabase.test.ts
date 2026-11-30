@@ -44,7 +44,7 @@ describe('proteção para o Supabase', () => {
     const rows = await prisma.$queryRawUnsafe<{ tablename: string; rowsecurity: boolean }[]>(
       `SELECT tablename, rowsecurity FROM pg_tables WHERE schemaname = 'aagb' AND tablename NOT IN ('_prisma_migrations', 'TabelaNova')`,
     )
-    expect(rows.length).toBe(15)
+    expect(rows.length).toBe(16)
     expect(rows.filter((r) => !r.rowsecurity).map((r) => r.tablename)).toEqual([])
   })
 

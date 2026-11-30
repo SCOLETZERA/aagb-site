@@ -58,6 +58,10 @@ const envSchema = z
     UPLOAD_DIR: z.string().default('./uploads'),
     // Só na branch de teste: pasta do site gerado (apps/web/dist) para a API entregar no mesmo endereço.
     WEB_DIST_DIR: z.string().min(1).optional(),
+    // Só na branch de teste (Vercel): "database" guarda os PDFs no banco, porque a Vercel não tem disco gravável.
+    DOCUMENT_STORAGE: z.enum(['disk', 'database']).default('disk'),
+    // Só na branch de teste (Vercel): segredo que o agendador envia para rodar a limpeza da LGPD.
+    CRON_SECRET: z.string().min(32, 'CRON_SECRET precisa ter pelo menos 32 caracteres.').optional(),
     PERSONAL_DATA_RETENTION_DAYS: z.coerce.number().int().min(30).max(3650).default(365),
     FORM_RATE_LIMIT_PER_MINUTE: z.coerce.number().int().min(1).default(5),
     LOGIN_RATE_LIMIT_PER_MINUTE: z.coerce.number().int().min(1).default(10),

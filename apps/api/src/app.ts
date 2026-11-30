@@ -6,11 +6,12 @@ import { registerAuth } from './plugins/auth.js'
 import { registerSecurity } from './plugins/security.js'
 import { registerSite } from './plugins/site.js'
 import { adminRoutes } from './routes/admin/index.js'
+import { cronRoutes } from './routes/cron.js'
 import { documentFileRoutes } from './routes/documents.js'
 import { formRoutes } from './routes/forms.js'
 import { publicRoutes } from './routes/public.js'
 import { createAuthService, type AuthService } from './services/auth.js'
-import { createDocumentStore, type DocumentStore } from './services/documents.js'
+import { createDatabaseDocumentStore, createDocumentStore, type DocumentStore } from './services/documents.js'
 
 declare module 'fastify' {
   interface FastifyInstance {
@@ -50,7 +51,10 @@ export async function buildApp(config: Config, options: BuildOptions = {}): Prom
   app.decorate('prisma', prisma)
   app.decorate('config', config)
   app.decorate('authService', createAuthService(prisma, config.BCRYPT_COST))
-  app.decorate('documents', createDocumentStore(config.UPLOAD_DIR))
+  app.decorate(
+    'documents',
+    config.DOCUMENT_STORAGE === 'database' ? createDatabaseDocumentStore(prisma) : createDocumentStore(config.UPLOAD_DIR),
+  )
   app.addHook('onClose', async () => prisma.$disconnect())
 
   app.setErrorHandler(errorHandler)
@@ -64,6 +68,7 @@ export async function buildApp(config: Config, options: BuildOptions = {}): Prom
   await app.register(formRoutes, { prefix: '/api' })
   await app.register(documentFileRoutes, { prefix: '/api' })
   await app.register(adminRoutes, { prefix: '/api/admin' })
+  if (config.CRON_SECRET) await app.register(cronRoutes, { prefix: '/api', secret: config.CRON_SECRET })
   if (config.WEB_DIST_DIR) registerSite(app, config.WEB_DIST_DIR)
 
   return app

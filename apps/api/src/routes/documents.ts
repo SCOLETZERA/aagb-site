@@ -1,4 +1,3 @@
-import { createReadStream } from 'node:fs'
 import type { FastifyInstance } from 'fastify'
 import { notFound } from '../lib/errors.js'
 import { contentDisposition } from '../services/documents.js'
@@ -14,6 +13,6 @@ export async function documentFileRoutes(app: FastifyInstance) {
       .header('Content-Disposition', contentDisposition(doc.title))
       .header('Content-Length', doc.sizeBytes)
       .header('Cache-Control', 'public, max-age=3600')
-      .send(createReadStream(app.documents.fullPath(doc.storedName)))
+      .send(await app.documents.read(doc.storedName))
   })
 }

@@ -117,6 +117,13 @@ model TransparencyDocument {
   createdAt   DateTime @default(now())
 }
 
+/// Conteúdo dos PDFs quando DOCUMENT_STORAGE=database (hospedagem sem disco, como a Vercel).
+model DocumentFile {
+  storedName String   @id
+  data       Bytes
+  createdAt  DateTime @default(now())
+}
+
 // ---------- Entradas dos formulários públicos (contêm dados pessoais) ----------
 
 model Order {

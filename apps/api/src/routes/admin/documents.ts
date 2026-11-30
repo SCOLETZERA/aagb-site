@@ -7,7 +7,7 @@ import { AppError, notFound } from '../../lib/errors.js'
 import { toDocument } from '../../lib/mappers.js'
 import { adminOf, requireAdmin } from '../../plugins/auth.js'
 import { audit } from '../../services/audit.js'
-import { MAX_DOCUMENT_BYTES, isPdf } from '../../services/documents.js'
+import { isPdf } from '../../services/documents.js'
 import { idParams } from '../public.js'
 import { isoDate } from './content.js'
 
@@ -19,12 +19,12 @@ const fieldsSchema = z.object({
 
 /**
  * Documentos da Transparência. Envio em multipart/form-data com os campos
- * `title`, `category` e `publishedAt` ANTES do campo `file` (um PDF de até 10 MB).
+ * `title`, `category` e `publishedAt` ANTES do campo `file` (um PDF de até 10 MB; 4 MB com os PDFs no banco).
  */
 export async function adminDocumentRoutes(app: FastifyInstance) {
   const db = app.prisma
   await app.register(multipart, {
-    limits: { fileSize: MAX_DOCUMENT_BYTES, files: 1, fields: 5, fieldSize: 1000, parts: 6, headerPairs: 50 },
+    limits: { fileSize: app.documents.maxBytes, files: 1, fields: 5, fieldSize: 1000, parts: 6, headerPairs: 50 },
   })
   app.addHook('preHandler', requireAdmin())
 
