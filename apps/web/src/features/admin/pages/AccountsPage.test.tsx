@@ -8,16 +8,16 @@ import type { AdminUser } from '../types'
 const json = (status: number, body?: unknown) =>
   new Response(body === undefined ? null : JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json' } })
 
-const me: AdminUser = { id: 'u1', email: 'ana@aagb.test', name: 'Ana Souza' }
+const me: AdminUser = { id: 'u1', email: 'ana@aagb.test', name: 'Ana Souza', permissions: ['inbox', 'content', 'documents', 'accounts'] }
 const CONFIRM_REQUIRED = { message: 'Confirme sua senha para continuar.', code: 'confirm_password' }
 
 /** API falsa: as ações sobre contas pedem confirmação até `/admin/auth/confirm` receber a senha certa. */
 function fakeApi() {
   let confirmed = false
   const accounts = [
-    { id: 'u1', email: 'ana@aagb.test', name: 'Ana Souza', active: true, createdAt: '2026-11-01T12:00:00.000Z' },
-    { id: 'u2', email: 'joao@aagb.test', name: 'João Lima', active: true, createdAt: '2026-11-02T12:00:00.000Z' },
-    { id: 'u3', email: 'rita@aagb.test', name: 'Rita Alves', active: true, createdAt: '2026-11-03T12:00:00.000Z' },
+    { id: 'u1', email: 'ana@aagb.test', name: 'Ana Souza', active: true, permissions: ['inbox', 'content', 'documents', 'accounts'], createdAt: '2026-11-01T12:00:00.000Z' },
+    { id: 'u2', email: 'joao@aagb.test', name: 'João Lima', active: true, permissions: ['inbox', 'content', 'documents', 'accounts'], createdAt: '2026-11-02T12:00:00.000Z' },
+    { id: 'u3', email: 'rita@aagb.test', name: 'Rita Alves', active: true, permissions: ['inbox', 'content', 'documents', 'accounts'], createdAt: '2026-11-03T12:00:00.000Z' },
   ]
   const fetchMock = vi.fn<typeof fetch>(async (input, init) => {
     const url = String(input).replace('http://api.test/api', '')
@@ -31,6 +31,13 @@ function fakeApi() {
       return json(204)
     }
     if (url === '/admin/users' && method === 'GET') return json(200, accounts)
+    if (url === '/admin/users' && method === 'POST') {
+      if (!confirmed) return json(403, CONFIRM_REQUIRED)
+      const body = JSON.parse(String(init!.body)) as { name: string; email: string; permissions: string[] }
+      const account = { id: `u${accounts.length + 1}`, active: true, createdAt: '2026-11-30T12:00:00.000Z', ...body }
+      accounts.push(account as (typeof accounts)[number])
+      return json(201, account)
+    }
     const patch = url.match(/^\/admin\/users\/(\w+)$/)
     if (patch && method === 'PATCH') {
       if (!confirmed) return json(403, CONFIRM_REQUIRED)
@@ -173,5 +180,69 @@ describe('contas: confirmação de senha', () => {
     await confirmDialog()
     await user.click(screen.getByRole('link', { name: 'Resumo', hidden: true }))
     expect(await screen.findByText('Confirme sua senha para continuar.')).toBeInTheDocument()
+  })
+})
+
+describe('contas: permissões por área', () => {
+  /** Corpo JSON do último pedido com esse método e endereço. */
+  const lastBody = (fetchMock: ReturnType<typeof fakeApi>, path: string, method: string) =>
+    JSON.parse(String(fetchMock.mock.calls.filter(([input, init]) => String(input).endsWith(path) && init?.method === method).at(-1)![1]!.body))
+
+  async function confirmWithPassword(user: ReturnType<typeof userEvent.setup>) {
+    const dialog = await confirmDialog()
+    await user.type(within(dialog).getByLabelText('Sua senha'), 'senha-certa-123')
+    await user.click(within(dialog).getByRole('button', { name: 'Confirmar' }))
+  }
+
+  it('conta nova: as caixinhas começam com tudo menos "Contas e auditoria" e vão junto ao criar', async () => {
+    const user = userEvent.setup()
+    const fetchMock = fakeApi()
+    renderAccounts()
+    await user.click(await screen.findByRole('button', { name: 'Nova conta' }, { timeout: 3000 }))
+    const form = await screen.findByRole('dialog', { name: 'Nova conta' })
+
+    expect(within(form).getByRole('checkbox', { name: 'Pedidos, serviços e doações' })).toBeChecked()
+    expect(within(form).getByRole('checkbox', { name: 'Conteúdo do site' })).toBeChecked()
+    expect(within(form).getByRole('checkbox', { name: 'Documentos' })).toBeChecked()
+    expect(within(form).getByRole('checkbox', { name: 'Contas e auditoria' })).not.toBeChecked()
+
+    await user.type(within(form).getByLabelText('Nome'), 'Maria Clara')
+    await user.type(within(form).getByLabelText('E-mail'), 'maria@aagb.test')
+    await user.type(within(form).getByLabelText('Senha inicial'), 'senha-bem-comprida')
+    await user.click(within(form).getByRole('checkbox', { name: 'Documentos' }))
+    await user.click(within(form).getByRole('button', { name: 'Criar conta' }))
+    await confirmWithPassword(user)
+
+    expect(await screen.findByText('Conta criada.')).toBeInTheDocument()
+    expect(lastBody(fetchMock, '/admin/users', 'POST').permissions).toEqual(['inbox', 'content'])
+  })
+
+  it('"Permissões" abre as áreas da pessoa, salva e a lista mostra o que ela pode usar', async () => {
+    const user = userEvent.setup()
+    const fetchMock = fakeApi()
+    renderAccounts()
+    await user.click(await screen.findByRole('button', { name: 'Permissões de João Lima' }, { timeout: 3000 }))
+    const form = await screen.findByRole('dialog', { name: 'Permissões de João Lima' })
+    expect(within(form).getByRole('checkbox', { name: 'Contas e auditoria' })).toBeChecked()
+
+    await user.click(within(form).getByRole('checkbox', { name: 'Pedidos, serviços e doações' }))
+    await user.click(within(form).getByRole('checkbox', { name: 'Contas e auditoria' }))
+    await user.click(within(form).getByRole('button', { name: 'Salvar permissões' }))
+    await confirmWithPassword(user)
+
+    expect(await screen.findByText('Permissões salvas.')).toBeInTheDocument()
+    expect(lastBody(fetchMock, '/admin/users/u2', 'PATCH')).toEqual({ permissions: ['content', 'documents'] })
+    expect(await screen.findByText('Pode usar: Conteúdo do site, Documentos')).toBeInTheDocument()
+  })
+
+  it('na própria conta, "Contas e auditoria" fica marcada e não pode ser tirada', async () => {
+    const user = userEvent.setup()
+    fakeApi()
+    renderAccounts()
+    await user.click(await screen.findByRole('button', { name: 'Permissões de Ana Souza' }, { timeout: 3000 }))
+    const form = await screen.findByRole('dialog', { name: 'Permissões de Ana Souza' })
+    const accounts = within(form).getByRole('checkbox', { name: 'Contas e auditoria' })
+    expect(accounts).toBeChecked()
+    expect(accounts).toBeDisabled()
   })
 })

@@ -16,7 +16,7 @@ function fakeApi() {
   const fetchMock = vi.fn<typeof fetch>(async (input, init) => {
     const url = String(input).replace('http://api.test/api', '')
     const method = init?.method ?? 'GET'
-    if (url === '/admin/auth/me') return json(200, { user: { id: 'u1', email: 'ana@aagb.test', name: 'Ana Souza' } })
+    if (url === '/admin/auth/me') return json(200, { user: { id: 'u1', email: 'ana@aagb.test', name: 'Ana Souza', permissions: ['inbox', 'content', 'documents', 'accounts'] } })
     if (url === '/admin/content/products') return json(200, products)
     const del = url.match(/^\/admin\/content\/products\/([\w-]+)$/)
     if (del && method === 'DELETE') {

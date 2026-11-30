@@ -473,6 +473,23 @@ dialog.editor {
   margin-top: var(--space-2);
 }
 
+/* Caixinhas de permissões das contas */
+.permissions {
+  margin: 0 0 var(--space-4);
+  padding: 0;
+  border: 0;
+}
+
+.permissions legend {
+  margin-bottom: var(--space-2);
+  font-weight: 700;
+}
+
+.permissions .check {
+  margin-bottom: 0;
+  font-weight: 400;
+}
+
 .check {
   display: flex;
   align-items: center;

@@ -1,9 +1,10 @@
 import { Suspense, lazy, useEffect, useRef, type ReactNode } from 'react'
 import { Link, NavLink, Navigate, Outlet, Route, Routes, useLocation } from 'react-router-dom'
-import { ResourceState } from '@/components/ui/States'
+import { EmptyState, ResourceState } from '@/components/ui/States'
 import { AdminAuthProvider, useAdminAuth, useAdminUser } from './AdminAuth'
 import { CONTENT_TYPES } from './contentTypes'
 import { LoginPage } from './pages/LoginPage'
+import { can, type AdminPermission } from './types'
 import styles from './admin.module.css'
 
 const SummaryPage = lazy(() => import('./pages/SummaryPage').then((m) => ({ default: m.SummaryPage })))
@@ -44,13 +45,13 @@ function Gate() {
     <Routes>
       <Route element={<Shell />}>
         <Route index element={<SummaryPage />} />
-        <Route path="pedidos" element={<InboxPage kind="orders" />} />
-        <Route path="servicos" element={<InboxPage kind="service-requests" />} />
-        <Route path="doacoes" element={<InboxPage kind="donation-offers" />} />
-        <Route path="conteudo/:type" element={<ContentPage />} />
-        <Route path="documentos" element={<DocumentsPage />} />
-        <Route path="contas" element={<AccountsPage />} />
-        <Route path="auditoria" element={<AuditPage />} />
+        <Route path="pedidos" element={<Area need="inbox"><InboxPage kind="orders" /></Area>} />
+        <Route path="servicos" element={<Area need="inbox"><InboxPage kind="service-requests" /></Area>} />
+        <Route path="doacoes" element={<Area need="inbox"><InboxPage kind="donation-offers" /></Area>} />
+        <Route path="conteudo/:type" element={<Area need="content"><ContentPage /></Area>} />
+        <Route path="documentos" element={<Area need="documents"><DocumentsPage /></Area>} />
+        <Route path="contas" element={<Area need="accounts"><AccountsPage /></Area>} />
+        <Route path="auditoria" element={<Area need="accounts"><AuditPage /></Area>} />
         <Route path="*" element={<Navigate to="/admin" replace />} />
       </Route>
     </Routes>
@@ -87,20 +88,31 @@ function Shell() {
         <nav className={styles.nav} aria-label="Painel">
           <ul>
             <NavItem to="/admin" end>Resumo</NavItem>
-            <li className={styles.navGroup} aria-hidden="true">Entradas</li>
-            <NavItem to="/admin/pedidos">Pedidos</NavItem>
-            <NavItem to="/admin/servicos">Serviços</NavItem>
-            <NavItem to="/admin/doacoes">Doações</NavItem>
-            <li className={styles.navGroup} aria-hidden="true">Site</li>
-            {CONTENT_TYPES.map((t) => (
-              <NavItem key={t.type} to={`/admin/conteudo/${t.type}`}>
-                {t.plural}
-              </NavItem>
-            ))}
-            <NavItem to="/admin/documentos">Documentos</NavItem>
-            <li className={styles.navGroup} aria-hidden="true">Administração</li>
-            <NavItem to="/admin/contas">Contas</NavItem>
-            <NavItem to="/admin/auditoria">Auditoria</NavItem>
+            {can(user, 'inbox') && (
+              <>
+                <li className={styles.navGroup} aria-hidden="true">Entradas</li>
+                <NavItem to="/admin/pedidos">Pedidos</NavItem>
+                <NavItem to="/admin/servicos">Serviços</NavItem>
+                <NavItem to="/admin/doacoes">Doações</NavItem>
+              </>
+            )}
+            {(can(user, 'content') || can(user, 'documents')) && (
+              <li className={styles.navGroup} aria-hidden="true">Site</li>
+            )}
+            {can(user, 'content') &&
+              CONTENT_TYPES.map((t) => (
+                <NavItem key={t.type} to={`/admin/conteudo/${t.type}`}>
+                  {t.plural}
+                </NavItem>
+              ))}
+            {can(user, 'documents') && <NavItem to="/admin/documentos">Documentos</NavItem>}
+            {can(user, 'accounts') && (
+              <>
+                <li className={styles.navGroup} aria-hidden="true">Administração</li>
+                <NavItem to="/admin/contas">Contas</NavItem>
+                <NavItem to="/admin/auditoria">Auditoria</NavItem>
+              </>
+            )}
             <li className={styles.navGroup} aria-hidden="true">Site público</li>
             <NavItem to="/">Voltar ao site</NavItem>
           </ul>
@@ -112,6 +124,17 @@ function Shell() {
         </main>
       </div>
     </>
+  )
+}
+
+/** Página de uma área do painel: sem a permissão, mostra um aviso no lugar. O servidor também recusa. */
+function Area({ need, children }: { need: AdminPermission; children: ReactNode }) {
+  const user = useAdminUser()
+  if (can(user, need)) return children
+  return (
+    <EmptyState title="Sem permissão">
+      Sua conta não tem acesso a esta área do painel. Peça a quem administra as contas para liberar.
+    </EmptyState>
   )
 }
 

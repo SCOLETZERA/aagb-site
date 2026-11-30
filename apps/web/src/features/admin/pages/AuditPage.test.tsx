@@ -8,8 +8,8 @@ const json = (status: number, body?: unknown) =>
   new Response(body === undefined ? null : JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json' } })
 
 const accounts = [
-  { id: 'u1', email: 'ana@aagb.test', name: 'Ana Souza', active: true, createdAt: '2026-11-01T12:00:00.000Z' },
-  { id: 'u2', email: 'joao@aagb.test', name: 'João Lima', active: true, createdAt: '2026-11-02T12:00:00.000Z' },
+  { id: 'u1', email: 'ana@aagb.test', name: 'Ana Souza', active: true, permissions: ['inbox', 'content', 'documents', 'accounts'], createdAt: '2026-11-01T12:00:00.000Z' },
+  { id: 'u2', email: 'joao@aagb.test', name: 'João Lima', active: true, permissions: ['inbox', 'content', 'documents', 'accounts'], createdAt: '2026-11-02T12:00:00.000Z' },
 ]
 const entries = [
   { id: 'a1', action: 'products.delete', target: 'products:mel-500g', createdAt: '2026-11-30T12:00:00.000Z', user: { id: 'u2', name: 'João Lima' } },
