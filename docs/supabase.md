@@ -65,8 +65,10 @@ Se a migração parar com "Use um esquema próprio" mesmo com `schema=aagb` no e
 **No mesmo terminal do passo 4:**
 
 ```powershell
-npm run user:create -w apps/api -- --email voce@exemplo.org --name "Seu Nome"
+npm.cmd run user:create -w apps/api -- --email voce@exemplo.org --name "Seu Nome"
 ```
+
+Use `npm.cmd`, e não `npm`: no PowerShell, o `npm` descarta o `--` e o comando falha com "Unknown cli flag: --email".
 
 Num terminal novo, sem os endereços, o comando usaria o `apps/api/.env` e criaria a conta no **banco local**, não no Supabase. Com `NODE_ENV=production`, ele também confere o esquema próprio e o `sslmode=require` antes de conectar.
 

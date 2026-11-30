@@ -1,6 +1,7 @@
 /**
  * Cria (ou redefine a senha de) uma conta do painel. Uso:
  *   npm run user:create -w apps/api -- --email pessoa@exemplo.org --name "Nome"
+ * No PowerShell, use `npm.cmd` em vez de `npm`: o `npm` dele descarta o `--` e as opções se perdem.
  * A senha é pedida no terminal e não aparece na tela nem no histórico.
  */
 import 'dotenv/config'
