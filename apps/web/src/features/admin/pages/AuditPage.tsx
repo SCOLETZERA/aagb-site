@@ -111,7 +111,7 @@ export function AuditPage() {
       <form className={styles.auditFilters} onSubmit={apply} aria-label="Filtrar a auditoria">
         <SelectField label="Quem" options={who} value={draft.userId} onChange={set('userId')} />
         <SelectField label="O quê" options={[{ value: '', label: 'Tudo' }, ...WHAT_FILTER]} value={draft.what} onChange={set('what')} />
-        <TextField label="Registro" hint="Ex.: mel-500g ou PD-7KQ2M9XA" maxLength={100} value={draft.target} onChange={set('target')} />
+        <TextField label="Registro" placeholder="Ex.: mel-500g" maxLength={100} value={draft.target} onChange={set('target')} />
         <TextField label="De" type="date" value={draft.from} onChange={set('from')} />
         <TextField label="Até" type="date" value={draft.to} onChange={set('to')} />
         <div className={styles.auditFilterActions}>
