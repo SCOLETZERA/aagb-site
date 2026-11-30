@@ -11,7 +11,7 @@ const pkg = JSON.parse(readFileSync(new URL('./package.json', import.meta.url), 
 const external = Object.keys(pkg.dependencies).filter((name) => name !== '@aagb/shared')
 
 await build({
-  entryPoints: { server: 'src/server.ts', 'create-user': 'scripts/create-user.ts' },
+  entryPoints: { server: 'src/server.ts', 'create-user': 'scripts/create-user.ts', vercel: 'src/vercel.ts' },
   outdir: 'dist',
   bundle: true,
   platform: 'node',
