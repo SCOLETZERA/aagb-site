@@ -304,6 +304,53 @@ describe('contas e relatórios', () => {
     expect(res.body).not.toContain('88999990000')
   })
 
+  describe('filtros da auditoria', () => {
+    type Entry = { action: string; target: string; createdAt: string; user: { id: string } | null }
+    const audit = async (query: string) => {
+      const res = await asAdmin('GET', `/api/admin/audit?${query}`)
+      expect(res.statusCode).toBe(200)
+      return res.json() as Entry[]
+    }
+
+    it('filtra por quem fez', async () => {
+      const other = await loggedIn(app) // o login dessa pessoa entra na auditoria
+      const mine = await audit(`userId=${other.user.id}`)
+      expect(mine.length).toBeGreaterThan(0)
+      expect(mine.every((e) => e.user?.id === other.user.id)).toBe(true)
+    })
+
+    it('filtra as ações sem pessoa (sistema)', async () => {
+      await app.prisma.auditLog.create({ data: { userId: null, action: 'order.anonymize', target: 'order:sistema-teste' } })
+      const system = await audit('userId=sistema')
+      expect(system.map((e) => e.target)).toContain('order:sistema-teste')
+      expect(system.every((e) => e.user === null)).toBe(true)
+    })
+
+    it('filtra pelo tipo de ação e pelo registro', async () => {
+      const products = await audit('what=products')
+      expect(products.length).toBeGreaterThan(0)
+      expect(products.every((e) => e.action.startsWith('products.'))).toBe(true)
+
+      const one = await audit('target=COENTRO')
+      expect(one.length).toBeGreaterThan(0)
+      expect(one.every((e) => e.target.includes('coentro'))).toBe(true)
+    })
+
+    it('filtra por período', async () => {
+      const now = Date.now()
+      const recent = await audit(`from=${new Date(now - 3_600_000).toISOString()}&to=${new Date(now + 60_000).toISOString()}`)
+      expect(recent.length).toBeGreaterThan(0)
+      expect(await audit(`from=${new Date(now + 3_600_000).toISOString()}`)).toEqual([])
+      expect(await audit(`to=${new Date(now - 3_600_000 * 24 * 365 * 10).toISOString()}`)).toEqual([])
+    })
+
+    it('recusa filtros malformados', async () => {
+      for (const q of ['from=ontem', 'to=2026-13-40', 'what=products.delete', `target=${'x'.repeat(101)}`, 'userId=a%20b']) {
+        expect((await asAdmin('GET', `/api/admin/audit?${q}`)).statusCode, q).toBe(400)
+      }
+    })
+  })
+
   it('resumo mostra contagens e vendas sem dados pessoais', async () => {
     const res = await asAdmin('GET', '/api/admin/reports/summary')
     expect(res.statusCode).toBe(200)

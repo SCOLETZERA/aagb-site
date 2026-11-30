@@ -210,6 +210,21 @@
   color: var(--brand-ink);
 }
 
+/* Filtros da auditoria */
+.auditFilters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: var(--space-3);
+  align-items: end;
+  margin-bottom: var(--space-4);
+}
+
+.auditFilterActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
 /* Lista de registros */
 .items {
   display: grid;

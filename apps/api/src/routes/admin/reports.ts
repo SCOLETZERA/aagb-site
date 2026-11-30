@@ -2,7 +2,20 @@ import type { FastifyInstance } from 'fastify'
 import { z } from 'zod'
 import { requireAdmin } from '../../plugins/auth.js'
 
-const auditQuery = z.object({ page: z.coerce.number().int().min(1).max(10_000).default(1) })
+const instant = z.string().datetime({ offset: true }).transform((v) => new Date(v))
+
+/** Filtros da auditoria. Todos opcionais; juntos, valem todos ao mesmo tempo. */
+const auditQuery = z.object({
+  page: z.coerce.number().int().min(1).max(10_000).default(1),
+  /** Id da conta, ou "sistema" para o que foi feito sem pessoa (limpeza automática, terminal). */
+  userId: z.string().regex(/^[a-z0-9]{1,40}$/i).optional(),
+  /** Tipo do registro: a parte da ação antes do primeiro ponto (ex.: "products", "auth"). */
+  what: z.string().regex(/^[a-z-]{1,40}$/).optional(),
+  /** Trecho do registro (ex.: o id do produto ou o protocolo). */
+  target: z.string().trim().min(1).max(100).optional(),
+  from: instant.optional(),
+  to: instant.optional(),
+})
 
 /** Auditoria e resumo do painel. */
 export async function reportRoutes(app: FastifyInstance) {
@@ -10,8 +23,14 @@ export async function reportRoutes(app: FastifyInstance) {
   app.addHook('preHandler', requireAdmin())
 
   app.get('/audit', async (req) => {
-    const { page } = auditQuery.parse(req.query)
+    const { page, userId, what, target, from, to } = auditQuery.parse(req.query)
     return db.auditLog.findMany({
+      where: {
+        ...(userId && { userId: userId === 'sistema' ? null : userId }),
+        ...(what && { action: { startsWith: `${what}.` } }),
+        ...(target && { target: { contains: target, mode: 'insensitive' } }),
+        ...((from || to) && { createdAt: { ...(from && { gte: from }), ...(to && { lte: to }) } }),
+      },
       orderBy: { createdAt: 'desc' },
       take: 100,
       skip: (page - 1) * 100,
