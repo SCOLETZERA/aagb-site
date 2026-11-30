@@ -86,6 +86,18 @@ describe('contas: confirmação de senha', () => {
     expect(calls(fetchMock, '/admin/users/u2', 'PATCH')).toBe(2)
   })
 
+  it('a janela deixa claro que é a senha de quem está logado, não a da conta nova', async () => {
+    const user = userEvent.setup()
+    fakeApi()
+    renderAccounts()
+    await user.click(await screen.findByRole('button', { name: 'Desativar João Lima' }, { timeout: 3000 }))
+
+    const dialog = await confirmDialog()
+    const field = within(dialog).getByLabelText('Sua senha')
+    expect(field).toHaveAccessibleDescription(/ana@aagb\.test/)
+    expect(field).toHaveAccessibleDescription(/não a senha da conta nova/i)
+  })
+
   it('senha errada aparece na janela, que continua aberta, sem derrubar a sessão', async () => {
     const user = userEvent.setup()
     const fetchMock = fakeApi()
