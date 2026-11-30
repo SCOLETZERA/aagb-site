@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { imageUrl } from '@/lib/imageUrl'
 import { ASSOCIATION } from '@/components/layout/navigation'
 import { ButtonLink } from '@/components/ui/Button'
 import { IconBadge, LinkCard } from '@/components/ui/Card'
@@ -108,7 +109,7 @@ export function HomePage() {
           {featured && (
             <div className={styles.news}>
               <Link to={`/noticias/${featured.id}`} className={styles.featured}>
-                {featured.image && <img className={styles.featuredImage} src={featured.image} alt="" width="1100" height="705" loading="lazy" />}
+                {featured.image && <img className={styles.featuredImage} src={imageUrl(featured.image)} alt="" width="1100" height="705" loading="lazy" />}
                 <span className={styles.date}>{formatDate(featured.publishedAt)}</span>
                 <h3>{featured.title}</h3>
                 <p>{featured.summary}</p>

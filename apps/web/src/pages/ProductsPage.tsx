@@ -1,4 +1,5 @@
 import { Link, useParams, useSearchParams } from 'react-router-dom'
+import { imageUrl } from '@/lib/imageUrl'
 import { Button } from '@/components/ui/Button'
 import { Pill } from '@/components/ui/Card'
 import { SelectField, TextField } from '@/components/ui/Field'
@@ -43,7 +44,7 @@ function ProductCard({ product }: { product: Product }) {
   return (
     <article className={styles.card}>
       <Link to={`/produtos/${product.id}`} className={styles.media} data-category={product.category} aria-hidden="true" tabIndex={-1}>
-        <Icon name={product.icon} size={56} />
+        {product.image ? <img src={imageUrl(product.image)} alt="" width="640" height="304" loading="lazy" /> : <Icon name={product.icon} size={56} />}
       </Link>
       <div className={styles.body}>
         <p className={styles.category}>{product.category}</p>
@@ -146,9 +147,13 @@ export function ProductDetailPage() {
     <Container>
       <BackLink to="/produtos">Produtos</BackLink>
       <div className={styles.detail}>
-        <div className={`${styles.media} ${styles.big}`} data-category={p.category} aria-hidden="true">
-          <Icon name={p.icon} size={120} />
-        </div>
+        {p.image ? (
+          <img className={`${styles.media} ${styles.big} ${styles.photo}`} src={imageUrl(p.image)} alt={p.imageAlt ?? ''} width="1280" height="960" />
+        ) : (
+          <div className={`${styles.media} ${styles.big}`} data-category={p.category} aria-hidden="true">
+            <Icon name={p.icon} size={120} />
+          </div>
+        )}
         <div className={styles.info}>
           <Pill>{p.category}</Pill>
           <h1>{p.name}</h1>

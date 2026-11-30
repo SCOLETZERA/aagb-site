@@ -554,3 +554,54 @@ dialog.editor {
   color: var(--brand);
   font-weight: 700;
 }
+
+/* Imagem do conteúdo: prévia, escolher do aparelho e endereço */
+.imageField {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.imageFieldLabel {
+  font-weight: 700;
+}
+
+.imagePreview {
+  width: 100%;
+  max-width: 28rem;
+  max-height: 16rem;
+  object-fit: contain;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--paper);
+}
+
+.imageActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-4);
+}
+
+.fileButton {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0.55rem 1.25rem;
+  border: 2px solid var(--brand);
+  border-radius: var(--radius-pill);
+  color: var(--brand);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.fileButton[aria-disabled='true'] {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+/* Foco do teclado no campo de arquivo (escondido) aparece no botão. */
+.imageActions input:focus-visible + .fileButton,
+.fileButton:has(+ input:focus-visible) {
+  outline: 3px solid var(--focus, var(--sun));
+  outline-offset: 2px;
+}

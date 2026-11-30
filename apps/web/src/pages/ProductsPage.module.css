@@ -78,6 +78,25 @@
   background: linear-gradient(160deg, #2f7d3f, #14402a);
 }
 
+/* Foto do produto ocupa o espaço do ícone, sem deformar. */
+.media:has(img) {
+  position: relative;
+  overflow: hidden;
+}
+
+.media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.photo {
+  width: 100%;
+  object-fit: cover;
+}
+
 .media[data-category='Mel'] {
   background: linear-gradient(160deg, #e0a82a, #8a5d00);
 }
@@ -165,6 +184,12 @@
   height: auto;
   min-height: 18rem;
   border-radius: var(--radius-lg);
+}
+
+.big.photo {
+  min-height: 0;
+  aspect-ratio: 4 / 3;
+  background: var(--paper);
 }
 
 .info {

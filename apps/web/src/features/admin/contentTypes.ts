@@ -1,7 +1,7 @@
 import { PRODUCT_CATEGORIES, PROJECT_STATUSES, type IconName } from '@aagb/shared'
 
 /** Como cada campo aparece no formulário e como o texto digitado vira o valor da API. */
-export type FieldKind = 'text' | 'textarea' | 'paragraphs' | 'date' | 'integer' | 'money' | 'select' | 'icon' | 'checkbox'
+export type FieldKind = 'text' | 'textarea' | 'paragraphs' | 'date' | 'integer' | 'money' | 'select' | 'icon' | 'checkbox' | 'image'
 
 export interface FieldDef {
   name: string
@@ -54,6 +54,12 @@ const CONTENT_ICONS: Partial<Record<IconName, string>> = {
   pin: 'Local',
 }
 
+/** Imagem opcional (do aparelho ou por endereço) e a descrição para leitor de tela. */
+const imageFields: FieldDef[] = [
+  { name: 'image', label: 'Imagem (opcional)', kind: 'image', optional: true, wide: true },
+  { name: 'imageAlt', label: 'Descrição da imagem (opcional)', kind: 'text', optional: true, wide: true, hint: 'Para quem usa leitor de tela. Ex.: "Potes de mel na feira".' },
+]
+
 const icon: FieldDef = {
   name: 'icon',
   label: 'Ícone',
@@ -81,8 +87,7 @@ export const CONTENT_TYPES: ContentType[] = [
       icon,
       { name: 'summary', label: 'Resumo', kind: 'textarea', wide: true },
       paragraphs,
-      { name: 'image', label: 'Imagem (opcional)', kind: 'text', optional: true, hint: 'Caminho /img/… ou endereço https.' },
-      { name: 'imageAlt', label: 'Descrição da imagem (opcional)', kind: 'text', optional: true, hint: 'Para quem usa leitor de tela.' },
+      ...imageFields,
     ],
   },
   {
@@ -97,6 +102,7 @@ export const CONTENT_TYPES: ContentType[] = [
       icon,
       { name: 'summary', label: 'Resumo', kind: 'textarea', wide: true },
       paragraphs,
+      ...imageFields,
     ],
   },
   {
@@ -128,6 +134,7 @@ export const CONTENT_TYPES: ContentType[] = [
       { name: 'producer', label: 'Produtor', kind: 'text' },
       icon,
       { name: 'description', label: 'Descrição', kind: 'textarea', wide: true },
+      ...imageFields,
       { name: 'active', label: 'À venda no site', kind: 'checkbox' },
     ],
   },

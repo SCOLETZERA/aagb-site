@@ -2,6 +2,7 @@ import type { ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import type { IconName } from './icon-paths'
 import { Icon } from './Icon'
+import { imageUrl } from '@/lib/imageUrl'
 import styles from './Card.module.css'
 
 export function IconBadge({ name, size = 24 }: { name: IconName; size?: number }) {
@@ -30,7 +31,7 @@ interface LinkCardProps {
 export function LinkCard({ to, title, summary, icon, image, imageAlt, badge }: LinkCardProps) {
   return (
     <article className={styles.card}>
-      {image ? <img className={styles.cover} src={image} alt={imageAlt ?? ''} width="640" height="144" loading="lazy" /> : <IconBadge name={icon} />}
+      {image ? <img className={styles.cover} src={imageUrl(image)} alt={imageAlt ?? ''} width="640" height="144" loading="lazy" /> : <IconBadge name={icon} />}
       <h3 className={styles.title}>
         <Link to={to} className={styles.stretch}>
           {title}

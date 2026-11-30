@@ -113,6 +113,8 @@ export function ProjectsListPage() {
             title={p.title}
             summary={p.summary}
             icon={p.icon}
+            image={p.image}
+            imageAlt={p.imageAlt}
             badge={<Pill tone={p.status === 'em-andamento' ? 'leaf' : 'sun'}>{STATUS_LABEL[p.status]}</Pill>}
           />
         ))}
@@ -138,6 +140,8 @@ export function ProjectDetailPage() {
       lead={p.summary}
       paragraphs={p.body}
       icon={p.icon}
+      image={p.image}
+      imageAlt={p.imageAlt}
       pill={STATUS_LABEL[p.status]}
     />
   )

@@ -9,6 +9,7 @@ import { ApiError } from '@/services/api'
 import { useAdminAuth } from '../AdminAuth'
 import { CONTENT_TYPES, toFormValues, toPayload, type ContentType, type FieldDef, type FormValues } from '../contentTypes'
 import { slugify } from '../format'
+import { ImageField } from '../ImageField'
 import { AdminHeader, useAdminResource } from '../ui'
 import styles from '../admin.module.css'
 
@@ -188,6 +189,8 @@ function FieldInput({
 }) {
   const common = { label: field.label, error, ...(field.hint ? { hint: field.hint } : {}) }
   switch (field.kind) {
+    case 'image':
+      return <ImageField label={field.label} value={String(value)} error={error} onChange={onChange} />
     case 'checkbox':
       return (
         <label className={styles.check}>
