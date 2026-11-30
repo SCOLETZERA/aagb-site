@@ -3,7 +3,7 @@ import { Button } from '@/components/ui/Button'
 import { Drawer } from '@/components/ui/Drawer'
 import { FormError, TextField } from '@/components/ui/Field'
 import { ApiError } from '@/services/api'
-import { useAdminAuth } from './AdminAuth'
+import { useAdminAuth, useAdminUser } from './AdminAuth'
 
 const CANCELLED = 'Confirme sua senha para continuar.'
 
@@ -15,6 +15,7 @@ const CANCELLED = 'Confirme sua senha para continuar.'
  */
 export function useConfirmPassword(): { guard<T>(run: () => Promise<T>): Promise<T>; dialog: ReactNode } {
   const { client } = useAdminAuth()
+  const me = useAdminUser()
   const [open, setOpen] = useState(false)
   const [password, setPassword] = useState('')
   const [error, setError] = useState<string | null>(null)
@@ -73,9 +74,10 @@ export function useConfirmPassword(): { guard<T>(run: () => Promise<T>): Promise
   const dialog = (
     <Drawer open={open} onClose={cancel} title="Confirme sua senha">
       <form onSubmit={submit} noValidate>
-        <p>Para mexer em contas, digite a sua senha. Ela vale por 5 minutos.</p>
+        <p>Para mexer em contas, confirme que é você. A confirmação vale por 5 minutos.</p>
         <TextField
           label="Sua senha"
+          hint={`A senha com que você (${me.email}) entra no painel, não a senha da conta nova.`}
           type="password"
           autoComplete="current-password"
           value={password}

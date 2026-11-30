@@ -31,7 +31,7 @@ function ContentList({ def }: { def: ContentType }) {
 
   async function remove(item: Item) {
     const title = String(item[def.titleField])
-    const note = def.type === 'products' ? ' O produto sai da vitrine, mas os pedidos antigos continuam.' : ''
+    const note = def.type === 'products' ? ' O produto some do painel e do site. Os pedidos antigos continuam com o nome dele.' : ''
     if (!window.confirm(`Excluir "${title}"?${note}`)) return
     try {
       await client.request(`/admin/content/${def.type}/${encodeURIComponent(item.id)}`, { method: 'DELETE' })
@@ -66,11 +66,9 @@ function ContentList({ def }: { def: ContentType }) {
                 <Button variant="secondary" onClick={() => setEditing({ mode: 'edit', item })}>
                   Editar <span className="visually-hidden">{String(item[def.titleField])}</span>
                 </Button>
-                {!(def.type === 'products' && item.active === false) && (
-                  <button type="button" className={`${styles.linkButton} ${styles.danger}`} onClick={() => void remove(item)}>
-                    Excluir <span className="visually-hidden">{String(item[def.titleField])}</span>
-                  </button>
-                )}
+                <button type="button" className={`${styles.linkButton} ${styles.danger}`} onClick={() => void remove(item)}>
+                  Excluir <span className="visually-hidden">{String(item[def.titleField])}</span>
+                </button>
               </div>
             </li>
           ))}

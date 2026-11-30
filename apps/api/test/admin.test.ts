@@ -170,11 +170,36 @@ describe('conteúdo', () => {
     for (const payload of bad) expect((await asAdmin('POST', '/api/admin/content/news', payload)).statusCode).toBe(400)
   })
 
-  it('produto excluído fica inativo e some da vitrine', async () => {
+  const adminProductIds = async () => (await asAdmin('GET', '/api/admin/content/products')).json().map((p: { id: string }) => p.id)
+
+  it('produto sem pedidos é apagado de vez', async () => {
+    expect(await app.prisma.orderLine.count({ where: { productId: 'coentro-e-cebolinha' } })).toBe(0)
     expect((await asAdmin('DELETE', '/api/admin/content/products/coentro-e-cebolinha')).statusCode).toBe(204)
     expect((await app.inject('/api/products/coentro-e-cebolinha')).statusCode).toBe(404)
-    const inAdmin = (await asAdmin('GET', '/api/admin/content/products')).json()
-    expect(inAdmin.find((p: { id: string }) => p.id === 'coentro-e-cebolinha').active).toBe(false)
+    expect(await adminProductIds()).not.toContain('coentro-e-cebolinha')
+    expect(await app.prisma.product.findUnique({ where: { id: 'coentro-e-cebolinha' } })).toBeNull()
+  })
+
+  it('produto com pedidos some do painel e da vitrine, mas os pedidos antigos continuam', async () => {
+    const order = await placeOrder('queijo-coalho', 1)
+    expect((await asAdmin('DELETE', '/api/admin/content/products/queijo-coalho')).statusCode).toBe(204)
+
+    expect((await app.inject('/api/products/queijo-coalho')).statusCode).toBe(404)
+    expect(await adminProductIds()).not.toContain('queijo-coalho')
+    const lines = await app.prisma.orderLine.findMany({ where: { orderId: order.id } })
+    expect(lines.map((l) => l.productId)).toEqual(['queijo-coalho'])
+
+    // Excluído não volta por edição, não é excluído duas vezes e não aceita pedido novo.
+    const p = await app.prisma.product.findUniqueOrThrow({ where: { id: 'queijo-coalho' } })
+    const body = { name: p.name, category: p.category, priceCents: p.priceCents, unit: p.unit, producer: p.producer, description: p.description, stock: p.stock, icon: p.icon }
+    expect((await asAdmin('PUT', '/api/admin/content/products/queijo-coalho', { ...body, active: true })).statusCode).toBe(404)
+    expect((await app.prisma.product.findUniqueOrThrow({ where: { id: 'queijo-coalho' } })).active).toBe(false)
+    expect((await asAdmin('DELETE', '/api/admin/content/products/queijo-coalho')).statusCode).toBe(404)
+
+    // Cadastrar outro com o mesmo identificador explica o motivo.
+    const again = await asAdmin('POST', '/api/admin/content/products', { ...body, id: 'queijo-coalho', active: true })
+    expect(again.statusCode).toBe(409)
+    expect(again.json().message).toMatch(/excluído/)
   })
 })
 
@@ -277,6 +302,53 @@ describe('contas e relatórios', () => {
     expect(res.json().length).toBeGreaterThan(0)
     expect(res.body).not.toContain('Maria das Dores')
     expect(res.body).not.toContain('88999990000')
+  })
+
+  describe('filtros da auditoria', () => {
+    type Entry = { action: string; target: string; createdAt: string; user: { id: string } | null }
+    const audit = async (query: string) => {
+      const res = await asAdmin('GET', `/api/admin/audit?${query}`)
+      expect(res.statusCode).toBe(200)
+      return res.json() as Entry[]
+    }
+
+    it('filtra por quem fez', async () => {
+      const other = await loggedIn(app) // o login dessa pessoa entra na auditoria
+      const mine = await audit(`userId=${other.user.id}`)
+      expect(mine.length).toBeGreaterThan(0)
+      expect(mine.every((e) => e.user?.id === other.user.id)).toBe(true)
+    })
+
+    it('filtra as ações sem pessoa (sistema)', async () => {
+      await app.prisma.auditLog.create({ data: { userId: null, action: 'order.anonymize', target: 'order:sistema-teste' } })
+      const system = await audit('userId=sistema')
+      expect(system.map((e) => e.target)).toContain('order:sistema-teste')
+      expect(system.every((e) => e.user === null)).toBe(true)
+    })
+
+    it('filtra pelo tipo de ação e pelo registro', async () => {
+      const products = await audit('what=products')
+      expect(products.length).toBeGreaterThan(0)
+      expect(products.every((e) => e.action.startsWith('products.'))).toBe(true)
+
+      const one = await audit('target=COENTRO')
+      expect(one.length).toBeGreaterThan(0)
+      expect(one.every((e) => e.target.includes('coentro'))).toBe(true)
+    })
+
+    it('filtra por período', async () => {
+      const now = Date.now()
+      const recent = await audit(`from=${new Date(now - 3_600_000).toISOString()}&to=${new Date(now + 60_000).toISOString()}`)
+      expect(recent.length).toBeGreaterThan(0)
+      expect(await audit(`from=${new Date(now + 3_600_000).toISOString()}`)).toEqual([])
+      expect(await audit(`to=${new Date(now - 3_600_000 * 24 * 365 * 10).toISOString()}`)).toEqual([])
+    })
+
+    it('recusa filtros malformados', async () => {
+      for (const q of ['from=ontem', 'to=2026-13-40', 'what=products.delete', `target=${'x'.repeat(101)}`, 'userId=a%20b']) {
+        expect((await asAdmin('GET', `/api/admin/audit?${q}`)).statusCode, q).toBe(400)
+      }
+    })
   })
 
   it('resumo mostra contagens e vendas sem dados pessoais', async () => {
