@@ -64,8 +64,10 @@ model Product {
   description String
   stock       Int
   icon        String
-  /// Produto "excluído" fica inativo para não quebrar pedidos antigos.
   active      Boolean     @default(true)
+  /// Produto excluído que já teve pedido: some do painel e da vitrine, mas continua no banco para os pedidos antigos.
+  /// Produto sem pedidos é apagado de verdade.
+  deletedAt   DateTime?
   orderLines  OrderLine[]
   createdAt   DateTime    @default(now())
   updatedAt   DateTime    @updatedAt

@@ -170,11 +170,36 @@ describe('conteúdo', () => {
     for (const payload of bad) expect((await asAdmin('POST', '/api/admin/content/news', payload)).statusCode).toBe(400)
   })
 
-  it('produto excluído fica inativo e some da vitrine', async () => {
+  const adminProductIds = async () => (await asAdmin('GET', '/api/admin/content/products')).json().map((p: { id: string }) => p.id)
+
+  it('produto sem pedidos é apagado de vez', async () => {
+    expect(await app.prisma.orderLine.count({ where: { productId: 'coentro-e-cebolinha' } })).toBe(0)
     expect((await asAdmin('DELETE', '/api/admin/content/products/coentro-e-cebolinha')).statusCode).toBe(204)
     expect((await app.inject('/api/products/coentro-e-cebolinha')).statusCode).toBe(404)
-    const inAdmin = (await asAdmin('GET', '/api/admin/content/products')).json()
-    expect(inAdmin.find((p: { id: string }) => p.id === 'coentro-e-cebolinha').active).toBe(false)
+    expect(await adminProductIds()).not.toContain('coentro-e-cebolinha')
+    expect(await app.prisma.product.findUnique({ where: { id: 'coentro-e-cebolinha' } })).toBeNull()
+  })
+
+  it('produto com pedidos some do painel e da vitrine, mas os pedidos antigos continuam', async () => {
+    const order = await placeOrder('queijo-coalho', 1)
+    expect((await asAdmin('DELETE', '/api/admin/content/products/queijo-coalho')).statusCode).toBe(204)
+
+    expect((await app.inject('/api/products/queijo-coalho')).statusCode).toBe(404)
+    expect(await adminProductIds()).not.toContain('queijo-coalho')
+    const lines = await app.prisma.orderLine.findMany({ where: { orderId: order.id } })
+    expect(lines.map((l) => l.productId)).toEqual(['queijo-coalho'])
+
+    // Excluído não volta por edição, não é excluído duas vezes e não aceita pedido novo.
+    const p = await app.prisma.product.findUniqueOrThrow({ where: { id: 'queijo-coalho' } })
+    const body = { name: p.name, category: p.category, priceCents: p.priceCents, unit: p.unit, producer: p.producer, description: p.description, stock: p.stock, icon: p.icon }
+    expect((await asAdmin('PUT', '/api/admin/content/products/queijo-coalho', { ...body, active: true })).statusCode).toBe(404)
+    expect((await app.prisma.product.findUniqueOrThrow({ where: { id: 'queijo-coalho' } })).active).toBe(false)
+    expect((await asAdmin('DELETE', '/api/admin/content/products/queijo-coalho')).statusCode).toBe(404)
+
+    // Cadastrar outro com o mesmo identificador explica o motivo.
+    const again = await asAdmin('POST', '/api/admin/content/products', { ...body, id: 'queijo-coalho', active: true })
+    expect(again.statusCode).toBe(409)
+    expect(again.json().message).toMatch(/excluído/)
   })
 })
 

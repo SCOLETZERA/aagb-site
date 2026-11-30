@@ -1,5 +1,5 @@
 import { ICON_NAMES, PRODUCT_CATEGORIES, PROJECT_STATUSES } from '@aagb/shared'
-import { Prisma } from '@prisma/client'
+import { Prisma, type PrismaClient } from '@prisma/client'
 import type { FastifyInstance } from 'fastify'
 import { z } from 'zod'
 import { AppError, notFound } from '../../lib/errors.js'
@@ -73,22 +73,24 @@ type Path = keyof typeof schemas
 
 /** O mínimo dos delegates do Prisma que o CRUD genérico usa. */
 interface Delegate<Row> {
-  findMany(args: { orderBy: { createdAt: 'desc' } }): Promise<Row[]>
+  findMany(args: { where?: Record<string, unknown>; orderBy: { createdAt: 'desc' } }): Promise<Row[]>
   create(args: { data: Record<string, unknown> }): Promise<Row>
-  update(args: { where: { id: string }; data: Record<string, unknown> }): Promise<Row>
+  update(args: { where: { id: string } & Record<string, unknown>; data: Record<string, unknown> }): Promise<Row>
   delete(args: { where: { id: string } }): Promise<Row>
 }
 
 interface Resource<Row> {
   delegate: Delegate<Row>
   toOut: (row: Row) => unknown
-  /** Produtos não são apagados: ficam inativos para não quebrar pedidos antigos. */
-  softDelete?: boolean
+  /** Filtro extra: o que não passa nele não aparece no painel e não pode ser editado nem excluído. */
+  visible?: Record<string, unknown>
+  /** Exclusão própria; sem ela, o registro é apagado. */
+  remove?: (id: string) => Promise<void>
 }
 
 /** Os delegates do Prisma têm assinaturas genéricas demais para o TypeScript casar sozinho. */
-function resource<Row>(delegate: unknown, toOut: (row: Row) => unknown, softDelete = false): Resource<unknown> {
-  return { delegate: delegate as Delegate<unknown>, toOut: toOut as (row: unknown) => unknown, softDelete }
+function resource<Row>(delegate: unknown, toOut: (row: Row) => unknown, extra: Omit<Resource<unknown>, 'delegate' | 'toOut'> = {}): Resource<unknown> {
+  return { delegate: delegate as Delegate<unknown>, toOut: toOut as (row: unknown) => unknown, ...extra }
 }
 
 /** Listas viram texto JSON no banco. */
@@ -104,7 +106,10 @@ export async function contentRoutes(app: FastifyInstance) {
     news: resource(db.article, toArticle),
     projects: resource(db.project, toProject),
     partners: resource(db.partner, toPartner),
-    products: resource(db.product, (p: Prisma.ProductGetPayload<object>) => ({ ...toProduct(p), active: p.active }), true),
+    products: resource(db.product, (p: Prisma.ProductGetPayload<object>) => ({ ...toProduct(p), active: p.active }), {
+      visible: { deletedAt: null },
+      remove: (id) => removeProduct(db, id),
+    }),
     services: resource(db.serviceOffer, toService),
     needs: resource(db.need, toNeed),
     donations: resource(db.donation, toDonation),
@@ -112,14 +117,14 @@ export async function contentRoutes(app: FastifyInstance) {
 
   for (const path of Object.keys(schemas) as Path[]) {
     const schema = schemas[path]
-    const { delegate, toOut, softDelete } = resources[path]
+    const { delegate, toOut, visible = {}, remove } = resources[path]
     const createSchema = schema.extend({ id: slug })
 
-    app.get(`/${path}`, async () => (await delegate.findMany({ orderBy: { createdAt: 'desc' } })).map(toOut))
+    app.get(`/${path}`, async () => (await delegate.findMany({ where: visible, orderBy: { createdAt: 'desc' } })).map(toOut))
 
     app.post(`/${path}`, async (req, reply) => {
       const input = createSchema.parse(req.body)
-      const row = await delegate.create({ data: toData(input) }).catch(rethrow)
+      const row = await delegate.create({ data: toData(input) }).catch(path === 'products' ? rethrowProduct(db, input.id) : rethrow)
       await audit(db, adminOf(req).id, `${path}.create`, `${path}:${input.id}`)
       return reply.status(201).send(toOut(row))
     })
@@ -127,19 +132,51 @@ export async function contentRoutes(app: FastifyInstance) {
     app.put(`/${path}/:id`, async (req) => {
       const { id } = idParams.parse(req.params)
       const input = schema.parse(req.body)
-      const row = await delegate.update({ where: { id }, data: toData(input) }).catch(rethrow)
+      const row = await delegate.update({ where: { id, ...visible }, data: toData(input) }).catch(rethrow)
       await audit(db, adminOf(req).id, `${path}.update`, `${path}:${id}`)
       return toOut(row)
     })
 
     app.delete(`/${path}/:id`, async (req, reply) => {
       const { id } = idParams.parse(req.params)
-      if (softDelete) await delegate.update({ where: { id }, data: { active: false } }).catch(rethrow)
+      if (remove) await remove(id)
       else await delegate.delete({ where: { id } }).catch(rethrow)
       await audit(db, adminOf(req).id, `${path}.delete`, `${path}:${id}`)
       return reply.status(204).send()
     })
   }
+}
+
+/**
+ * Produto sem pedidos é apagado de verdade. Com pedidos, não pode sumir do banco (os pedidos antigos
+ * apontam para ele): fica marcado como excluído e inativo, fora do painel e da vitrine.
+ */
+async function removeProduct(db: PrismaClient, id: string) {
+  const product = await db.product.findFirst({ where: { id, deletedAt: null }, select: { id: true } })
+  if (!product) throw notFound('Item não encontrado.')
+  const hide = () => db.product.update({ where: { id }, data: { active: false, deletedAt: new Date() } })
+  if ((await db.orderLine.count({ where: { productId: id } })) > 0) {
+    await hide()
+    return
+  }
+  try {
+    await db.product.delete({ where: { id } })
+  } catch (error) {
+    // Um pedido chegou entre a contagem e a exclusão: o banco recusa apagar, então só esconde.
+    if (error instanceof Prisma.PrismaClientKnownRequestError && error.code === 'P2003') await hide()
+    else rethrow(error)
+  }
+}
+
+/** Identificador repetido de um produto já excluído: explica por que não dá para reaproveitar. */
+const rethrowProduct = (db: PrismaClient, id: string) => async (error: unknown): Promise<never> => {
+  if (error instanceof Prisma.PrismaClientKnownRequestError && error.code === 'P2002') {
+    const old = await db.product.findUnique({ where: { id }, select: { deletedAt: true } })
+    if (old?.deletedAt) {
+      throw new AppError(409, 'Já existe um produto excluído com esse identificador (ele aparece em pedidos antigos). Use outro identificador.')
+    }
+  }
+  return rethrow(error)
 }
 
 /** Traduz os erros conhecidos do Prisma para mensagens ao usuário. */
