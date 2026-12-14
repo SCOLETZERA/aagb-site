@@ -1,0 +1,25 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, system-ui, sans-serif; background: #f5f5f7; color: #1a1a1a; padding-bottom: 70px; }
+.app { max-width: 600px; margin: 0 auto; padding: 16px; }
+.header { background: linear-gradient(135deg, #d32f2f, #ff6f00); color: white; padding: 20px; border-radius: 12px; margin-bottom: 16px; text-align: center; }
+.header h1 { font-size: 22px; }
+.header p { font-size: 13px; opacity: 0.9; margin-top: 4px; }
+.card { background: white; border-radius: 12px; padding: 16px; margin-bottom: 12px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+.chars { font-size: 28px; font-weight: 600; }
+.pinyin { color: #d32f2f; font-style: italic; margin-top: 4px; }
+.trad { font-size: 16px; margin-top: 8px; }
+.expl { font-size: 13px; color: #666; margin-top: 8px; line-height: 1.4; }
+.exemplo { margin-top: 10px; padding: 10px; background: #fafafa; border-left: 3px solid #d32f2f; border-radius: 4px; font-size: 13px; }
+.exemplo .chars { font-size: 16px; }
+.nav { position: fixed; bottom: 0; left: 0; right: 0; background: white; display: flex; border-top: 1px solid #ddd; padding: 8px 0; }
+.nav button { flex: 1; background: none; border: none; padding: 8px; font-size: 13px; color: #666; cursor: pointer; }
+.nav button.active { color: #d32f2f; font-weight: 600; }
+.quiz-btn { width: 100%; padding: 14px; background: #d32f2f; color: white; border: none; border-radius: 10px; font-size: 16px; font-weight: 600; cursor: pointer; margin-bottom: 12px; }
+.quiz-btn:disabled { opacity: 0.5; }
+.input { width: 100%; padding: 12px; border: 2px solid #ddd; border-radius: 10px; font-size: 16px; margin-bottom: 10px; }
+.input:focus { border-color: #d32f2f; outline: none; }
+.feedback { padding: 12px; border-radius: 10px; margin-top: 10px; font-weight: 600; }
+.feedback.ok { background: #e8f5e9; color: #2e7d32; }
+.feedback.err { background: #ffebee; color: #c62828; }
+.loading { text-align: center; padding: 40px; color: #999; }
+.error { background: #ffebee; color: #c62828; padding: 12px; border-radius: 10px; }
