@@ -148,7 +148,7 @@ function Perfil({ s }) {
   }
   return (
     <div className="pad">
-      <div className="card perfil-cab"><Selo texto="我" tamanho={64} /><div><h2>Aprendiz</h2><span className="mini">Nível: {nPal < 30 ? "入门 Iniciante" : nPal < 80 ? "基础 Básico" : "进步 Intermediário"}</span></div></div>
+      <div className="card perfil-cab"><Selo texto="我" tamanho={64} /><div><h2>Aprendiz</h2><span className="mini">Nível: {nPal < 30 ? "入门 Iniciante" : nPal < 100 ? "基础 Básico" : nPal < 220 ? "进步 Intermediário" : "二级 HSK 2"}</span></div></div>
       <div className="stats">
         <div className="card"><b>🔥 {s.streak}</b><span>ofensiva</span></div>
         <div className="card"><b>🏆 {s.melhor}</b><span>melhor</span></div>
