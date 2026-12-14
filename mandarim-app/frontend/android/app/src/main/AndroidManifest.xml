@@ -42,4 +42,5 @@
     <!-- Permissões mínimas: o app é 100% offline (sem INTERNET). -->
 
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.VIBRATE" />
 </manifest>
