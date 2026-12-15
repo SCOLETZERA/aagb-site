@@ -1,5 +1,7 @@
-@font-face { font-family: "Cursiva"; font-style: normal; font-weight: 100 500; font-display: swap; size-adjust: 92%; src: url("/fonts/playwrite-us-trad-latin-400-normal.woff2") format("woff2"); }
-@font-face { font-family: "Cursiva"; font-style: normal; font-weight: 600 900; font-display: swap; size-adjust: 92%; src: url("/fonts/playwrite-us-trad-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Cursiva"; font-style: normal; font-weight: 100 500; font-display: swap; src: url("/fonts/playpen-sans-latin-400-normal.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "Cursiva"; font-style: normal; font-weight: 600 900; font-display: swap; src: url("/fonts/playpen-sans-latin-700-normal.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "Cursiva"; font-style: normal; font-weight: 100 500; font-display: swap; src: url("/fonts/playpen-sans-latin-ext-400-normal.woff2") format("woff2"); unicode-range: U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "Cursiva"; font-style: normal; font-weight: 600 900; font-display: swap; src: url("/fonts/playpen-sans-latin-ext-700-normal.woff2") format("woff2"); unicode-range: U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
 :root {
   --fundo1:#cbb5c9; --fundo2:#b99bb8; --creme:#f6ece5; --lateral:#e9d9d8; --cartao:#e0cfd6; --cartao2:#ead9de;
   --ameixa:#967a96; --ameixa-e:#7d617f; --texto:#5b3b5e; --suave:#8c6f8e; --borda:#d3bcc8; --branco:#fbf5f1;
@@ -7,7 +9,7 @@
 }
 * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
 html, body { min-height: 100%; }
-body { font-family: "Cursiva","Playwrite US Trad","Segoe Script","Snell Roundhand",cursive,"Noto Sans SC","PingFang SC",sans-serif; font-synthesis: none; color: var(--texto);
+body { font-family: "Cursiva","Playpen Sans","Segoe Script","Snell Roundhand",cursive,"Noto Sans SC","PingFang SC",sans-serif; font-synthesis: none; color: var(--texto);
   background: linear-gradient(160deg,var(--fundo1),var(--fundo2)) fixed; line-height: 1.4; }
 button { font-family: inherit; cursor: pointer; color: inherit; min-height: 48px; }
 h1,h2,h3 { font-weight: 600; }

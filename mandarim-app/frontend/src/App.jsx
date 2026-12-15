@@ -434,7 +434,7 @@ function Perfil({ s, pedirReset }) {
           <li>Vocabulário: listas HSK 3.0 (níveis 1–6 e 7–9) do projeto complete-hsk-vocabulary (licença MIT). Os níveis 7–9 formam uma lista única e aqui estão divididos em três etapas (Avançado I, II e III) por frequência.</li>
           <li>Significados em português das palavras HSK 3–9 foram traduzidos automaticamente (Bergamot / Firefox Translations) e podem ter imperfeições; o inglês original aparece na aba Escrever.</li>
           <li>Traços dos caracteres: hanzi-writer-data / Make Me a Hanzi (Arphic Public License) e hanzi-writer (MIT).</li>
-          <li>Voz: Kokoro (Apache-2.0), gerada previamente e guardada no app. Fonte cursiva: Playwrite US Trad (OFL). Músicas: composições originais.</li>
+          <li>Voz: Kokoro (Apache-2.0), gerada previamente e guardada no app. Fonte cursiva: Playpen Sans (OFL). Músicas: composições originais.</li>
         </ul>
       </details>
       <button className="btn-ghost cheio" onClick={pedirReset}>Reiniciar progresso</button>
