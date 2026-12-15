@@ -1,12 +1,14 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { App as CapApp } from "@capacitor/app";
 import { UNIDADES, SECOES, TONS, PROVERBIOS, ELOGIOS } from "./data.js";
-import { montarLicao, revisaoDePalavras, TODAS_PALAVRAS } from "./exercicios.js";
-import { useEstado, ganharXP, concluirLicao, ajustarForca, definir, reiniciar } from "./store.js";
+import { montarLicao, montarTesteNivel, revisaoDePalavras, TODAS_PALAVRAS } from "./exercicios.js";
+import { useEstado, ganharXP, concluirLicao, ajustarForca, definir, reiniciar, ler } from "./store.js";
 import { configurarLembrete } from "./notif.js";
 import { falar } from "./tts.js";
 import { useMusica, FAIXAS, todas, tocar, alternar, proxima, volume, aleatorio, adicionarMusicas, removerMusica } from "./musica.js";
 import Licao from "./Licao.jsx";
+import Escrever from "./Escrever.jsx";
+import { carregarHSK } from "./hsk.js";
 
 const PARTES = [{ n: 1, nome: "Palavras 1" }, { n: 2, nome: "Palavras 2" }, { n: 3, nome: "Frases" }, { n: 4, nome: "Teste" }];
 const MESES = ["Janeiro", "Fevereiro", "Março", "Abril", "Maio", "Junho", "Julho", "Agosto", "Setembro", "Outubro", "Novembro", "Dezembro"];
@@ -24,9 +26,24 @@ function palavrasAprendidas(s) {
   });
   return out;
 }
+// unidade liberada: a primeira, ou teste da anterior feito, ou início de seção pulado por teste de nível
+function liberada(s, ui) {
+  if (ui === 0) return true;
+  const u = UNIDADES[ui], ant = UNIDADES[ui - 1];
+  if (s.feitas[ant.id + "-4"]) return true;
+  return ant.secao !== u.secao && !!(s.pulos && s.pulos[u.secao]);
+}
+function ultimaLiberada(s) {
+  let lo = 0;
+  for (let ui = 0; ui < UNIDADES.length; ui++) if (liberada(s, ui)) lo = ui;
+  return lo;
+}
 function proximasEtapas(s, n) {
   const out = [];
-  for (let ui = 0; ui < UNIDADES.length && out.length < n; ui++) for (const pt of PARTES) if (!s.feitas[`${UNIDADES[ui].id}-${pt.n}`] && out.length < n) out.push({ ui, u: UNIDADES[ui], pt });
+  for (let ui = ultimaLiberada(s); ui < UNIDADES.length && out.length < n; ui++) {
+    if (!liberada(s, ui)) break;
+    for (const pt of PARTES) if (!s.feitas[`${UNIDADES[ui].id}-${pt.n}`] && out.length < n) out.push({ ui, u: UNIDADES[ui], pt });
+  }
   return out;
 }
 
@@ -51,6 +68,7 @@ const Icone = ({ nome }) => {
     aulas: "M3 10l9-6 9 6v2H3zM5 13h14v7H5z",
     revisar: "M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.5 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z",
     musica: "M9 18V6l11-2v12M9 18a3 3 0 11-6 0 3 3 0 016 0zm11-2a3 3 0 11-6 0 3 3 0 016 0z",
+    escrever: "M3 17.2V21h3.8L18 9.8 14.2 6zM20.7 7.1a1 1 0 000-1.4l-2.4-2.4a1 1 0 00-1.4 0l-1.9 1.9 3.8 3.8z",
     perfil: "M12 12a4.5 4.5 0 100-9 4.5 4.5 0 000 9zM4 21a8 8 0 0116 0z",
   }[nome];
   return <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d={d} /></svg>;
@@ -161,7 +179,7 @@ function Painel({ s, iniciar, irAulas, irMusica }) {
 
       <section className="area-aneis">
         <Anel pct={meta} cor="#e0678a" titulo="Meta de hoje" sub={`${s.xpHoje}/${s.meta} XP`} />
-        <Anel pct={Math.round((nPal / TODAS_PALAVRAS.length) * 100)} cor="#8fc7c4" titulo="Palavras" sub={`${nPal}/${TODAS_PALAVRAS.length}`} />
+        <Anel pct={Math.round((nPal / Math.max(1, TODAS_PALAVRAS.length)) * 100)} cor="#8fc7c4" titulo="Palavras" sub={`${nPal}/${TODAS_PALAVRAS.length}`} />
         <Anel pct={Math.round((etapas / (UNIDADES.length * 4)) * 100)} cor="#f4b650" titulo="Curso" sub={`${etapas}/${UNIDADES.length * 4}`} />
       </section>
 
@@ -192,15 +210,15 @@ function Painel({ s, iniciar, irAulas, irMusica }) {
       <section className="area-unid">
         <div className="cab-sec"><h3>Minhas unidades</h3><button className="ver-mais" onClick={irAulas}>Ver todas ›</button></div>
         <div className="carrossel">
-          {UNIDADES.map((u, ui) => {
+          {UNIDADES.map((u, ui) => ({ u, ui })).slice(Math.max(0, (prox[0] ? prox[0].ui : 0) - 2), (prox[0] ? prox[0].ui : 0) + 12).map(({ u, ui }) => {
             const feitas = PARTES.filter((pt) => s.feitas[`${u.id}-${pt.n}`]).length;
-            const liberada = ui === 0 || !!s.feitas[UNIDADES[ui - 1].id + "-4"];
+            const liberadaU = liberada(s, ui);
             return (
-              <button key={u.id} disabled={!liberada} className="proj" style={{ "--h": (ui * 37) % 360 }} onClick={irAulas}>
+              <button key={u.id} disabled={!liberadaU} className="proj" style={{ "--h": (ui * 37) % 360 }} onClick={irAulas}>
                 <span className="proj-selo" lang="zh">{u.icone}</span>
                 <b>{u.titulo}</b>
                 <span className="barra mini-b"><span style={{ width: (feitas / 4) * 100 + "%" }} /></span>
-                <small>{liberada ? `${feitas}/4 etapas` : "🔒 bloqueada"}</small>
+                <small>{liberadaU ? `${feitas}/4 etapas` : "🔒 bloqueada"}</small>
               </button>
             );
           })}
@@ -210,46 +228,66 @@ function Painel({ s, iniciar, irAulas, irMusica }) {
   );
 }
 
-function Aulas({ s, iniciar }) {
+function Aulas({ s, iniciar, testarNivel }) {
   const prox = proximasEtapas(s, 1)[0];
-  const desbloqueada = (ui) => ui === 0 || !!s.feitas[UNIDADES[ui - 1].id + "-4"];
+  const [secAberta, setSecAberta] = useState(prox ? prox.u.secao : SECOES[0].id);
   const [aberta, setAberta] = useState(prox ? prox.ui : 0);
   const refAberta = useRef(null);
   useEffect(() => { if (prox && prox.ui > 1) refAberta.current?.scrollIntoView({ block: "start", behavior: "smooth" }); }, []);
   return (
     <div>
       <h2 className="titulo-pg">Minhas aulas</h2>
-      {SECOES.map((sec) => (
-        <div key={sec.id}>
-          <div className="secao" style={{ "--cor": sec.cor }}>{sec.nome}</div>
-          {UNIDADES.map((u, ui) => u.secao !== sec.id ? null : (
-            <div key={u.id} ref={aberta === ui ? refAberta : null} className={"unidade" + (desbloqueada(ui) ? "" : " trancada")}>
-              <button className="unidade-cab" aria-expanded={aberta === ui} disabled={!desbloqueada(ui)} onClick={() => setAberta(aberta === ui ? -1 : ui)}>
-                <span className="selo" lang="zh">{u.icone}</span>
-                <span className="un-txt"><b>Unidade {ui + 1} · {u.titulo}</b><span>{desbloqueada(ui) ? u.desc : "Passe no teste da unidade anterior"}</span></span>
-                <span className="un-st">{desbloqueada(ui) ? (s.feitas[u.id + "-4"] ? "✅" : aberta === ui ? "▴" : "▾") : "🔒"}</span>
-              </button>
-              {aberta === ui && desbloqueada(ui) && (
-                <div className="nos">
-                  {PARTES.map((pt) => {
-                    const id = `${u.id}-${pt.n}`;
-                    const lib = pt.n === 1 || !!s.feitas[`${u.id}-${pt.n - 1}`];
-                    const est = s.feitas[id] || 0;
-                    const atual = prox && prox.u.id === u.id && prox.pt.n === pt.n;
-                    return (
-                      <button key={id} disabled={!lib} className={"no" + (est ? " feito" : "") + (pt.n === 4 ? " teste" : "") + (atual ? " atual" : "")} onClick={() => iniciar({ id, u: u.id, parte: pt.n })}>
-                        <span className="no-c">{pt.n === 4 ? "📜" : est ? "★" : pt.n}</span>
-                        <span className="no-n">{pt.nome}<small>{!lib ? "🔒 bloqueado" : est ? "refazer" : atual ? "próxima" : ""}</small></span>
-                        <span className="est">{"★".repeat(est)}{"☆".repeat(Math.max(0, 3 - est))}</span>
-                      </button>
-                    );
-                  })}
+      {SECOES.map((sec) => {
+        const us = UNIDADES.map((u, ui) => ({ u, ui })).filter((x) => x.u.secao === sec.id);
+        if (!us.length) return null;
+        const feitas = us.filter((x) => s.feitas[x.u.id + "-4"]).length;
+        const aberto = secAberta === sec.id;
+        const livre = liberada(s, us[0].ui);
+        return (
+          <div key={sec.id}>
+            <button className="secao secao-btn" style={{ "--cor": sec.cor }} aria-expanded={aberto} onClick={() => setSecAberta(aberto ? "" : sec.id)}>
+              <span>{sec.nome}</span><small>{feitas}/{us.length} {aberto ? "▴" : "▾"}</small>
+            </button>
+            {aberto && sec.gerada && !livre && (
+              <div className="cartao pular">
+                <b>Já sabe este nível?</b>
+                <span className="mini">Faça um teste com 20 perguntas. Com no máximo 3 erros você pula direto para cá.</span>
+                <button className="btn pequeno" onClick={() => testarNivel(sec.id)}>⏩ Teste de nível</button>
+              </div>
+            )}
+            {aberto && us.map(({ u, ui }) => {
+              const lib = liberada(s, ui);
+              return (
+                <div key={u.id} ref={aberta === ui ? refAberta : null} className={"unidade" + (lib ? "" : " trancada")}>
+                  <button className="unidade-cab" aria-expanded={aberta === ui} disabled={!lib} onClick={() => setAberta(aberta === ui ? -1 : ui)}>
+                    <span className="selo" lang="zh">{u.icone}</span>
+                    <span className="un-txt"><b>Unidade {ui + 1} · {u.titulo}</b><span lang={lib ? undefined : "pt"}>{lib ? u.desc : "Passe no teste da unidade anterior"}</span></span>
+                    <span className="un-st">{lib ? (s.feitas[u.id + "-4"] ? "✅" : aberta === ui ? "▴" : "▾") : "🔒"}</span>
+                  </button>
+                  {aberta === ui && lib && (
+                    <div className="nos">
+                      {PARTES.map((pt) => {
+                        const id = `${u.id}-${pt.n}`;
+                        const lb = pt.n === 1 || !!s.feitas[`${u.id}-${pt.n - 1}`];
+                        const est = s.feitas[id] || 0;
+                        const atual = prox && prox.u.id === u.id && prox.pt.n === pt.n;
+                        const nome = u.gerada && pt.n === 3 ? "Revisão" : pt.nome;
+                        return (
+                          <button key={id} disabled={!lb} className={"no" + (est ? " feito" : "") + (pt.n === 4 ? " teste" : "") + (atual ? " atual" : "")} onClick={() => iniciar({ id, u: u.id, parte: pt.n })}>
+                            <span className="no-c">{pt.n === 4 ? "📜" : est ? "★" : pt.n}</span>
+                            <span className="no-n">{nome}<small>{!lb ? "🔒 bloqueado" : est ? "refazer" : atual ? "próxima" : ""}</small></span>
+                            <span className="est">{"★".repeat(est)}{"☆".repeat(Math.max(0, 3 - est))}</span>
+                          </button>
+                        );
+                      })}
+                    </div>
+                  )}
                 </div>
-              )}
-            </div>
-          ))}
-        </div>
-      ))}
+              );
+            })}
+          </div>
+        );
+      })}
     </div>
   );
 }
@@ -258,7 +296,9 @@ function Revisar({ s, treinar }) {
   const ap = palavrasAprendidas(s);
   const fracas = [...ap].sort((a, b) => (s.forca[a.h] || 0) - (s.forca[b.h] || 0));
   const [q, setQ] = useState("");
-  const lista = fracas.filter((w) => !q || w.h.includes(q) || w.p.toLowerCase().includes(q.toLowerCase()) || w.t.toLowerCase().includes(q.toLowerCase()));
+  const [lim, setLim] = useState(60);
+  const todas = fracas.filter((w) => !q || w.h.includes(q) || w.p.toLowerCase().includes(q.toLowerCase()) || w.t.toLowerCase().includes(q.toLowerCase()));
+  const lista = todas.slice(0, lim);
   const som = { mā: "妈", má: "麻", mǎ: "马", mà: "骂", ma: "吗" };
   return (
     <div>
@@ -277,6 +317,7 @@ function Revisar({ s, treinar }) {
           <span className="forca" aria-label={`Força ${s.forca[w.h] || 0} de 5`}>{"●".repeat(s.forca[w.h] || 0)}{"○".repeat(5 - (s.forca[w.h] || 0))}</span>
         </button>
       ))}
+      {todas.length > lim && <button className="btn-ghost cheio" onClick={() => setLim(lim + 100)}>Mostrar mais ({todas.length - lim})</button>}
     </div>
   );
 }
@@ -387,6 +428,15 @@ function Perfil({ s, pedirReset }) {
         </div>
         {aviso && <p className="mini erro-t" role="alert">{aviso}</p>}
       </div>
+      <details className="cartao creditos">
+        <summary><b>Sobre e créditos</b></summary>
+        <ul className="mini">
+          <li>Vocabulário: listas HSK 3.0 (níveis 1–6 e 7–9) do projeto complete-hsk-vocabulary (licença MIT). Os níveis 7–9 formam uma lista única e aqui estão divididos em três etapas (Avançado I, II e III) por frequência.</li>
+          <li>Significados em português das palavras HSK 3–9 foram traduzidos automaticamente (Bergamot / Firefox Translations) e podem ter imperfeições; o inglês original aparece na aba Escrever.</li>
+          <li>Traços dos caracteres: hanzi-writer-data / Make Me a Hanzi (Arphic Public License) e hanzi-writer (MIT).</li>
+          <li>Voz: Kokoro (Apache-2.0), gerada previamente e guardada no app. Fonte cursiva: Playwrite US Trad (OFL). Músicas: composições originais.</li>
+        </ul>
+      </details>
       <button className="btn-ghost cheio" onClick={pedirReset}>Reiniciar progresso</button>
     </div>
   );
@@ -408,12 +458,12 @@ function Resultado({ r, voltar, repetir }) {
         {falhou ? (
           <>
             <div className="res-icone">📜</div><h1>Quase lá!</h1>
-            <p>Você precisa de 80% para passar e fez {Math.max(0, Math.round((1 - r.erros / Math.max(1, r.total)) * 100))}%. Revise as palavras da unidade e tente de novo — sem limite de tentativas.</p>
+            <p>{r.nivel ? "Para pular este nível são permitidos até 3 erros. Estude as unidades em ordem ou tente de novo — sem limite. Você fez " : "Você precisa de 80% para passar e fez "} {Math.max(0, Math.round((1 - r.erros / Math.max(1, r.total)) * 100))}%.{r.nivel ? "" : " Revise as palavras da unidade e tente de novo — sem limite de tentativas."}</p>
           </>
         ) : (
           <>
             <div className="res-icone pop">{r.estrelas === 3 ? "🌟" : "🌸"}</div>
-            <h1>{r.teste ? "Unidade concluída!" : r.treino ? "Revisão concluída!" : "Lição concluída!"}</h1>
+            <h1>{r.nivel ? "Nível liberado!" : r.teste ? "Unidade concluída!" : r.treino ? "Revisão concluída!" : "Lição concluída!"}</h1>
             <div className="estrelas" aria-label={`${r.estrelas} de 3 estrelas`}>{"★".repeat(r.estrelas || 0)}{"☆".repeat(3 - (r.estrelas || 0))}</div>
             <p className="el">{el}</p>
             <div className="res-xp">+{r.xp} XP</div>
@@ -428,22 +478,31 @@ function Resultado({ r, voltar, repetir }) {
   );
 }
 
-const ABAS = [["painel", "Painel", "painel"], ["aulas", "Aulas", "aulas"], ["revisar", "Revisar", "revisar"], ["musica", "Músicas", "musica"], ["perfil", "Perfil", "perfil"]];
+const ABAS = [["painel", "Painel", "painel"], ["aulas", "Aulas", "aulas"], ["escrever", "Escrever", "escrever"], ["revisar", "Revisar", "revisar"], ["musica", "Músicas", "musica"], ["perfil", "Perfil", "perfil"]];
 
 export default function App() {
   const s = useEstado();
+  const [pronto, setPronto] = useState(false);
+  const [falhou, setFalhou] = useState(false);
+  useEffect(() => { carregarHSK().then(() => setPronto(true)).catch(() => { setFalhou(true); setPronto(true); }); }, []);
   const [aba, setAba] = useState("painel");
   const [ativa, setAtiva] = useState(null);
   const [res, setRes] = useState(null);
   const [modal, setModal] = useState(null);
 
   function iniciar({ id, u, parte }) { setRes(null); setAtiva({ id, u, parte, modo: parte === 4 ? "teste" : "licao", exercicios: montarLicao(u, parte) }); }
+  function testarNivel(secao) { setRes(null); setAtiva({ id: "nivel-" + secao, secao, modo: "nivel", exercicios: montarTesteNivel(secao) }); }
   function treinar(palavras) { setAtiva({ id: null, modo: "treino", exercicios: revisaoDePalavras(palavras) }); }
 
   function fim(r) {
     const a = ativa; setAtiva(null);
     const total = Math.max(1, r.total);
     if (a.modo === "treino") { const xp = 5 + r.acertos; ganharXP(xp); return setRes({ ...r, treino: true, xp, estrelas: r.erros === 0 ? 3 : 2 }); }
+    if (a.modo === "nivel") {
+      const passou = r.erros <= 3, xp = passou ? 40 + r.acertos : 5;
+      if (passou) { definir({ pulos: { ...ler().pulos, [a.secao]: true } }); ganharXP(xp); }
+      return setRes({ ...r, teste: true, nivel: true, passou, estrelas: passou ? (r.erros === 0 ? 3 : 2) : 1, xp, refazer: a });
+    }
     if (a.modo === "teste") {
       const passou = r.erros <= Math.floor(total * 0.2);
       const estrelas = r.erros === 0 ? 3 : r.erros <= 1 ? 2 : 1;
@@ -472,9 +531,10 @@ export default function App() {
   }, []);
 
   let tela;
-  if (!s.boasVindas) tela = <BoasVindas onComeco={(meta, nome) => definir({ meta, nome, boasVindas: true })} />;
+  if (!pronto) tela = <div className="carregando" role="status">汉 <span>Carregando o vocabulário…</span></div>;
+  else if (!s.boasVindas) tela = <BoasVindas onComeco={(meta, nome) => definir({ meta, nome, boasVindas: true })} />;
   else if (ativa) tela = <Licao key={ativa.id + ativa.modo} exercicios={ativa.exercicios} modo={ativa.modo} onAcerto={ajustarForca} onSair={() => setModal("sair")} onFim={fim} />;
-  else if (res) tela = <Resultado r={res} voltar={() => setRes(null)} repetir={res.refazer ? () => iniciar(res.refazer) : null} />;
+  else if (res) tela = <Resultado r={res} voltar={() => setRes(null)} repetir={res.refazer ? () => (res.nivel ? testarNivel(res.refazer.secao) : iniciar(res.refazer)) : null} />;
   else tela = (
     <div className="shell">
       <div className="janela">
@@ -494,7 +554,8 @@ export default function App() {
           </header>
           <main>
             {aba === "painel" && <Painel s={s} iniciar={iniciar} irAulas={() => setAba("aulas")} irMusica={() => setAba("musica")} />}
-            {aba === "aulas" && <Aulas s={s} iniciar={iniciar} />}
+            {aba === "aulas" && <Aulas s={s} iniciar={iniciar} testarNivel={testarNivel} />}
+            {aba === "escrever" && <Escrever aprendidas={palavrasAprendidas(s)} />}
             {aba === "revisar" && <Revisar s={s} treinar={treinar} />}
             {aba === "musica" && <Musicas />}
             {aba === "perfil" && <Perfil s={s} pedirReset={() => setModal("reset")} />}

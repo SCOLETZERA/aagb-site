@@ -11,6 +11,7 @@
   "dependencies": {
     "@capacitor/app": "^5.0.8",
     "@capacitor/local-notifications": "^5.0.8",
+    "hanzi-writer": "^3.7.3",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
   },

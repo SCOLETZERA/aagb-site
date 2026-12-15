@@ -7,7 +7,7 @@ const ontem = () => { const d = new Date(Date.now() - 864e5); return `${d.getFul
 
 const inicial = () => ({
   xp: 0, streak: 0, melhor: 0, ultimoDia: "", xpHoje: 0, dia: hoje(), meta: 30,
-  boasVindas: false, nome: "", foto: "", dias: [],
+  boasVindas: false, nome: "", foto: "", dias: [], pulos: {}, escritos: 0,
   prefs: { auto: true, vibrar: true },
   feitas: {},        // id da lição -> estrelas (1-3)
   forca: {},         // palavra -> 0..5

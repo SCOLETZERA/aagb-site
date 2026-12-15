@@ -1,7 +1,14 @@
 import { UNIDADES } from "./data.js";
 
-export const TODAS_PALAVRAS = UNIDADES.flatMap((u) => u.palavras.map((w) => ({ ...w, u: u.id })));
-export const TODAS_FRASES = UNIDADES.flatMap((u) => u.frases.map((f) => ({ ...f, u: u.id })));
+export let TODAS_PALAVRAS = [];
+export let TODAS_FRASES = [];
+export const MAPA_PALAVRAS = new Map();
+export function reconstruirPalavras() {
+  TODAS_PALAVRAS = UNIDADES.flatMap((u) => u.palavras.map((w) => ({ ...w, u: u.id, secao: u.secao })));
+  TODAS_FRASES = UNIDADES.flatMap((u) => u.frases.map((f) => ({ ...f, u: u.id })));
+  MAPA_PALAVRAS.clear(); TODAS_PALAVRAS.forEach((w) => { if (!MAPA_PALAVRAS.has(w.h)) MAPA_PALAVRAS.set(w.h, w); });
+}
+reconstruirPalavras();
 
 const emb = (a) => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const amostra = (a, n) => emb(a).slice(0, n);
@@ -38,9 +45,13 @@ function exFrase(f, pool) {
   return { tipo: "ordenar", titulo: "Ouça e monte a frase", destaque: "🔊", falar: f.h, auto: true, tokens: emb([...f.tokens]), certa: f.tokens, resposta: `${f.h}  (${f.t})`, h: null };
 }
 
+function poolDaUnidade(u) {
+  const mesmaSecao = TODAS_PALAVRAS.filter((w) => w.secao === u.secao);
+  return u.palavras.concat(amostra(mesmaSecao.length > 30 ? mesmaSecao : TODAS_PALAVRAS, 24));
+}
 export function montarLicao(unidade, parte) {
   const u = UNIDADES.find((x) => x.id === unidade);
-  const pool = TODAS_PALAVRAS.filter((w) => u.palavras.some((p) => p.h === w.h)).concat(amostra(TODAS_PALAVRAS, 20));
+  const pool = poolDaUnidade(u);
   const fpool = TODAS_FRASES;
   if (parte === 1 || parte === 2) {
     const ws = parte === 1 ? u.palavras.slice(0, 5) : u.palavras.slice(5);
@@ -48,16 +59,26 @@ export function montarLicao(unidade, parte) {
     const ex = emb(ws.flatMap((w) => [exPalavra(w, pool), exPalavra(w, pool)]));
     return [...cartas, ...ex.slice(0, 6), exPares(ws), ...ex.slice(6)];
   }
+  if (parte === 3 && !u.frases.length) {  // unidades de vocabulário: revisão das 10 palavras
+    return emb([...u.palavras.map((w) => exPalavra(w, pool)), exPares(u.palavras.slice(0, 5)), exPares(u.palavras.slice(5))]);
+  }
   if (parte === 3) {
     const ex = u.frases.flatMap((f) => [exFrase(f, fpool), exFrase(f, fpool)]);
     return [...emb(ex), ...amostra(u.palavras, 3).map((w) => exPalavra(w, pool))];
   }
   // parte 4 = teste da unidade
-  const ex = [...amostra(u.palavras, 8).map((w) => exPalavra(w, pool)), ...u.frases.map((f) => exFrase(f, fpool)), exPares(amostra(u.palavras, 5))];
+  const ex = [...amostra(u.palavras, u.frases.length ? 8 : 10).map((w) => exPalavra(w, pool)), ...u.frases.map((f) => exFrase(f, fpool)), exPares(amostra(u.palavras, 5))];
   return emb(ex);
 }
 
 export function revisaoDePalavras(palavras) {
   const pool = TODAS_PALAVRAS;
   return emb([...palavras.slice(0, 8).map((w) => exPalavra(w, pool)), exPares(amostra(palavras, 5))]);
+}
+
+// Teste de nível: 20 perguntas com palavras sorteadas da seção inteira (para pular direto para ela)
+export function montarTesteNivel(secaoId) {
+  const ws = TODAS_PALAVRAS.filter((w) => w.secao === secaoId);
+  const pool = ws.length > 40 ? ws : TODAS_PALAVRAS;
+  return [...amostra(ws, 17).map((w) => exPalavra(w, pool)), exPares(amostra(ws, 5)), exPares(amostra(ws, 5)), exPares(amostra(ws, 5))];
 }
