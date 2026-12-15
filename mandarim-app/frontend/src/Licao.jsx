@@ -166,7 +166,7 @@ export default function Licao({ exercicios, modo, onAcerto, onSair, onFim }) {
   const props = { ex, resposta, onResp: registrar, onContinuar: proximo };
 
   return (
-    <div className="licao">
+    <div className="shell"><div className="janela licao">
       <div className="licao-topo">
         <button className="x" aria-label="Sair da lição" onClick={onSair}>✕</button>
         <div className="barra" role="progressbar" aria-valuenow={pct} aria-valuemin="0" aria-valuemax="100"><div style={{ width: pct + "%" }} /></div>
@@ -178,6 +178,6 @@ export default function Licao({ exercicios, modo, onAcerto, onSair, onFim }) {
       {ex.tipo === "digitar" && <Digitar key={i + "-" + fila.length} {...props} />}
       {ex.tipo === "ordenar" && <Ordenar key={i + "-" + fila.length} {...props} />}
       {ex.tipo === "pares" && <Pares key={i} ex={ex} onNext={(ok) => { const a = acertos + (ok ? 1 : 0), e = erros + (ok ? 0 : 1); setAcertos(a); setErros(e); if (i + 1 >= fila.length) terminar(a, e); else setI(i + 1); }} />}
-    </div>
+    </div></div>
   );
 }

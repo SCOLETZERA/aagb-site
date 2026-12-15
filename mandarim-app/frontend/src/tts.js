@@ -1,4 +1,5 @@
 // Voz de mandarim embutida (arquivos em public/audio); usa a voz do sistema como reserva.
+import { duck } from "./musica.js";
 let manifesto = null;
 const carga = fetch("audio/manifest.json").then((r) => r.json()).then((m) => { manifesto = m; }).catch(() => {});
 let atual = null;
@@ -23,6 +24,9 @@ export async function falar(texto, lento = false) {
       if (atual) atual.pause();
       atual = new Audio("audio/" + arq);
       atual.playbackRate = lento ? 0.65 : 1;
+      duck(true);
+      atual.onended = () => duck(false);
+      atual.onpause = () => duck(false);
       await atual.play();
       return true;
     } catch { /* cai para a voz do sistema */ }

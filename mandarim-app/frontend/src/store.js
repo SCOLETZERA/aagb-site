@@ -7,7 +7,7 @@ const ontem = () => { const d = new Date(Date.now() - 864e5); return `${d.getFul
 
 const inicial = () => ({
   xp: 0, streak: 0, melhor: 0, ultimoDia: "", xpHoje: 0, dia: hoje(), meta: 30,
-  boasVindas: false,
+  boasVindas: false, nome: "", dias: [],
   prefs: { auto: true, vibrar: true },
   feitas: {},        // id da lição -> estrelas (1-3)
   forca: {},         // palavra -> 0..5
@@ -38,6 +38,7 @@ export const ler = () => estado;
 export function ganharXP(n) {
   normalizar();
   estado.xp += n; estado.xpHoje += n;
+  if (!estado.dias.includes(hoje())) estado.dias = [...estado.dias.slice(-400), hoje()];
   if (estado.ultimoDia !== hoje()) { estado.streak += 1; estado.ultimoDia = hoje(); estado.melhor = Math.max(estado.melhor, estado.streak); }
   salvar();
 }
