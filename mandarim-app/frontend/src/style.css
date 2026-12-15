@@ -1,3 +1,5 @@
+@font-face { font-family: "Cursiva"; font-style: normal; font-weight: 100 500; font-display: swap; size-adjust: 92%; src: url("/fonts/playwrite-us-trad-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Cursiva"; font-style: normal; font-weight: 600 900; font-display: swap; size-adjust: 92%; src: url("/fonts/playwrite-us-trad-latin-400-normal.woff2") format("woff2"); }
 :root {
   --fundo1:#cbb5c9; --fundo2:#b99bb8; --creme:#f6ece5; --lateral:#e9d9d8; --cartao:#e0cfd6; --cartao2:#ead9de;
   --ameixa:#967a96; --ameixa-e:#7d617f; --texto:#5b3b5e; --suave:#8c6f8e; --borda:#d3bcc8; --branco:#fbf5f1;
@@ -5,7 +7,7 @@
 }
 * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
 html, body { min-height: 100%; }
-body { font-family: "Nunito","Quicksand","Segoe UI",system-ui,"Noto Sans SC","PingFang SC",sans-serif; color: var(--texto);
+body { font-family: "Cursiva","Playwrite US Trad","Segoe Script","Snell Roundhand",cursive,"Noto Sans SC","PingFang SC",sans-serif; font-synthesis: none; color: var(--texto);
   background: linear-gradient(160deg,var(--fundo1),var(--fundo2)) fixed; line-height: 1.4; }
 button { font-family: inherit; cursor: pointer; color: inherit; min-height: 48px; }
 h1,h2,h3 { font-weight: 600; }
@@ -156,3 +158,18 @@ button:focus-visible, input:focus-visible { outline: 3px solid var(--rosa); outl
   .cal-dia.estudou { color: #20162b; } .nav button.active { color: var(--texto); }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+
+/* Fonte cursiva para o texto; os caracteres chineses usam fonte própria, mais legível para estudo */
+[lang="zh"], .hanzi-gg, .hanzi-g, .hz { font-family: "Noto Serif CJK SC","Noto Serif SC","Songti SC","Noto Sans CJK SC","Noto Sans SC",serif; }
+button, input { font-family: inherit; }
+.pinyin, .pinyin-claro { font-style: normal; }
+.avatar.foto { object-fit: cover; border: 3px solid var(--creme); box-shadow: 0 2px 8px rgba(90,50,95,.25); }
+.avatar-btn { position: relative; background: none; border: none; padding: 0; min-height: 0; width: 72px; height: 72px; border-radius: 50%; flex: none; }
+.avatar-cam { position: absolute; right: -4px; bottom: -4px; background: var(--ameixa-e); border-radius: 50%; width: 28px; height: 28px; display: grid; place-items: center; font-size: 14px; }
+.foto-acoes { display: flex; gap: 8px; margin-top: 6px; flex-wrap: wrap; } .foto-acoes .chip { min-height: 40px; font-size: 13px; }
+.nome-in { font-weight: 600; }
+
+/* legibilidade da cursiva */
+.ola { text-transform: none; letter-spacing: .5px; font-size: 22px; line-height: 1.25; }
+.mini { font-size: 14px; } .nav button { font-size: 12px; } .stat-t, .stat-s { font-size: 13px; } .no-n small, .un-txt span, .prox-t small, .player-info small, .faixa-txt small { font-size: 13px; }
+body { line-height: 1.5; }

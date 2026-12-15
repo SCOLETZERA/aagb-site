@@ -30,6 +30,20 @@ function proximasEtapas(s, n) {
   return out;
 }
 
+/* ---------- foto de perfil ---------- */
+async function prepararFoto(arquivo) {
+  if (!arquivo.type.startsWith("image/")) throw new Error("Escolha um arquivo de imagem.");
+  if (arquivo.size > 25 * 1024 * 1024) throw new Error("Imagem muito grande (máx. 25 MB).");
+  const url = URL.createObjectURL(arquivo);
+  try {
+    const img = await new Promise((ok, erro) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => erro(new Error("Não consegui abrir essa imagem. Tente JPG ou PNG.")); i.src = url; });
+    const L = 320, c = document.createElement("canvas"); c.width = c.height = L;
+    const lado = Math.min(img.naturalWidth, img.naturalHeight);
+    c.getContext("2d").drawImage(img, (img.naturalWidth - lado) / 2, (img.naturalHeight - lado) / 2, lado, lado, 0, 0, L, L);
+    return c.toDataURL("image/jpeg", 0.85);
+  } finally { URL.revokeObjectURL(url); }
+}
+
 /* ---------- peças de interface ---------- */
 const Icone = ({ nome }) => {
   const d = {
@@ -42,7 +56,8 @@ const Icone = ({ nome }) => {
   return <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d={d} /></svg>;
 };
 
-function Avatar({ tamanho = 52 }) {
+function Avatar({ tamanho = 52, foto }) {
+  if (foto) return <img className="avatar foto" src={foto} width={tamanho} height={tamanho} alt="Sua foto de perfil" />;
   return (
     <svg className="avatar" width={tamanho} height={tamanho} viewBox="0 0 64 64" aria-hidden="true">
       <defs><linearGradient id="av" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6a6b8" /><stop offset="1" stop-color="#8a6a9a" /></linearGradient></defs>
@@ -331,6 +346,12 @@ function Perfil({ s, pedirReset }) {
   const total = UNIDADES.length * 4;
   const nPal = palavrasAprendidas(s).length;
   const [aviso, setAviso] = useState("");
+  const [erroFoto, setErroFoto] = useState("");
+  const fotoRef = useRef(null);
+  async function escolherFoto(e) {
+    const f = e.target.files[0]; e.target.value = ""; if (!f) return;
+    try { definir({ foto: await prepararFoto(f) }); setErroFoto(""); } catch (x) { setErroFoto(x.message); }
+  }
   async function lembrete(ativo, hora) {
     const ok = await configurarLembrete(ativo, hora);
     definir({ lembrete: { ativo: ativo && ok, hora } });
@@ -339,7 +360,9 @@ function Perfil({ s, pedirReset }) {
   return (
     <div>
       <h2 className="titulo-pg">Perfil</h2>
-      <div className="cartao perfil-cab"><Avatar tamanho={64} /><div><input className="nome-in" maxLength={20} aria-label="Seu nome" placeholder="Seu nome" value={s.nome} onChange={(e) => definir({ nome: e.target.value })} /><span className="mini">Nível: {nPal < 30 ? "入门 Iniciante" : nPal < 100 ? "基础 Básico" : nPal < 220 ? "进步 Intermediário" : "二级 HSK 2"}</span></div></div>
+      <div className="cartao perfil-cab"><button className="avatar-btn" aria-label="Trocar foto de perfil" onClick={() => fotoRef.current?.click()}><Avatar tamanho={72} foto={s.foto} /><span className="avatar-cam" aria-hidden="true">📷</span></button><input ref={fotoRef} type="file" accept="image/*" hidden onChange={escolherFoto} /><div><input className="nome-in" maxLength={20} aria-label="Seu nome" placeholder="Seu nome" value={s.nome} onChange={(e) => definir({ nome: e.target.value })} /><span className="mini">Nível: {nPal < 30 ? "入门 Iniciante" : nPal < 100 ? "基础 Básico" : nPal < 220 ? "进步 Intermediário" : "二级 HSK 2"}</span>
+        <div className="foto-acoes"><button className="chip" onClick={() => fotoRef.current?.click()}>{s.foto ? "Trocar foto" : "Adicionar foto"}</button>{s.foto && <button className="chip" onClick={() => definir({ foto: "" })}>Remover</button>}</div>
+        {erroFoto && <p className="mini erro-t" role="alert">{erroFoto}</p>}</div></div>
       <div className="stats">
         <div className="cartao"><b>🔥 {s.streak}</b><span>ofensiva</span></div>
         <div className="cartao"><b>🏆 {s.melhor}</b><span>melhor</span></div>
@@ -456,14 +479,14 @@ export default function App() {
     <div className="shell">
       <div className="janela">
         <nav className="nav" aria-label="Navegação principal">
-          <div className="nav-logo"><Avatar tamanho={46} /><span className="nav-nome">{s.nome || "Aprendiz"}</span></div>
+          <div className="nav-logo"><Avatar tamanho={46} foto={s.foto} /><span className="nav-nome">{s.nome || "Aprendiz"}</span></div>
           {ABAS.map(([k, n, ic]) => (
             <button key={k} aria-current={aba === k ? "page" : undefined} className={aba === k ? "active" : ""} onClick={() => setAba(k)}><Icone nome={ic} /><span>{n}</span></button>
           ))}
         </nav>
         <div className="conteudo">
           <header className="cab">
-            <h1 className="ola">OLÁ, {(s.nome || "APRENDIZ").toUpperCase()}!</h1>
+            <h1 className="ola">Olá, {s.nome || "Aprendiz"}!</h1>
             <div className="pilulas">
               <span className="pilula" aria-label={`Ofensiva: ${s.streak} dias`}>🔥 {s.streak}</span>
               <span className="pilula" aria-label={`XP total ${s.xp}`}>✨ {s.xp}</span>
