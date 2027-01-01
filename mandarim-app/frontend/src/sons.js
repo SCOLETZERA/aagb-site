@@ -66,16 +66,16 @@ function exFigura(w, pool, desenho) {
   const outras = embaralhar(pool).filter((x, i, l) => x.p !== w.p && x.t !== w.t && desenho(x.h) !== desenho(w.h) && l.findIndex((y) => desenho(y.h) === desenho(x.h)) === i).slice(0, 3);
   return { ...base(w), titulo: "Ouça e toque na figura", auto: true, figs: Object.fromEntries([w, ...outras].map((x) => [x.h, x.t])), opcoes: embaralhar([w.h, ...outras.map((x) => x.h)]), certa: w.h, mostra: w.t };
 }
+/** Como a palavra soa: antes de outro 3º tom, o 3º vira 2º. "shuǐ guǒ" e "shuí guǒ" soam iguais, e uma não pode ser dada como erro da outra. */
+const falado = (p) => p.split(" ").map((x, i, l) => (tomDe(x) === 3 && l[i + 1] && tomDe(l[i + 1]) === 3 ? marcar(semTom(x), 2) : x)).join(" ");
 /** Ver a figura, ouvir e achar o pinyin entre sons parecidos. */
 function exEscrita(w, d) {
   const sil = w.p.split(" "), k = sil.length > 1 ? Math.floor(Math.random() * sil.length) : 0;
   const trocar = (s) => sil.map((y, i) => (i === k ? s : y)).join(" ");
   const x = separarSilaba(sil[k]);
   const sons = parecidas(x.ini, x.fin, d).map((y) => trocar(marcar(y.s, x.tom)));
-  // Antes de outro 3º tom, o 3º soa como 2º (shuǐ guǒ): o 2º não pode ser dado como errado.
-  const sobe = x.tom === 3 && sil[k + 1] && tomDe(sil[k + 1]) === 3;
-  const tons = [1, 2, 3, 4].filter((t) => t !== x.tom && !(sobe && t === 2)).map((t) => trocar(marcar(x.base, t)));
-  const erradas = [...new Set([...embaralhar(sons).slice(0, 2), ...embaralhar(tons)])].filter((y) => y !== w.p).slice(0, 3);
+  const tons = [1, 2, 3, 4].filter((t) => t !== x.tom).map((t) => trocar(marcar(x.base, t)));
+  const erradas = [...new Set([...embaralhar(sons).slice(0, 2), ...embaralhar(tons)])].filter((y) => falado(y) !== falado(w.p)).slice(0, 3);
   return { ...base(w), titulo: "Como se escreve este som?", ilustra: w.h, nome: w.t, auto: true, opcoes: embaralhar([w.p, ...erradas]), certa: w.p };
 }
 /** A mesma sílaba nas quatro melodias. */
