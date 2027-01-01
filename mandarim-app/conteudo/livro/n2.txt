@@ -4,7 +4,7 @@
 林雪: 你 要 多 穿 一点儿 衣服 。 巴西 冬天 冷 吗 ？ | Você precisa se agasalhar mais. O inverno no Brasil é frio?
 安娜: 我 家 那儿 不 冷 ， 冬天 也 有 二十 度 。 | Lá em casa não, mesmo no inverno faz vinte graus.
 林雪: 这儿 快 要 下雪 了 。 | Aqui já vai nevar.
-安娜: 真 的 吗 ？ 我 没 看 过 雪 ！ | Sério? Eu nunca vi neve!
+安娜: 真 的 吗 ？ 我 没 见 过 雪 ！ | Sério? Eu nunca vi neve!
 林雪: 你 的 脸 红 了 ！ 来 ， 喝 杯 热 茶 。 | Seu rosto ficou vermelho! Venha, tome um chá quente.
 安娜: 好 多 了 ， 谢谢 ！ | Bem melhor, obrigada!
 * O 了 no fim da frase avisa a mudança: 天气冷了 = antes não estava frio, agora está.
@@ -112,7 +112,7 @@
 林雪: 因为 昨天 下雨 你 没 带 伞 ， 所以 生病 了 吧 ？ | Será que você ficou doente porque choveu ontem e você estava sem guarda-chuva?
 安娜: 对 … 因为 我 不 舒服 ， 所以 没 去 上课 。 | Foi… Não fui à aula porque não estou bem.
 林雪: 我 带 你 去 医院 看看 吧 。 | Vou te levar ao hospital para dar uma olhada.
-医生: 没关系 ， 是 感冒 。 多 喝 热水 ， 多 休息 ， 这个 药 一 天 吃 三 次 。 | Não é nada, é uma gripe. Beba bastante água quente, descanse e tome este remédio três vezes ao dia.
+医生: 没事 ， 是 感冒 。 多 喝 热水 ， 多 休息 ， 这个 药 一 天 吃 三 次 。 | Não é nada, é uma gripe. Beba bastante água quente, descanse e tome este remédio três vezes ao dia.
 安娜: 谢谢 医生 。 又 是 热水 ！ | Obrigada, doutor. Água quente de novo!
 * 因为…所以…: em chinês as duas palavras convivem na mesma frase.
 * Dores: parte do corpo + 疼: 头疼 (dor de cabeça), 牙疼 (dor de dente).
@@ -158,13 +158,13 @@
 安娜: 对不起 ， 我 在 图书馆 学习 。 | Desculpem, eu estava estudando na biblioteca.
 林雪: 这 是 我 哥哥 送 给 你 的 书 。 | Este é um livro que meu irmão mandou para você.
 安娜: 是 他 的 小说 ！ 上面 写 着 “ 送 给 安娜 ， 慢慢 看 ” 。 | É o romance dele! Está escrito "Para a Ana, leia sem pressa".
-王明: 快 说 你 的 愿望 ！ | Faça logo o seu pedido!
+王明: 快 许愿 吧 ！ | Faça logo um pedido!
 * 就 mostra que foi cedo (第一天就告诉我了); 才, que foi tarde (现在才回来).
 * 送给 + pessoa é presentear; o 给 indica quem recebe.
 * Presentes: evite dar relógio (送钟 soa como "acompanhar o funeral") e guarda-chuva (伞 soa como "separar-se").
 * Num aniversário chinês também se come macarrão comprido, 长寿面, para ter vida longa.
 + 蛋糕 = bolo
-+ 愿望 = desejo
++ 许愿 = fazer um pedido
 ? Quando Ana contou a data do aniversário? | No primeiro dia* / Ontem / Nunca contou
 ? O que o irmão de Lin Xue mandou? | O romance dele* / Um bolo / Um relógio
 ? O que está escrito no presente? | Que leia sem pressa* / Feliz aniversário / Até amanhã
@@ -227,7 +227,7 @@
 安娜: 我 在 学校 。 机票 太 贵 了 ， 我 不 回家 。 | Fico na escola. A passagem está cara demais, não vou para casa.
 林雪: 来 我 家 过年 吧 ！ 我 妈妈 是 昨天 说 的 ， 她 想 见 你 。 | Venha passar o Ano-Novo lá em casa! Foi ontem que minha mãe falou, ela quer te conhecer.
 安娜: 真 的 吗 ？ 太 谢谢 你们 了 ！ 我们 怎么 去 ？ | Sério? Muito obrigada! Como vamos?
-林雪: 坐 火车 。 去年 我 是 买 的 站票 ， 站 了 六 个 小时 ！ | De trem. Ano passado só consegui passagem em pé, foram seis horas de pé!
+林雪: 坐 火车 。 去年 我 买 的 是 站票 ， 站 了 六 个 小时 ！ | De trem. Ano passado só consegui passagem em pé, foram seis horas de pé!
 安娜: 今年 呢 ？ | E este ano?
 林雪: 今年 我 是 第一 个 买 的 ， 有 座位 ！ | Este ano fui a primeira a comprar, temos assento!
 安娜: 太 好 了 ！ 我 带 什么 礼物 ？ | Que maravilha! Que presente eu levo?

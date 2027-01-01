@@ -78,11 +78,12 @@ function exPares(ws, reserva = []) {
 
 // ---------------------------------------------------------------- frases
 
-const TEMPO = new Set("今天 明天 昨天 后天 前天 现在 今年 明年 去年 早上 上午 中午 下午 晚上 周末 平时 最近 每天 有时候".split(" "));
+// Expressões que podem vir antes ou depois do sujeito: 明天我去 = 我明天去, 也许他不来 = 他也许不来.
+const TEMPO = new Set("今天 明天 昨天 后天 前天 现在 今年 明年 去年 早上 上午 中午 下午 晚上 周末 平时 最近 每天 有时候 以前 从前 刚才 将来 也许 其实 突然 忽然 原来 当然 大概 果然 显然 本来 幸好 幸亏".split(" "));
 // As primeiras unidades não têm a classe das palavras: estas são as que aparecem como sujeito.
 const SUJEITOS = new Set("我 你 他 她 它 您 我们 你们 他们 她们 大家 爸爸 妈妈 哥哥 姐姐 弟弟 妹妹 老师 学生 同学 朋友 医生 孩子 妻子 丈夫 先生 小姐".split(" "));
 const ehSujeito = (h) => SUJEITOS.has(h) || /^(pron|s)\b/.test(MAPA_PALAVRAS.get(h)?.c || "");
-/** 明天我去 e 我明天去 são a mesma frase: leva a expressão de tempo para a frente do sujeito. */
+/** 明天我去 e 我明天去 são a mesma frase: leva a expressão de tempo (ou o advérbio que vale para a frase toda) para a frente do sujeito. */
 function ordemPadrao(l) {
   const i = l.findIndex((x) => TEMPO.has(x));
   if (i <= 0) return l.join("|");
@@ -107,13 +108,16 @@ function exLacuna(k, p, pos, n, erradas, t, auto = false, leitura = "") {
   const f = lerFrase([k, p, t]), certa = f.palavras.slice(pos, pos + n).map((w) => w.h).join("");
   return { tipo: "lacuna", titulo: "Complete a frase", palavras: f.palavras, pos, n, certa, opcoes: embaralhar([certa, ...erradas]), falar: f.h, pinyin: leitura || pinyinDaFrase(f), t, auto, dica: pinyinDaFrase(f), h: null };
 }
+/** O que a palavra faz na frase: verbos e adjetivos ocupam o mesmo lugar, e também substantivos e pronomes. */
+const papeis = (c) => (c || "").split("/").filter(Boolean).map((x) => ({ adj: "v", pron: "s" }[x] || x));
 /** Tira uma palavra da unidade de dentro de uma frase da trilha. */
 function lacunaDaFrase(f, u) {
   const alvos = f.tokens.map((h, i) => [h, i]).filter(([h]) => u.palavras.some((w) => w.h === h) && f.tokens.indexOf(h) === f.tokens.lastIndexOf(h));
   if (!alvos.length) return null;
   const [h, pos] = amostra(alvos, 1)[0], w = u.palavras.find((x) => x.h === h);
-  const mesmaClasse = u.palavras.filter((x) => x.h !== h && x.c !== w.c && !f.h.includes(x.h));
-  const erradas = amostra(mesmaClasse.length >= 2 ? mesmaClasse : u.palavras.filter((x) => x.h !== h && !f.h.includes(x.h)), 2).map((x) => x.h);
+  // as erradas são de outra função na frase, para não caberem na lacuna
+  const papel = papeis(w.c);
+  const erradas = papel.length ? amostra(u.palavras.filter((x) => x.h !== h && x.c && !papeis(x.c).some((k) => papel.includes(k)) && !f.h.includes(x.h)), 2).map((x) => x.h) : [];
   return erradas.length === 2 ? exLacuna(f.tokens.join("|"), f.tokens.map(() => "").join("|"), pos, 1, erradas, f.t, f.auto, f.p) : null;
 }
 function exTraduzir(f, pool) {

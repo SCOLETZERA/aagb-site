@@ -34,8 +34,8 @@
 - 到 了 武侠 小说 里 ， 江湖 成 了 一 个 介于 现实 与 梦想 之间 的 世界 。 | Nos romances de artes marciais, o jianghu tornou-se um mundo entre a realidade e o sonho.
 - 那里 没有 皇帝 ， 却 有 规矩 ； 没有 地图 ， 却 人人 认得 路 。 | Lá não há imperador, mas há regras; não há mapa, mas todos conhecem o caminho.
 - 今天 人们 说 “ 人 在 江湖 ” ， 多 半 是 在 感叹 身不由己 。 | Hoje, quando se diz "estou no jianghu", em geral é um suspiro por não ser dono do próprio destino.
-- 可见 ， 江湖 不 在 远方 ， 而 在于 人 与 人 之间 。 | Vê-se, pois, que o jianghu não fica longe: está entre as pessoas.
-* 于 muda de valor: 见于 (aparece em), 困于 (preso em), 介于 (situar-se entre), 在于 (residir em).
+- 可见 ， 江湖 不 在 远方 ， 而 在 人 与 人 之间 。 | Vê-se, pois, que o jianghu não fica longe: está entre as pessoas.
+* 于 muda de valor: 见于 (aparece em), 困于 (preso em), 介于 (situar-se entre), 在于 (residir em: 成功在于坚持, o sucesso está na persistência).
 * 该 + substantivo = "o referido": típico de verbetes, notícias e contratos.
 * 人在江湖，身不由己 é um ditado moderno: "quem está no jianghu não manda em si".
 * 岂不更好？ espera um "sim": "não seria melhor ainda?".
@@ -95,7 +95,7 @@
 - 一千 三百 年 前 的 一 个 夜晚 ， 诗人 李白 醒 了 。 | Numa noite, há mil e trezentos anos, o poeta Li Bai acordou.
 - 床 前 明月 光 ， 疑 是 地上 霜 。 | Diante da cama, o luar claro; pensei que fosse geada no chão.
 - 举头 望 明月 ， 低头 思 故乡 。 | Ergo a cabeça e vejo a lua clara; baixo a cabeça e penso na minha terra.
-- 二十 个 字 ， 中国 的 孩子 几乎 人人 会 背 。 | São vinte caracteres, e quase toda criança chinesa sabe de cor.
+- 二十 个 字 ， 中国 的 孩子 几乎 人人 都 会 背 。 | São vinte caracteres, e quase toda criança chinesa sabe de cor.
 - 诗 里 没有 一 个 难 字 ， 也 没有 一 句 “ 我 想家 ” ， 只有 两 个 动作 ： 抬头 、 低头 。 | No poema não há um caractere difícil nem um "tenho saudade", só dois gestos: erguer e baixar a cabeça.
 - 倘若 李白 生活 在 今天 ， 他 大概 会 拿起 手机 ， 拍 一 张 月亮 的 照片 发给 家人 。 | Se Li Bai vivesse hoje, provavelmente pegaria o celular e mandaria à família uma foto da lua.
 - 然而 照片 里 的 月亮 总是 又 小 又 模糊 。 | Mas a lua nas fotos sai sempre pequena e borrada.
@@ -128,7 +128,7 @@
 - 他 动作 极 轻 ， 连 呼吸 都 放慢 ， 以免 把 纸 吹 走 。 | Seus gestos são levíssimos, e até a respiração ele desacelera para não soprar o papel.
 - 早年 有人 用 错 了 胶水 ， 以致 一 批 珍贵 的 书 再 也 无法 打开 。 赵师傅 至今 提起 ， 仍 然 心疼 。 | No passado, alguém usou a cola errada, e um lote precioso nunca mais pôde ser aberto. Até hoje o mestre Zhao fala disso com dor.
 - 有人 问 他 ： “ 修 好 的 书 ， 一 年 有 几 个 人 看 ？ ” | Alguém lhe perguntou: "Quantas pessoas por ano leem os livros restaurados?"
-- 他 擦 了 擦 眼镜 ， 说 ： “ 我 修 的 不 是 给 今年 的 人 看 的 。 ” | Ele limpou os óculos e disse: "Não é para as pessoas deste ano que eu restauro."
+- 他 擦 了 擦 眼镜 ， 说 ： “ 我 修 书 ， 不 是 给 今年 的 人 看 的 。 ” | Ele limpou os óculos e disse: "Quando restauro um livro, não é para as pessoas deste ano."
 * 以至于 mede o grau ("a ponto de"); 以致 aponta um resultado ruim ("o que levou a").
 * Registro: 无法 (= 不能), 至今 (= 到现在), 仍然 (= 还是), 极 (= 非常). Troque os pares para mudar o tom.
 * 千疮百孔, "mil feridas e cem buracos": serve para livros, casas e até economias.
@@ -148,8 +148,8 @@
 ? O que aconteceu com a cola errada? | Livros preciosos não abrem mais* / Uma página rasgou / O mestre adoeceu
 ? Para quem ele trabalha, na verdade? | Para leitores do futuro* / Para os colegas / Para o diretor
 ~ 他 太 累 了 ， ___ 站 着 就 睡着{shuì zháo} 了 。 | 以至于* / 以免 / 以便 | Ele estava tão cansado que dormiu em pé.
-~ 由于 身体 原因 ， 他 ___ 出席 。 | 无法* / 没 办法 去 / 不 会 | Por motivo de saúde, ele não poderá comparecer.
-~ 一 个 小 错误 ， ___ 整个 计划 失败 。 | 以致* / 以免 / 以便 | Um pequeno erro fez todo o plano fracassar.
+~ 由于 身体 原因 ， 他 ___ 出席 。 | 无法* / 以致 / 未免 | Por motivo de saúde, ele não poderá comparecer.
+~ 他 犯 了 一 个 小 错误 ， ___ 整个 计划 失败 了 。 | 以致* / 以免 / 以便 | Ele cometeu um pequeno erro, que fez todo o plano fracassar.
 ## 6 | 致未来的自己 | Ao meu eu do futuro | Escrever com elegância e dúvida | 7.05, 7.06
 @ Última página dos cadernos de Ana.
 - 十 年 后 的 安娜 ： 见字如面 。 | À Ana de daqui a dez anos: que ao ler estas palavras você me veja.

@@ -42,13 +42,13 @@
 + 程 = trecho de caminho
 ## 2 | 修表的人 | O relojoeiro | Dia a dia | Um relógio parado às quatro e dez.
 - 街角 有 一 家 修表店 ， 小 得 只 能 坐 下 两 个 人 。 | Na esquina há uma relojoaria tão pequena que só cabem duas pessoas sentadas.
-- 店主 姓 秦 ， 话 不 多 ， 手 却 很 巧 ， 凡是 送来 的 表 ， 几乎 没有 修 不 好 的 。 | O dono, de sobrenome Qin, fala pouco, mas tem mãos habilidosas. De todos os relógios que chegam, quase não há um que ele não conserte.
+- 店主 姓 秦 ， 话 不 多 ， 手 却 很 巧 ， 送来 的 表 ， 几乎 没有 修 不 好 的 。 | O dono, de sobrenome Qin, fala pouco, mas tem mãos habilidosas. De todos os relógios que chegam, quase não há um que ele não conserte.
 - 一 天 ， 一 个 中年 男人 拿来 一 块 旧 手表 ， 表针 停 在 四 点 十 分 。 | Um dia, um homem de meia-idade trouxe um velho relógio de pulso, com os ponteiros parados às quatro e dez.
 - “ 秦 师傅 ， 这 块 表 还{hái} 能 走 吗 ？ ” | "Mestre Qin, este relógio ainda pode andar?"
 - 秦 师傅 打开 后盖 看 了 看 ： “ 能 是 能 ， 不过 我 得{děi} 问 一 句 ， 你 真 的 想 让 它 走 吗 ？ ” | Mestre Qin abriu a tampa e olhou: "Poder, pode. Mas preciso perguntar: você quer mesmo que ele ande?"
 /
 - 男人 愣 住 了 ， 半天 才 说 ： “ 你 怎么 知道 … ” | O homem ficou pasmo e só depois de um tempo disse: "Como o senhor sabe…"
-- “ 表 是 好 表 ， 一点儿 毛病 都 没有 ， 是 有人 故意 把 它 停 住 的 。 ” | "O relógio é bom, não tem defeito nenhum. Alguém o parou de propósito."
+- “ 表 是 好 表 ， 一点儿 毛病 都 没有 ， 是 有人 故意 让 它 停 下来 的 。 ” | "O relógio é bom, não tem defeito nenhum. Alguém o parou de propósito."
 - 男人 低声 说 ： “ 这 是 我 父亲 的 表 。 四 点 十 分 ， 是 他 离开 的 时间 。 已经 十 年 了 。 ” | O homem disse em voz baixa: "É o relógio do meu pai. Quatro e dez foi a hora em que ele partiu. Já faz dez anos."
 - 秦 师傅 没 说话 ， 从 抽屉 里 拿出 自己 的 一 块 表 ， 放 在 桌子 上 。 | Mestre Qin não disse nada. Tirou da gaveta um relógio seu e o pôs na mesa.
 - 那 块 表 也 停 着 ， 停 在 七 点 整 。 | Aquele também estava parado, às sete em ponto.
@@ -85,7 +85,7 @@
 /
 - 这时 ， 一直 站 在 后面 的 沈灯 走 了 出来 。 | Nesse momento, Shen Deng, que até então estava lá atrás, deu um passo à frente.
 - “ 请 大家 把 灯 都 灭 了 。 ” 他 说 。 | "Apaguem todas as luzes, por favor", disse ele.
-- 不知 为什么 ， 他 的 声音 让 人 安静 。 灯 一 盏 一 盏 地 灭 了 ， 只 剩下 他 手里 的 那 一 盏 。 | Sem que se soubesse por quê, a voz dele trazia calma. As luzes se apagaram uma a uma, até sobrar só a que ele tinha na mão.
+- 不知 为什么 ， 他 的 声音 让 大家 安静 了 下来 。 灯 一 盏 一 盏 地 灭 了 ， 只 剩下 他 手里 的 那 一 盏 。 | Sem que se soubesse por quê, a voz dele acalmou todo mundo. As luzes se apagaram uma a uma, até sobrar só a que ele tinha na mão.
 - 他 把 信 放 在 灯 的 上方 ， 慢慢 地 烤 。 | Ele pôs a carta acima da lanterna e a aqueceu devagar.
 - 奇怪 的 事 发生 了 ： 白纸 上 ， 一 个 字 、 一 个 字 地 出现 了 棕色 的 笔画 。 | Então algo estranho aconteceu: no papel branco, um a um, foram surgindo traços marrons.
 - “ 做 灯 的 人 都 知道 ， ” 沈灯 说 ， “ 用 米汤 写 的 字 ， 干{gān} 了 就 看 不 见 ， 只有 遇到 热 ， 才 会 出来 。 ” | "Todo fazedor de lanternas sabe", disse Shen Deng, "que o que se escreve com água de arroz some ao secar e só reaparece com o calor."

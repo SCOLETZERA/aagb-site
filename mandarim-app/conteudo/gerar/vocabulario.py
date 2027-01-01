@@ -10,8 +10,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from comum import APP, CONTEUDO, Silabas, alinhar, gravar, ler_fontes
-from frases import escolher, ler_frases, ler_pt
+from frases import corrigir, escolher, ler_frases, ler_pt
 from ptbr import SUSPEITO, brasil
+from texto import Leitor
 
 CLASSES = {"动": "v", "名": "s", "形": "adj", "副": "adv", "代": "pron", "数": "num", "量": "cl", "介": "prep", "连": "conj",
            "助": "part", "叹": "interj", "拟声": "onom", "前缀": "pref", "后缀": "suf", "数量": "num", "短语": "expr"}
@@ -32,6 +33,11 @@ def ler_mao():
     """Palavras das unidades u1–u32, escritas em src/data.js."""
     js = (APP / "src" / "data.js").read_text(encoding="utf8")
     return [m.groups() for m in re.finditer(r'W\("([^"]+)","([^"]+)","([^"]+)"\)', js)]
+
+
+def ler_nomes():
+    arq = CONTEUDO / "nomes.txt"
+    return [tuple(x.strip() for x in l.split("=", 1)) for l in arq.read_text(encoding="utf8").splitlines() if "=" in l and l[0] != "#"]
 
 
 def ler_significados():
@@ -141,7 +147,9 @@ def main():
     us, mao, sil = montar()
     pt, auto = ler_pt("pt.tsv"), json.loads(Path(sys.argv[2]).read_text(encoding="utf8"))
     ruins = {l.split()[0] for l in (CONTEUDO / "frases" / "descartar.txt").read_text(encoding="utf8").splitlines() if l and l[0] != "#"}
-    banco = [f for f in ler_frases(sys.argv[1], ruins) if f["id"] in pt or not SUSPEITO.search(brasil(auto[f["en"]]))]
+    frases = ler_frases(sys.argv[1], ruins)
+    pt.update(corrigir(frases, Leitor(ler_fontes(sys.argv[1]), ler_oficial(), mao, ler_nomes())))
+    banco = [f for f in frases if f["id"] in pt or not SUSPEITO.search(brasil(auto[f["en"]]))]
     escolher(us, banco, {h for h, _, _ in mao}, preferidas=pt)
     saida = [{"s": u["s"], "i": u["i"], "t": u["t"], "d": u["d"], "w": [[w["h"], w["p"], w["t"], w["n"], w["c"]] for w in u["w"]],
               "f": [frase_json(f, pt, auto) for f in u["f"]]} for u in us]

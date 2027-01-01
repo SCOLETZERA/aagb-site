@@ -2,7 +2,7 @@
 No fim da frase, 了 avisa que algo mudou: 下雨了, "começou a chover"; 我饿了, "fiquei com fome"; 他十岁了, "já tem dez anos".
 Com 不, significa "não mais": 我不去了, "não vou mais".
 É o nosso "já" ou "agora": antes não era assim, agora é.
-! Compare: 我吃了饭 (terminei de comer) e 我吃饭了 (já comi / agora já posso).
+! Compare: 我吃了饭 (terminei de comer) e 我吃饭了 (já comi; ou: vou comer agora).
 = 天气 冷 了 。 | Esfriou.
 = 我 不 想 喝 了 。 | Não quero mais beber.
 = 春天 来 了 。 | A primavera chegou.
@@ -13,7 +13,7 @@ Com 不, significa "não mais": 我不去了, "não vou mais".
 过 (guo) diz que você já viveu aquilo alguma vez: 我去过中国, "já fui à China". Não importa quando.
 A negação é 没…过: 我没吃过, "nunca comi".
 了 conta um fato (comi ontem); 过 conta uma experiência (já comi na vida).
-! Não misture com datas precisas: "fui ontem" é 我昨天去了, não 去过.
+! Com uma data precisa, o natural é 了: "fui ontem" é 我昨天去了.
 = 我 看 过 这个 电影 。 | Eu já vi este filme.
 = 你 去 过 北京 吗 ？ | Você já foi a Pequim?
 = 我 没 坐 过 飞机 。 | Eu nunca andei de avião.
@@ -158,8 +158,8 @@ Também junta duas ações: 他笑着说, "disse sorrindo".
 = 请 再 说 一 次 。 | Diga mais uma vez, por favor.
 = 他 今天 又 迟到 了 。 | Ele se atrasou de novo hoje.
 = 外面 还 在 下雨 。 | Lá fora ainda está chovendo.
-? 我 明天 ___ 来 。 | 再* / 又 / 才 | Amanhã eu volto.
-? 你 昨天 ___ 没 做 作业 ？ | 又* / 再 / 就 | Você não fez a lição de novo ontem?
+? 我 明天 ___ 来 。 | 再* / 又 / 没 | Amanhã eu volto.
+? 你 昨天 ___ 没 做 作业 ？ | 又* / 再 / 很 | Você não fez a lição de novo ontem?
 ? 我 ___ 没 吃饭 。 | 还* / 再 / 才 | Ainda não comi.
 ## 2.17 | 是…的 | Destacar o detalhe | 是 + quando/como/com quem + verbo + 的
 Quando o fato já é conhecido e o que interessa é o detalhe (quando, onde, como, com quem), use 是…的: 我是坐飞机来的, "foi de avião que eu vim".

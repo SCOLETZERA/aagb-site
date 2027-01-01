@@ -26,7 +26,7 @@
 ## 2 | 网络小说 | Romances da internet | Apresentar um fenômeno | 5.04, 5.06
 @ Reportagem da série "Dias comuns".
 - 晚上 十一 点 ， 地铁 上 还{hái} 坐 着 很 多 刚 下班 的 人 。 | Às onze da noite, ainda há no metrô muita gente que acabou de sair do trabalho.
-- 凡是 低头 看 手机 的 ， 十 个 里面 有 五 个 在 看 网络 小说 。 | De cada dez que estão de cabeça baixa no celular, cinco leem romances da internet.
+- 凡是 低头 看 手机 的 人 ， 我 都 偷偷 看 了 一 眼 ： 十 个 里面 ， 有 五 个 在 看 网络 小说 。 | Espiei todos os que estavam de cabeça baixa no celular: de cada dez, cinco liam romances da internet.
 - 这些 小说 每 天 更新 ， 每 章 三千 字 左右 ， 正好 可以 在 回家 的 路上 看 完 。 | Esses romances são atualizados todo dia, com capítulos de uns três mil caracteres, o tamanho exato do caminho para casa.
 - 有人 写 现代 爱情 ， 有人 写 古代 江湖 ， 而 最 受欢迎 的 ， 往往 是 修仙 的 故事 。 | Há quem escreva sobre o amor moderno, há quem escreva sobre o mundo marcial antigo, e os mais populares costumam ser os de cultivo.
 - 读者 和 作者 的 距离 很 近 。 一 章 刚 写 完 ， 下面 就 有 几百 条 评论 。 | A distância entre leitor e autor é curta. Mal sai um capítulo e já há centenas de comentários.
@@ -58,7 +58,7 @@
 安娜: 你 怎么 回答 ？ | O que você respondeu?
 周婷: 我 说 ： “ 是 啊 ， 我 坐 了 一千 年 的 地铁 。 ” | Eu disse: "Vim, sim, peguei mil anos de metrô."
 安娜: 哈哈 ！ 穿 这样 的 衣服 方便 吗 ？ | Haha! É prático usar uma roupa assim?
-周婷: 现在 有 很 多 改良 的 样子 ， 走路 、 骑车 都 没 问题 。 传统 之所以 能 留 下来 ， 是 因为 它 会 变 。 | Hoje há muitos modelos adaptados, dá para andar e até pedalar. Se a tradição permanece é porque ela sabe mudar.
+周婷: 现在 有 很 多 改良 的 款式 ， 走路 、 骑车 都 没 问题 。 传统 之所以 能 留 下来 ， 是 因为 它 会 变 。 | Hoje há muitos modelos adaptados, dá para andar e até pedalar. Se a tradição permanece é porque ela sabe mudar.
 * 之所以 + resultado, 是因为 + causa: inverte a ordem para destacar a razão. 之所以 vem depois do sujeito.
 * 为了 é objetivo (para); 因为 é causa (porque). A entrevistada usa os dois na mesma resposta.
 * 改良 é "melhorar, adaptar". Roupas 改良 misturam corte antigo e conforto atual.
@@ -66,6 +66,7 @@
 + 周婷 = Zhou Ting (nome)
 + 古代 = antiguidade
 + 改良 = adaptar; aperfeiçoar
++ 款式 = modelo (de roupa)
 + 传统 = tradição
 + 骑车 = andar de bicicleta
 ? Por que Zhou Ting usa hanfu? | Porque gosta* / Para chamar atenção / O trabalho exige
@@ -76,18 +77,18 @@
 ~ 我 来 这儿 ， 是 ___ 见 你 。 | 为了* / 因为 在 / 所以 | Vim aqui para ver você.
 ## 4 | 雨中的外卖员 | O entregador na chuva | Reforçar um argumento | 5.02
 @ Terceira crônica da série, escrita numa noite de tempestade.
-- 昨天 晚上 下 了 一 场{cháng} 大雨 ， 路上 的 水 比 脚 还{hái} 高 。 | Ontem à noite caiu um temporal, e a água na rua passava dos tornozelos.
+- 昨天 晚上 下 了 一 场{cháng} 大雨 ， 路上 的 水 比 鞋 还{hái} 高 。 | Ontem à noite caiu um temporal, e a água na rua cobria os sapatos.
 - 我 懒得 做饭 ， 就 点 了 一 份 外卖 。 | Com preguiça de cozinhar, pedi comida.
 - 手机 上 说 三十 分钟 ， 可是 一 个 小时 过去 了 ， 还 没 到 。 | O aplicativo dizia trinta minutos, mas passou uma hora e nada.
 - 我 正 想 打电话 抱怨 ， 门铃 响 了 。 | Eu ia ligar para reclamar quando a campainha tocou.
 - 门口 站 着 一 个 全身 湿透 的 年轻人 ， 饭 却 用 他 自己 的 雨衣 包 着 ， 一点儿 也 没 湿 。 | Na porta estava um rapaz encharcado, mas a comida vinha embrulhada na própria capa de chuva dele, sequinha.
 - 他 说 ： “ 对不起 ， 来 晚 了 。 ” 我 一 句 话 也 说 不 出来 。 | Ele disse: "Desculpe o atraso." Não consegui dizer uma palavra.
 - 这样 的 天气 ， 走路 都 困难 ， 何况 骑车 呢 ？ | Num tempo desses, já é difícil andar, quanto mais pedalar.
-- 我 给 他 倒 了 一 杯 热 茶 。 他 笑 着 说 ： “ 姐 ， 下 一 单 快 要 晚 了 。 ” 就 跑 进 了 雨 里 。 | Servi um chá quente. Ele sorriu: "Moça, a próxima entrega já vai atrasar." E correu de volta para a chuva.
+- 我 给 他 倒 了 一 杯 热 茶 。 他 笑 着 说 ： “ 姐 ， 下 一 单 快 来不及 了 。 ” 说 完 就 跑 进 了 雨 里 。 | Servi um chá quente. Ele sorriu: "Moça, a próxima entrega já vai atrasar." E correu de volta para a chuva.
 - 从 那 以后 ， 下雨天 我 都 自己 做饭 。 | Desde então, em dia de chuva eu mesma cozinho.
 * A 都…，何况 B 呢？: se o caso fácil já é assim, imagine o difícil.
 * 懒得 + verbo = "ter preguiça de": 懒得做饭.
-* 比…还… reforça a comparação: 比脚还高, "mais alta até que o pé".
+* 比…还… reforça a comparação: 比鞋还高, "mais alta até que o sapato".
 * 单 é o pedido, a encomenda. 外卖员 chamam clientes de 姐 ou 哥, com simpatia.
 + 外卖员 = entregador(a)
 + 雨衣 = capa de chuva
@@ -131,7 +132,7 @@
 - 亲爱 的 安娜 ： 你 好 吗 ？ 我 已经 到 大理 一 个 星期 了 。 | Querida Ana, tudo bem? Já faz uma semana que cheguei a Dali.
 - 这里 的 天 蓝 得 不得了 ， 云 低 得 好像 可以 用 手 摸 到 。 | O céu daqui é azul demais, e as nuvens, tão baixas que parece que dá para tocar.
 - 我 住 在 一 个 白族 奶奶 的 家里 。 她 不 会 说 普通话 ， 我 不 会 说 白族话 ， 我们 每 天 用 手 说 来 说 去 ， 笑 个 不停 。 | Moro na casa de uma senhora da etnia bai. Ela não fala mandarim, eu não falo bai, e passamos o dia conversando com as mãos e rindo sem parar.
-- 昨天 我 帮 她 做 鲜花饼 ， 做 得 难看 极了 ， 她 却 把 每 一 个 都 吃 完 了 。 | Ontem ajudei a fazer bolinhos de flores. Ficaram horríveis, mas ela comeu um por um.
+- 昨天 我 帮 她 做 鲜花饼 ， 做 得 难看 极了 ， 她 却 一 个 一 个 地 都 吃 完 了 。 | Ontem ajudei a fazer bolinhos de flores. Ficaram horríveis, mas ela comeu um por um.
 - 晚上 没有 网络 ， 我 就 坐 在 院子 里 听 雨 。 你 知道 吗 ？ 雨 落 在 瓦 上 的 声音 ， 跟 落 在 窗户 上 的 完全 不同 。 | À noite não há internet, então fico no pátio ouvindo a chuva. Sabia? O som da chuva nas telhas é completamente diferente do som na janela.
 - 我 想 来 想 去 ， 决定 秋天 在 这里 的 小学 当 老师 。 | Pensei e repensei, e decidi ser professora na escola daqui no outono.
 - 你 别 告诉 我 妈妈 ， 我 自己 跟 她 说 。 | Não conte à minha mãe, eu mesma falo com ela.
@@ -189,7 +190,7 @@
 - 我 把 书 翻 来 翻 去 ， 看 了 又 看 。 三 年 前 ， 我 连 “ 你好 ” 都 说 不 好 。 | Folheei o livro de um lado para o outro, olhei e olhei de novo. Três anos atrás, eu mal sabia dizer "olá".
 - 我 之所以 能 走 到 今天 ， 是 因为 一路上 有人 陪 着 我 ： 有人 教 我 写字 ， 有人 给 我 煮 粥 ， 有人 告诉 我 第三 页 让 她 流泪 了 。 | Se cheguei até aqui foi porque tive companhia no caminho: alguém me ensinou a escrever, alguém me fez mingau, alguém me disse que a página três a fez chorar.
 - 我 把 第一 本 寄给 了 妈妈 。 她 不 懂 中文 ， 而 现在 ， 她 终于 可以 读 我 每 天 读 的 故事 了 。 | Mandei o primeiro exemplar para minha mãe. Ela não sabe chinês e agora, enfim, pode ler a história que eu lia todos os dias.
-- 书 的 第一 页 ， 我 写 了 一 句 话 ： “ 灯 ， 就 是 lanterna 。 ” | Na primeira página do livro, escrevi uma frase: "灯, ou seja, lanterna."
+- 在 书 的 第一 页 ， 我 写 了 一 句 话 ： “ 灯 ， 就 是 lanterna 。 ” | Na primeira página do livro, escrevi uma frase: "灯, ou seja, lanterna."
 * Repare quantas estruturas convivem aqui: 连…都, 之所以…是因为, 而, V来V去, V了又V.
 * V了又V = fazer de novo e de novo, com carinho: 看了又看, 想了又想.
 * 译者 é "aquele que traduz": o sufixo 者 forma nomes de quem faz (作者, 读者, 学者).
@@ -206,5 +207,5 @@
 ? Para quem foi o primeiro exemplar? | Para a mãe de Ana* / Para Lin Feng / Para a professora
 ? Por que Ana conseguiu chegar até ali? | Porque teve companhia* / Por sorte / Porque estudou sozinha
 ~ 这 张 照片 她 看 了 ___ 看 。 | 又* / 再 / 还{hái} | Ela olhou e olhou de novo esta foto.
-~ 我 ___ 名字 都 忘 了 。 | 连* / 把 / 就 | Esqueci até o nome.
+~ 我 ___ 名字 都 忘 了 。 | 连* / 对 / 从 | Esqueci até o nome.
 ~ 墙 上 画 ___ 一 条 龙 。 | 着* / 得 / 过 在 | Na parede há um dragão pintado.

@@ -16,7 +16,7 @@ function Grupos({ q }) {
   const [quantos, setQuantos] = useState({});
   useEffect(() => setQuantos({}), [q]);
   if (!grupos) return <Carregando texto="Abrindo o dicionário…" />;
-  if (!grupos.length) return <Vazio zh="查无">Nada encontrado para “{q.trim()}”. Confira a escrita ou desenhe o caractere.</Vazio>;
+  if (!grupos.length) return <Vazio zh="没找到">Nada encontrado para “{q.trim()}”. Confira a escrita ou desenhe o caractere.</Vazio>;
   return grupos.map((g, i) => {
     const n = quantos[i] || (grupos.length > 1 ? 6 : 25);
     return (

@@ -85,7 +85,7 @@
 ? Como Ana reage diante do livro? | Acha que tem caracteres demais* / Lê em voz alta / Devolve sem abrir
 ~ 这 本 书 是 ___ 的 ？ | 谁* / 什么 / 哪儿 | De quem é este livro?
 ~ 那 是 我 哥哥 ___ 手机 。 | 的* / 是 / 个 | Aquele é o celular do meu irmão.
-~ ___ 好 了 ！ | 太* / 是 / 不 是 | Que ótimo!
+~ ___ 好 了 ！ | 太* / 吗 / 的 | Que ótimo!
 ## 5 | 现在几点？ | Que horas são? | Dizer as horas e falar da rotina | 1.13
 @ Segunda-feira, bem cedo. O despertador de Ana não tocou.
 安娜: 林雪 ， 现在 几 点 ？ | Lin Xue, que horas são?
@@ -131,7 +131,7 @@
 ~ 一共 ___ 钱 ？ | 多少* / 几 个 / 什么 | Quanto é tudo?
 ~ 你 ___ 喝 什么 ？ | 想* / 是 / 有 | O que você gostaria de beber?
 ## 7 | 图书馆在哪儿？ | Onde fica a biblioteca? | Perguntar onde fica e entender direções | 1.12
-@ Ana quer emprestar o romance do irmão de Lin Xue, mas se perde no campus.
+@ Ana quer pegar emprestado o romance do irmão de Lin Xue, mas se perde no campus.
 安娜: 请问 ， 图书馆 在 哪儿 ？ | Com licença, onde fica a biblioteca?
 同学: 图书馆 在 那儿 ， 在 商店 后面 。 | A biblioteca fica ali, atrás da loja.
 安娜: 商店 在 哪儿 ？ | E onde fica a loja?
@@ -193,8 +193,8 @@
 ## 10 | 这件衣服多少钱？ | Quanto custa esta roupa? | Fazer compras | 1.10, 1.14
 @ Esfriou. Ana precisa de um casaco e vai à loja com Lin Xue.
 安娜: 你 看 ， 这 件 衣服 好看 吗 ？ | Olhe, esta roupa é bonita?
-林雪: 很 好看 ！ 你 喜欢 哪个 ？ 这个 还是 那个 ？ | É linda! Qual você prefere? Este ou aquele?
-安娜: 我 喜欢 这个 。 请问 ， 多少 钱 ？ | Gosto deste. Por favor, quanto custa?
+林雪: 很 好看 ！ 你 喜欢 哪 件 ？ 这 件 还是 那 件 ？ | É linda! Qual você prefere? Esta ou aquela?
+安娜: 我 喜欢 这 件 。 请问 ， 多少 钱 ？ | Gosto desta. Por favor, quanto custa?
 店员: 两百 块 。 | Duzentos yuans.
 安娜: 太 贵 了 ！ 能 不 能 少 一点儿 ？ | É caro demais! Dá para baixar um pouco?
 店员: 一百五 ， 可以 吗 ？ | Cento e cinquenta, pode ser?
@@ -203,7 +203,7 @@
 * Roupas usam o classificador 件: 这件衣服. Calças e saias usam 条.
 * 太贵了！ é a frase de abertura da pechincha em feiras e lojinhas. Em shoppings, o preço é fixo.
 * 一百五 é 150: na fala, a última unidade cai (一百五十).
-* 还是 liga opções numa pergunta: 这个还是那个？
+* 还是 liga opções numa pergunta: 这件还是那件？
 + 店员 = vendedor(a)
 + 一百五 = cento e cinquenta (fala abreviada)
 + 两百 = duzentos
@@ -212,7 +212,7 @@
 ? Quanto Ana pagou? | 150 yuans* / 200 yuans / 50 yuans
 ? O que Lin Xue elogia? | Que Ana já sabe fazer compras* / O preço / A cor
 ~ 我 买 一 ___ 衣服 。 | 件* / 本 / 杯 | Compro uma roupa.
-~ ___ 贵 了 ！ | 太* / 不 很 / 是 | É caro demais!
+~ ___ 贵 了 ！ | 太* / 不 很 / 的 | É caro demais!
 ~ 能 ___ 能 少 一点儿 ？ | 不* / 没 / 很 | Dá para baixar um pouco?
 ## 11 | 我会说一点儿中文 | Sei falar um pouco de chinês | Dizer o que sabe e o que pode fazer | 1.14
 @ No trem, uma senhora puxa conversa com Ana.

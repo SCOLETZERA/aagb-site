@@ -1,6 +1,7 @@
 // Currículo: cada unidade tem 10 palavras e frases. Para ampliar, basta adicionar unidades aqui.
 const W = (h, p, t) => ({ h, p, t });
-const S = (tokens, p, t, punct = "。") => ({ tokens, h: tokens.join("") + punct, p, t });
+// virgula: depois de quantas palavras vem a vírgula (0 = nenhuma)
+const S = (tokens, p, t, punct = "。", virgula = 0) => ({ tokens, h: tokens.map((x, i) => x + (i + 1 === virgula ? "，" : "")).join("") + punct, p, t });
 
 export const SECOES = [
   { id: "inicio", nome: "入门 · Início", cor: "#b3262d" },
@@ -16,7 +17,7 @@ export const UNIDADES = [
     frases: [S(["你","好","吗"],"nǐ hǎo ma?","Você está bem?","？"),S(["我","很","好"],"wǒ hěn hǎo.","Eu estou muito bem."),S(["他","不","好"],"tā bù hǎo.","Ele não está bem.")] },
   { id: "u2", secao: "inicio", icone: "礼", titulo: "Saudações", desc: "Cumprimentos e boas maneiras",
     palavras: [W("你好","nǐ hǎo","olá"),W("谢谢","xiè xie","obrigado(a)"),W("再见","zài jiàn","tchau"),W("对不起","duì bu qǐ","desculpe"),W("请","qǐng","por favor"),W("没关系","méi guān xi","sem problema"),W("不客气","bú kè qi","de nada"),W("早上好","zǎo shang hǎo","bom dia"),W("晚安","wǎn ān","boa noite"),W("欢迎","huān yíng","bem-vindo(a)")],
-    frases: [S(["谢谢","你"],"xiè xie nǐ.","Obrigado a você."),S(["请","坐"],"qǐng zuò.","Por favor, sente-se."),S(["对不起","没关系"],"duì bu qǐ, méi guān xi.","Desculpe. / Sem problema.")] },
+    frases: [S(["谢谢","你"],"xiè xie nǐ.","Obrigado a você."),S(["请","坐"],"qǐng zuò.","Por favor, sente-se."),S(["对不起","没关系"],"duì bu qǐ, méi guān xi.","Desculpe. / Sem problema.","。",1)] },
   { id: "u3", secao: "inicio", icone: "数", titulo: "Números", desc: "De 1 a 10",
     palavras: [W("一","yī","1"),W("二","èr","2"),W("三","sān","3"),W("四","sì","4"),W("五","wǔ","5"),W("六","liù","6"),W("七","qī","7"),W("八","bā","8"),W("九","jiǔ","9"),W("十","shí","10")],
     frases: [S(["我","有","五","个"],"wǒ yǒu wǔ gè.","Eu tenho cinco."),S(["他","有","三","个","朋友"],"tā yǒu sān gè péng you.","Ele tem três amigos."),S(["十","个","人"],"shí gè rén.","Dez pessoas.")] },
@@ -55,13 +56,13 @@ export const UNIDADES = [
     frases: [S(["我","头","疼"],"wǒ tóu téng.","Minha cabeça dói."),S(["你","要","多","休息"],"nǐ yào duō xiū xi.","Você precisa descansar mais."),S(["他","去","医院","看","医生"],"tā qù yī yuàn kàn yī shēng.","Ele vai ao hospital ver o médico.")] },
   { id: "u15", secao: "jornada", icone: "心", titulo: "Sentimentos e opinião", desc: "Dizer o que sente",
     palavras: [W("喜欢","xǐ huan","gostar"),W("爱","ài","amar"),W("开心","kāi xīn","feliz"),W("难过","nán guò","triste"),W("担心","dān xīn","preocupar-se"),W("希望","xī wàng","esperança / esperar"),W("觉得","jué de","achar / sentir"),W("因为","yīn wèi","porque"),W("所以","suǒ yǐ","portanto"),W("但是","dàn shì","mas")],
-    frases: [S(["我","喜欢","学","中文"],"wǒ xǐ huan xué Zhōng wén.","Eu gosto de estudar chinês."),S(["因为","我","喜欢","所以","我","每天","学习"],"yīn wèi wǒ xǐ huan, suǒ yǐ wǒ měi tiān xué xí.","Porque eu gosto, estudo todos os dias."),S(["虽然","很","难","但是","很","有意思"],"suī rán hěn nán, dàn shì hěn yǒu yì si.","Embora seja difícil, é muito interessante.")] },
+    frases: [S(["我","喜欢","学","中文"],"wǒ xǐ huan xué Zhōng wén.","Eu gosto de estudar chinês."),S(["因为","我","喜欢","所以","我","每天","学习"],"yīn wèi wǒ xǐ huan, suǒ yǐ wǒ měi tiān xué xí.","Porque eu gosto, estudo todos os dias.","。",3),S(["虽然","很","难","但是","很","有意思"],"suī rán hěn nán, dàn shì hěn yǒu yì si.","Embora seja difícil, é muito interessante.","。",3)] },
   { id: "u16", secao: "jornada", icone: "愿", titulo: "Sonhos e perseverança", desc: "Para nunca desistir",
     palavras: [W("一起","yì qǐ","juntos"),W("永远","yǒng yuǎn","para sempre"),W("梦想","mèng xiǎng","sonho"),W("努力","nǔ lì","esforçar-se"),W("坚持","jiān chí","persistir"),W("勇敢","yǒng gǎn","corajoso"),W("相信","xiāng xìn","acreditar"),W("自由","zì yóu","liberdade"),W("心","xīn","coração"),W("加油","jiā yóu","força! / vamos lá!")],
     frases: [S(["我们","一起","加油"],"wǒ men yì qǐ jiā yóu!","Vamos juntos, força!","！"),S(["我","相信","你"],"wǒ xiāng xìn nǐ.","Eu acredito em você."),S(["坚持","就是","胜利"],"jiān chí jiù shì shèng lì.","Persistir é vencer.")] },
   { id: "u17", secao: "jornada", icone: "话", titulo: "Conversação", desc: "Para se virar de verdade",
     palavras: [W("名字","míng zi","nome"),W("叫","jiào","chamar-se"),W("岁","suì","anos (de idade)"),W("会","huì","saber / conseguir"),W("懂","dǒng","entender"),W("慢","màn","devagar"),W("再","zài","de novo"),W("一下","yí xià","um pouquinho"),W("请问","qǐng wèn","com licença (perguntar)"),W("帮助","bāng zhù","ajudar")],
-    frases: [S(["你","叫","什么","名字"],"nǐ jiào shén me míng zi?","Qual é o seu nome?","？"),S(["请","说","慢","一点"],"qǐng shuō màn yì diǎn.","Por favor, fale mais devagar."),S(["我","不","懂","请","再","说","一遍"],"wǒ bù dǒng, qǐng zài shuō yí biàn.","Não entendi, por favor repita."),S(["我","会","说","一点","中文"],"wǒ huì shuō yì diǎn Zhōng wén.","Eu sei falar um pouco de chinês.")] },
+    frases: [S(["你","叫","什么","名字"],"nǐ jiào shén me míng zi?","Qual é o seu nome?","？"),S(["请","说","慢","一点"],"qǐng shuō màn yì diǎn.","Por favor, fale mais devagar."),S(["我","不","懂","请","再","说","一遍"],"wǒ bù dǒng, qǐng zài shuō yí biàn.","Não entendi, por favor repita.","。",3),S(["我","会","说","一点","中文"],"wǒ huì shuō yì diǎn Zhōng wén.","Eu sei falar um pouco de chinês.")] },
   // ===== HSK 1 completo =====
   { id: "u18", secao: "hsk1", icone: "师", titulo: "Pessoas e escola", desc: "Professor, aluno, tratamentos",
     palavras: [W("人","rén","pessoa"),W("们","men","(plural de pessoas)"),W("老师","lǎo shī","professor(a)"),W("学生","xué shēng","aluno(a)"),W("先生","xiān sheng","senhor"),W("小姐","xiǎo jiě","senhorita"),W("儿子","ér zi","filho"),W("女儿","nǚ ér","filha"),W("汉语","Hàn yǔ","língua chinesa"),W("字","zì","caractere")],

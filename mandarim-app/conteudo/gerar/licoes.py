@@ -9,14 +9,9 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from comum import CONTEUDO, HANZI, gravar, ler_fontes
 from texto import Leitor
-from vocabulario import ler_mao, ler_oficial
+from vocabulario import ler_mao, ler_nomes, ler_oficial
 
 problemas = []
-
-
-def nomes():
-    arq = CONTEUDO / "nomes.txt"
-    return [tuple(x.strip() for x in l.split("=", 1)) for l in arq.read_text(encoding="utf8").splitlines() if "=" in l and l[0] != "#"]
 
 
 def frase(leitor, zh):
@@ -189,7 +184,7 @@ def dicionario(leitor, textos):
 
 
 def main():
-    leitor = Leitor(ler_fontes(sys.argv[1]), ler_oficial(), ler_mao(), nomes())
+    leitor = Leitor(ler_fontes(sys.argv[1]), ler_oficial(), ler_mao(), ler_nomes())
     gramar = gramatica(leitor)
     licoes = livro(leitor, {g["id"] for g in gramar})
     contos = historias(leitor)

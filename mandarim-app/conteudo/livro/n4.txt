@@ -5,12 +5,12 @@
 经理: 安娜 ， 听说 你 认识 作者 ？ | Ana, ouvi dizer que você conhece o autor?
 安娜: 是 的 ， 他 是 我 朋友 的 哥哥 。 | Sim, ele é irmão de uma amiga.
 经理: 既然 你 认识 他 ， 就 由 你 来 联系 吧 。 | Já que você o conhece, então fique você com o contato.
-安娜: 我 ？ 可是 我 才 来 了 几 个 月 … | Eu? Mas só estou aqui há alguns meses…
+安娜: 我 ？ 可是 我 才 来 几 个 月 … | Eu? Mas só estou aqui há alguns meses…
 经理: 既然 让 你 做 ， 就 说明 我 相信 你 。 | Se estou pedindo a você, é porque confio em você.
 安娜: 谢谢 经理 ！ 我 一定 努力 完成 任务 。 | Obrigada! Vou me esforçar para cumprir a tarefa.
 * 既然…就…: parte do que já é certo e chega à decisão. Compare com 因为, que só explica.
 * 由 + pessoa + 来 + verbo diz de quem é a responsabilidade: 由你来联系, "você cuida do contato".
-* 才 antes de quantidade diminui: 才来了几个月, "só faz alguns meses".
+* 才 antes de quantidade diminui: 才来几个月, "só faz alguns meses".
 * 说明 é "mostrar, provar": 说明我相信你, "prova que confio em você".
 + 评价 = avaliação
 + 推荐 = recomendar
@@ -24,7 +24,7 @@
 ~ 这 件 事 ___ 我 来 做 。 | 由* / 把 / 使 | Deixe que eu cuido disto.
 ## 2 | 不管多忙 | Por mais ocupado que esteja | Falar de hábitos que não mudam | 4.01
 @ Ana vai à casa de Lin Feng para falar do contrato.
-安娜: 出版社 想 出 你 的 书 ， 你 愿意 吗 ？ | A editora quer publicar seu livro. Você aceita?
+安娜: 出版社 想 出版 你 的 书 ， 你 愿意 吗 ？ | A editora quer publicar seu livro. Você aceita?
 林风: 当然 愿意 ！ 不过 ， 我 有 一 个 条件 。 | Claro que sim! Mas tenho uma condição.
 安娜: 什么 条件 ？ 不管 是 什么 ， 我 都 会 告诉 经理 。 | Qual? Seja qual for, eu levo à gerente.
 林风: 无论 谁 来 画 封面 ， 都 要 先 读 完 这 本 书 。 | Seja quem for que desenhe a capa, tem que ler o livro inteiro antes.
@@ -222,15 +222,15 @@
 ? Quem começou a frequentar a casa de chá? | Jovens* / Turistas estrangeiros / Crianças
 ? O que mantém a casa de chá jovem, segundo o dono? | Que venha gente* / A internet / Uma reforma
 ~ ___ 经济 的 发展 ， 人们 的 生活 越来越 好 。 | 随着* / 由于 是 / 为了 | Com o desenvolvimento da economia, a vida melhora cada vez mais.
-~ 南方 人 以 米饭 ___ 主 。 | 为{wéi}* / 当 / 成 | No sul, o arroz é a base da alimentação.
-~ 随着 时间 ___ 过去 ， 他们 成 了 好 朋友 。 | 的* / 地 / 得 | Com o passar do tempo, eles se tornaram bons amigos.
+~ 南方 人 吃饭 以 米饭 ___ 主 。 | 为{wéi}* / 当 / 成 | No sul, o arroz é a base da alimentação.
+~ 随着 时间 ___ 推移 ， 他们 成 了 好 朋友 。 | 的* / 地 / 得 | Com o passar do tempo, eles se tornaram bons amigos.
 ## 10 | 留下还是离开？ | Ficar ou partir? | Pesar escolhas | 4.12
 @ A bolsa de estudos de Ana termina em julho. Ela conversa com a professora Chen.
 安娜: 老师 ， 我 不 知道 应该 回 巴西 还是 留 在 中国 。 | Professora, não sei se volto para o Brasil ou fico na China.
 陈老师: 你 自己 更 想 怎么样 ？ | O que você mesma quer mais?
 安娜: 出版社 给 了 我 一 份 正式 的 工作 ， 但是 我 很 想 家 。 | A editora me ofereceu um emprego fixo, mas sinto muita falta de casa.
 陈老师: 与其 一个人 担心 ， 不如 跟 家人 商量 一下 。 | Em vez de se preocupar sozinha, melhor conversar com sua família.
-安娜: 我 妈妈 说 ： “ 我 宁可 每 天 在 电话 里 看 你 笑 ， 也 不 想 看 你 在 家 里 后悔 。 ” | Minha mãe disse: "Prefiro ver você sorrindo todo dia pelo telefone a ver você se arrependendo em casa."
+安娜: 我 妈妈 说 ： “ 我 宁可 每 天 在 手机 上 看 你 笑 ， 也 不 想 看 你 在 家 里 后悔 。 ” | Minha mãe disse: "Prefiro ver você sorrindo todo dia pelo celular a ver você se arrependendo em casa."
 陈老师: 你 妈妈 真 了不起 。 | Sua mãe é admirável.
 安娜: 所以 我 决定 留 下来 。 我 要 把 林风 的 小说 翻译 完 。 | Por isso decidi ficar. Vou terminar a tradução do romance do Lin Feng.
 陈老师: 好 ！ 记住 ： 路 不 是 选 出来 的 ， 是 走 出来 的 。 | Muito bem! Lembre-se: o caminho não se escolhe, se faz caminhando.
@@ -246,4 +246,4 @@
 ? Qual foi a decisão? | Ficar e terminar a tradução* / Voltar ao Brasil / Mudar para Xangai
 ~ 与其 坐 出租车 ， ___ 坐 地铁 。 | 不如* / 宁可 / 就是 | Em vez de táxi, melhor ir de metrô.
 ~ 我 ___ 走路 ， 也 不 等 公共汽车 。 | 宁可* / 与其 / 不如 | Prefiro andar a esperar o ônibus.
-~ 你 想 喝 茶 ___ 咖啡 ？ | 还是* / 或者 是 吗 / 和 | Você quer chá ou café?
+~ 你 想 喝 茶 ___ 咖啡 ？ | 还是* / 或者 / 就 | Você quer chá ou café?

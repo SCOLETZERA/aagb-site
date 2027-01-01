@@ -83,7 +83,7 @@ Com família e pessoas próximas, o 的 costuma cair: 我妈妈, 我朋友.
 = 我 喜欢 红色 的 衣服 。 | Gosto de roupas vermelhas.
 ? 这 是 老师 ___ 书 。 | 的* / 是 / 个 | Este é o livro do professor.
 ? 她 是 很 好 ___ 人 。 | 的* / 了 / 吗 | Ela é uma pessoa muito boa.
-? ___ 是 我 家 。 | 朋友 的 旁边 / 这* / 的 | Esta é a minha casa.
+? ___ 是 我 家 。 | 个 / 这* / 的 | Esta é a minha casa.
 ## 1.09 | 二 · 两 | Números | dezena + 十 + unidade
 Os números são lógicos: 11 é "dez-um" (十一), 20 é "dois-dez" (二十), 35 é "três-dez-cinco" (三十五).
 Há dois "dois": 二 (èr) para contar, telefone e datas; 两 (liǎng) antes de um classificador, para dizer "dois de algo".
@@ -112,7 +112,7 @@ Na fala, muita gente diz zhèi e nèi: é normal ouvir assim.
 = 这 是 什么 ？ | O que é isto?
 = 那个 人 是 谁 ？ | Quem é aquela pessoa?
 = 我们 在 这儿 等 他 。 | Nós o esperamos aqui.
-? ___ 是 我 的 手机 。 | 这* / 哪 / 很 | Este é o meu celular.
+? ___ 是 我 的 手机 。 | 这* / 个 / 很 | Este é o meu celular.
 ? 这 ___ 书 很 好 。 | 本* / 杯 / 的 | Este livro é bom.
 ? 他 在 ___ 儿 。 | 那* / 这个 / 什么 | Ele está lá.
 ## 1.12 | 在 | Onde e o que está acontecendo | 在 + lugar + verbo · 在 + verbo
@@ -144,7 +144,7 @@ Em português tudo vira "poder" ou "saber"; aqui há três palavras:
 = 你 明天 能 来 吗 ？ | Você pode vir amanhã?
 = 这儿 可以 坐 吗 ？ | Posso me sentar aqui?
 ? 他 ___ 开车 。 | 会* / 是 / 在 | Ele sabe dirigir.
-? 我 生病 了 ， 今天 不 ___ 去 。 | 能* / 会 / 是 | Estou doente, hoje não posso ir.
+? 我 生病 了 ， 今天 不 ___ 去 。 | 能* / 很 / 是 | Estou doente, hoje não posso ir.
 ? 我 ___ 看看 吗 ？ | 可以* / 会 / 很 | Posso dar uma olhada?
 ## 1.15 | 想 · 要 · 喜欢 | Querer e gostar | 想/要/喜欢 + verbo
 想 (xiǎng) é vontade, mais suave: "eu gostaria de". 要 (yào) é decisão ou pedido: "quero, vou". 喜欢 (xǐhuan) é gostar.
@@ -155,7 +155,7 @@ Diante de uma pessoa, 想 vira saudade: 我想你, "sinto sua falta".
 = 我 要 一 个 面包 。 | Quero um pão.
 = 他 不 喜欢 吃 鱼 。 | Ele não gosta de comer peixe.
 ? 我 很 ___ 你 。 | 想* / 要 / 会 | Estou com saudade de você.
-? 你 ___ 喝 什么 ？ | 想* / 是 / 在 | O que você gostaria de beber?
+? 你 ___ 喝 什么 ？ | 想* / 很 / 个 | O que você gostaria de beber?
 ? 我 ___ 听 音乐 。 | 喜欢* / 是 / 有 | Eu gosto de ouvir música.
 ## 1.16 | 了 | Ação concluída | verbo + 了
 了 (le) depois do verbo mostra que a ação se completou: 我买了一本书, "comprei um livro".

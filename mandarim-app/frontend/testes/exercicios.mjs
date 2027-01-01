@@ -39,6 +39,7 @@ for (const g of gram) ver("gramática " + g.id, m.exerciciosDeGramatica(g));
 console.log(JSON.stringify(soma));
 confere("todos os exercícios", ruins.length === 0, `${ruins.length}\n` + ruins.slice(0, 40).map((r) => "     " + r.join(" | ")).join("\n"));
 confere("aceita as duas ordens com expressão de tempo", m.mesmaFrase(["明天", "我", "去"], ["我", "明天", "去"]) && !m.mesmaFrase(["我", "去", "明天"], ["我", "明天", "去"]));
+confere("aceita o advérbio antes ou depois do sujeito", m.mesmaFrase(["也许", "他", "不", "来"], ["他", "也许", "不", "来"]) && !m.mesmaFrase(["他", "不", "也许", "来"], ["也许", "他", "不", "来"]));
 confere("pinyin com e sem tom", m.pinyinCerto("nihao", "nǐ hǎo") && m.pinyinCerto("nǐ hǎo", "nǐ hǎo") && !m.pinyinCerto("ni", "nǐ hǎo") && m.pinyinCerto("lvse", "lǜ sè") && !m.pinyinCerto("", "nǐ"));
 confere("toda lição do livro traz palavras", livro.every((_, i) => m.palavrasDaLicao(livro, i).length > 0));
 fim();

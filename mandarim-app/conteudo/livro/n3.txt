@@ -78,7 +78,7 @@
 林雪: 快 把 包 放 上去 ， 要 检查 了 。 | Ponha logo a mochila ali em cima, vão inspecionar.
 工作人员: 请 把 包 里 的 水 拿 出来 。 | Tire a água da mochila, por favor.
 安娜: 我们 在 几 号 车 ？ | Qual é o nosso vagão?
-林雪: 八 号 车 ， 快 走 进去 ！ | O oito, entrem logo!
+林雪: 八 号 车 ， 快 进去 ！ | O oito, entrem logo!
 王明: 看 起来 ， 今天 运气 不错 。 我们 赶 上 了 ！ | Parece que hoje estamos com sorte. Conseguimos!
 * Três peças: verbo + direção + 来/去. 跑过来 (vem correndo para cá), 跑回去 (volta correndo para lá).
 * 拿出来 (tirar para fora), 放上去 (pôr em cima), 走进去 (entrar).
@@ -99,7 +99,7 @@
 @ Página do diário de Ana.
 - 来 成都 快 一 年 了 。 | Faz quase um ano que cheguei a Chengdu.
 - 刚 来 的 时候 ， 我 一 点儿 辣 的 也 不 能 吃 。 | Quando cheguei, não conseguia comer nada apimentado.
-- 现在 ， 我 越 吃 越 辣 ， 林雪 都 说 我 是 四川人 了 。 | Agora como cada vez mais picante, e até a Lin Xue diz que já sou de Sichuan.
+- 现在 ， 我 吃 得 越来越 辣 ， 林雪 都 说 我 是 四川人 了 。 | Agora como cada vez mais picante, e até a Lin Xue diz que já sou de Sichuan.
 - 我 的 中文 也 越来越 好 。 买 东西 、 坐车 、 看 医生 ， 我 都 可以 自己 去 。 | Meu chinês também está cada vez melhor. Fazer compras, pegar ônibus, ir ao médico: já faço tudo sozinha.
 - 但是 ， 越 学 越 觉得 有 很 多 东西 不 会 。 | Mas, quanto mais estudo, mais sinto que há muita coisa que não sei.
 - 陈老师 说 ： “ 这 是 好事 。 会 的 越 多 ， 问题 就 越 多 。 ” | A professora Chen diz: "Isso é bom. Quanto mais se sabe, mais perguntas aparecem."
@@ -150,7 +150,7 @@
 学姐: 同学 ， 你 对 汉服 感兴趣 吗 ？ | Oi, você se interessa por hanfu?
 安娜: 很 感兴趣 ！ 我 看 过 很 多 古装 电视剧 。 你 的 衣服 像 画 里 的 一样 漂亮 ！ | Muito! Já vi muitos dramas de época. Sua roupa é linda como as das pinturas!
 学姐: 谢谢 ！ 我们 社 除了 穿 汉服 ， 还 学习 古琴 和 茶艺 。 | Obrigada! No clube, além de vestir hanfu, também estudamos guqin e a arte do chá.
-安娜: 除了 中国 学生 以外 ， 有 外国 学生 吗 ？ | Além dos chineses, há alunos estrangeiros?
+安娜: 除了 中国 学生 以外 ， 还{hái} 有 外国 学生 吗 ？ | Além dos chineses, há alunos estrangeiros?
 学姐: 当然 ！ 除了 星期三 ， 我们 每 天 都 有 活动 。 | Claro! Menos na quarta, temos atividades todos os dias.
 安娜: 唐朝 的 汉服 跟 宋朝 的 一样 吗 ？ | O hanfu da dinastia Tang é igual ao da Song?
 学姐: 不 一样 。 唐朝 的 颜色 多 ， 宋朝 的 比较 简单 。 | Não. O da Tang tem mais cores, o da Song é mais simples.
@@ -275,11 +275,11 @@
 - 今天 是 我 第一 天 上班 。 经理 让 我 翻译 一 篇 短 文章 。 | Hoje foi meu primeiro dia de trabalho. A gerente me mandou traduzir um texto curto.
 - 我 高兴 地 打开 电脑 ， 可是 看 了 第一 句 就 笑 不 出来 了 。 | Liguei o computador toda contente, mas, lendo a primeira frase, perdi o sorriso.
 - 文章 里 有 一 个 词 ， 叫 “ 缘分 ” 。 词典 上 写 着 很 多 意思 ， 可是 哪个 都 不 对 。 | No texto havia uma palavra, 缘分. O dicionário dava vários sentidos, mas nenhum servia.
-- 我 请 同事 帮忙 。 她 慢慢 地 说 ： “ 缘分 就 是 ， 世界 那么 大 ， 我们 却 坐 在 一 张 桌子 旁边 。 ” | Pedi ajuda a uma colega. Ela disse, devagar: "缘分 é isto: o mundo é tão grande e, no entanto, nós duas estamos sentadas à mesma mesa."
+- 我 请 同事 帮忙 。 她 慢慢 地 说 ： “ 缘分 就 是 ， 世界 那么 大 ， 我们 却 坐 在 同 一 张 桌子 旁边 。 ” | Pedi ajuda a uma colega. Ela disse, devagar: "缘分 é isto: o mundo é tão grande e, no entanto, nós duas estamos sentadas à mesma mesa."
 - 我 安静 地 想 了 一会儿 。 | Fiquei pensando em silêncio.
 - 最后 我 没有 翻译 这个 词 ， 我 把 她 说 的 话 写 了 下来 。 | No fim, não traduzi a palavra: escrevi o que ela disse.
 - 经理 看 完 以后 ， 让 我 把 它 留 下 。 | Depois de ler, a gerente me mandou deixar assim.
-- 今天 我 明白 了 ： 翻译 不 是 换 字 ， 是 把 一 个 人 的 心 送到 另 一 个 人 那里 。 | Hoje eu entendi: traduzir não é trocar palavras, é levar o coração de uma pessoa até outra.
+- 今天 我 明白 了 ： 翻译 不 是 换 字 ， 而 是 把 一 个 人 的 心 送到 另 一 个 人 那里 。 | Hoje eu entendi: traduzir não é trocar palavras, é levar o coração de uma pessoa até outra.
 * Adjetivo + 地 + verbo: 高兴地打开, 慢慢地说, 安静地想.
 * 让 pode ser mandar, deixar ou fazer sentir. 请 é pedir com respeito.
 * 缘分 (yuánfèn) é a ligação destinada entre pessoas. Você vai encontrá-la em quase todo romance chinês.
@@ -292,6 +292,6 @@
 ? O que a gerente pediu? | A tradução de um texto curto* / Um relatório / Café
 ? Como Ana resolveu a palavra difícil? | Escreveu a explicação da colega* / Copiou o dicionário / Deixou em branco
 ? O que a gerente achou da solução? | Mandou manter* / Mandou refazer / Não leu
-~ 她 高兴 ___ 笑 了 。 | 地* / 得 / 的 | Ela sorriu, feliz.
+~ 她 慢慢 ___ 走 过来 。 | 地* / 得 / 的 | Ela veio andando devagar.
 ~ 老师 ___ 我 回答 问题 。 | 让* / 把 / 被 | O professor me mandou responder.
 ~ 他 说 ___ 很 慢 。 | 得* / 地 / 的 | Ele fala devagar.

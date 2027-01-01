@@ -1,7 +1,8 @@
 """Escolhe as frases de cada unidade e prepara o banco de frases de exemplo.
 
 Fonte: hsk-sentences-audio (CC BY-SA 4.0), frases graduadas com palavras já separadas.
-As traduções vêm de frases/pt.tsv (à mão) ou, na falta, de frases/pt-auto.tsv (tradução automática revisada por regras).
+As traduções vêm de frases/pt.tsv (à mão) ou, na falta, de tradução automática revisada por regras.
+As frases forçadas ou com erro foram reescritas em frases/corrigir.tsv.
 """
 import json, re, sys
 from pathlib import Path
@@ -40,6 +41,21 @@ def pinyin_com_pontos(frase, tokens):
             partes[-1] += PONTOS[c]
     p = " ".join(partes)
     return p[:1].upper() + p[1:]
+
+
+def corrigir(frases, leitor):
+    """Troca as frases reescritas em frases/corrigir.tsv e devolve as traduções delas: {id: português}."""
+    novas = ler_pt("corrigir.tsv")
+    por_id = {f["id"]: f for f in frases}
+    pt = {}
+    for i, l in novas.items():
+        zh, pt[i] = l.split("\t")
+        ks, ps = leitor.ler(zh)
+        assert "?" not in ps, (i, zh)
+        ts = [{"word": k, "pinyin": p} for k, p in zip(ks, ps) if p]
+        h = "".join(ks)
+        por_id[i].update(h=h, k=[t["word"] for t in ts], p=pinyin_com_pontos(h, ts))
+    return pt
 
 
 def conhecida(tok, sabidas):

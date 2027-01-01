@@ -2,7 +2,7 @@
 不管 (bùguǎn, falado) e 无论 (wúlùn, formal) pedem algo aberto depois: uma palavra de pergunta (谁, 什么, 多) ou duas opções (A还是B, 去不去).
 Na segunda parte vem 都 ou 也.
 ! 不管很累 está errado. Diga 不管多累: "por mais cansado que esteja".
-= 不管 多 忙 ， 他 都 每天 锻炼 。 | Por mais ocupado que esteja, ele se exercita todo dia.
+= 不管 多 忙 ， 他 每天 都 锻炼 。 | Por mais ocupado que esteja, ele se exercita todo dia.
 = 无论 你 去 不 去 ， 我 都 去 。 | Você indo ou não, eu vou.
 = 不管 谁 来 ， 我们 都 欢迎 。 | Seja quem for, será bem-vindo.
 ? 不管 天气 ___ 冷 ， 她 都 去 游泳 。 | 多* / 很 / 太 | Por mais frio que faça, ela vai nadar.
@@ -15,8 +15,8 @@ Na segunda parte vem 都 ou 也.
 = 既然 大家 都 同意 ， 我们 就 开始 吧 。 | Já que todos concordam, vamos começar.
 = 既然 决定 了 ， 就 不要 后悔 。 | Já que decidiu, não se arrependa.
 ? ___ 你 知道 了 ， 我 就 不 说 了 。 | 既然* / 不管 / 即使 | Já que você sabe, não digo mais nada.
-? 既然 下雨 了 ， 我们 ___ 在 家 看 电影 吧 。 | 就* / 都 / 也 | Já que está chovendo, vamos ver um filme em casa.
-? 既然 喜欢 ， 为什么 ___ 买 呢 ？ | 不* / 没有 / 别 | Já que gosta, por que não compra?
+? 既然 下雨 了 ， 我们 ___ 在 家 看 电影 吧 。 | 就* / 却 / 才 | Já que está chovendo, vamos ver um filme em casa.
+? 既然 喜欢 ， 为什么 ___ 买 呢 ？ | 不* / 很 / 别 | Já que gosta, por que não compra?
 ## 4.03 | 即使…也 | Mesmo que | 即使 + hipótese，也 + resultado
 即使 (jíshǐ) levanta uma hipótese extrema que não muda nada: 即使下雨，我也去, "mesmo que chova, eu vou".
 虽然 trata de um fato ("embora chova"); 即使, de uma possibilidade. Na fala também se usa 就算.
@@ -90,21 +90,21 @@ Depois dele vem um grupo nominal, não uma frase com sujeito e verbo.
 = 随着 年龄 的 增长 ， 他 越来越 成熟 了 。 | Com a idade, ele foi amadurecendo.
 = 随着 科技 的 发展 ， 生活 更 方便 了 。 | Com o avanço da tecnologia, a vida ficou mais prática.
 = 随着 春天 的 到来 ， 花 都 开 了 。 | Com a chegada da primavera, as flores se abriram.
-? ___ 时间 的 过去 ， 他 忘记 了 那 件 事 。 | 随着* / 沿着 / 为了 | Com o passar do tempo, ele esqueceu aquilo.
+? ___ 时间 的 推移 ， 他 忘记 了 那 件 事 。 | 随着* / 沿着 / 为了 | Com o passar do tempo, ele esqueceu aquilo.
 ? 随着 社会 ___ 发展 ， 人们 的 想法 也 变 了 。 | 的* / 地 / 得 | Com o desenvolvimento da sociedade, as ideias das pessoas mudaram.
 ? 随着 比赛 的 进行 ， 大家 ___ 紧张 。 | 越来越* / 越 / 一边 | Com o andar do jogo, todos ficaram cada vez mais tensos.
 ## 4.11 | 以…为 | Tomar como | 以 A 为 B
 Estrutura herdada do chinês clássico: 以健康为主, "priorizar a saúde"; 以他为例, "tomando-o como exemplo".
 É o equivalente formal de 把A当作B. Aparece muito em textos e discursos.
-= 中国 南方 人 以 米饭 为{wéi} 主 。 | No sul da China, o arroz é a base da alimentação.
+= 中国 南方 人 以 米饭 为{wéi} 主食 。 | No sul da China, o arroz é a base da alimentação.
 = 我们 以 他 为{wéi} 榜样 。 | Nós o temos como exemplo.
 = 这 次 活动 以 “ 环保 ” 为{wéi} 主题 。 | O tema deste evento é a proteção ambiental.
 ? 这 本 书 ___ 爱情 为{wéi} 主题 。 | 以* / 把 / 被 | Este livro tem o amor como tema.
-? 他 以 帮助 别人 ___ 快乐 。 | 为{wéi}* / 当 / 是 了 | Ele encontra alegria em ajudar os outros.
-? 北方 人 以 面食 为{wéi} ___ 。 | 主* / 大 / 先 | No norte, as massas são a base da alimentação.
+? 他 以 帮助 别人 ___ 乐 。 | 为{wéi}* / 当 / 是 了 | Ele encontra alegria em ajudar os outros.
+? 北方 人 吃饭 以 面食 为{wéi} ___ 。 | 主* / 大 / 先 | No norte, as massas são a base da alimentação.
 ## 4.12 | 与其…不如 · 宁可 | Preferências | 与其 A，不如 B · 宁可 A，也不 B
 与其 A，不如 B: "em vez de A, melhor B". Você descarta o primeiro.
-宁可 A，也不 B: "prefiro A (mesmo ruim) a fazer B".
+宁可 A，也不 B: "prefiro A (mesmo ruim) a fazer B". Com 也要, B é o objetivo: 宁可 A，也要 B, "aceito até A para conseguir B".
 Cuidado com a ordem: em 与其, o escolhido vem no fim; em 宁可, no começo.
 = 与其 在 家 等 ， 不如 出去 找 他 。 | Em vez de esperar em casa, melhor sair para procurá-lo.
 = 我 宁可 走 路 ， 也 不 坐 他 的 车 。 | Prefiro ir a pé a entrar no carro dele.
