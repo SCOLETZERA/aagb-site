@@ -48,7 +48,7 @@ function Trilha({ s, iniciar, testarNivel }) {
         <button type="button" className="secao secao-btn" style={{ "--cor": sec.cor }} aria-expanded={aberto} onClick={() => setSecao(aberto ? "" : sec.id)}>
           <span>{sec.nome}</span><small>{feitas}/{us.length} <Icone nome={aberto ? "recolher" : "abrir"} t={16} /></small>
         </button>
-        {aberto && sec.gerada && !liberada(s, us[0].ui) && (
+        {aberto && !liberada(s, us[0].ui) && (
           <div className="cartao pular">
             <b>Já sabe este nível?</b>
             <span className="mini">Faça um teste com 20 perguntas. Com até 3 erros, você pula direto para cá.</span>

@@ -81,6 +81,12 @@ public class EscolhaDeVozTest {
     }
 
     @Test
+    public void vozPadraoQueTerminouDeBaixarDepoisPassaAValer() {
+        Voice antes = voz("cmn-cn-x-ccc-local", "cmn", "CN", NORMAL, false, false);
+        assertEquals("cmn-cn-x-ccc-local", EscolhaDeVoz.escolher(EscolhaDeVoz.mandarim(Arrays.asList(chinaAlta, china)), "", antes).getName());
+    }
+
+    @Test
     public void semVozDeMandarimNaoInventa() {
         assertNull(EscolhaDeVoz.escolher(EscolhaDeVoz.mandarim(Collections.singletonList(portugues)), "", portugues));
     }

@@ -31,7 +31,7 @@ import Mais, { Recursos, Sobre } from "./Mais.jsx";
 function BoasVindas({ aoComecar }) {
   const [meta, setMeta] = useState(30), [nome, setNome] = useState("");
   return (
-    <div className="shell"><main className="janela boas">
+    <div className="shell sem-nav"><main className="janela boas">
       <div className="boas-corpo">
         <Avatar tamanho={84} />
         <h1 lang="zh">欢迎</h1>
@@ -112,7 +112,7 @@ export default function App() {
 
   useEffect(() => { carregarHSK().catch(() => {}).then(() => setPronto(true)); }, []);
   useEffect(() => {
-    const h = CapApp.addListener("backButton", () => { if (!voltar()) abaRef.current === "painel" ? CapApp.exitApp() : setAba("painel"); });
+    const h = CapApp.addListener("backButton", () => { if (!voltar()) abaRef.current === "painel" ? CapApp.minimizeApp() : setAba("painel"); });
     return () => { h.then((x) => x.remove()); };
   }, []);
   const abaRef = useRef(aba);

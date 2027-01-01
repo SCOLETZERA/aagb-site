@@ -1,0 +1,12 @@
+/* Aparelhos com o WebView parado em 2020 ou antes: ele não conhece "gap" em flex nem "aspect-ratio". */
+@supports not (color: revert) {
+  .linha-abre > * + *, .nav button > * + *, .rads button > * + *, .chars-r button > * + *, .stat-escuro > * + * { margin-top: 2px; }
+  .proj > * + *, .pular > * + *, .lista-cc > * + *, .historia-d > * + *, .carregando > * + *, .carta > * + * { margin-top: 7px; }
+  .boas-corpo > * + *, .res-corpo > * + * { margin-top: 10px; }
+  .barra-l > * + *, .abas > * + *, .lida > * + *, .forca > * + *, .tela-cab > * + *, .pilula > * + *, .secao-btn small > * + * { margin-left: 3px; }
+  .chip > * + *, .exemplo > * + *, .cands > * + *, .btn-c > * + *, .pilulas > * + *, .no > * + *, .vol > * + *, .mini-player > * + *, .licao-topo > * + *, .cab-char > * + *, .linha > * + *, .busca > * + *, .pin-det-cab > * + *, .cab > * + *, .carrossel > * + *, .linha-palavra > * + *, .mp-info > * + *, .barra-n > * + *, .voz-st > * + * { margin-left: 8px; }
+  .cta > * + *, .prox > * + *, .unidade-cab > * + *, .faixa > * + *, .interruptor > * + *, .carac > * + *, .tarefa > * + *, .player-ctrl > * + *, .perfil-cab > * + *, .info-topo > * + *, .tipos li > * + * { margin-left: 12px; }
+  .chips > *, .sons > *, .linha-resp > *, .banco > *, .foto-acoes > *, .resultados > *, .rolagem > *, .chars-sel > *, .acoes > *, .modos > *, .palavra-completa > *, .verbete-py > * { margin: 0 8px 8px 0; }
+  .painel-t > p:first-child > *, .linha-topo > *, .info-topo p > *, .fb-msg > *, .leitura-o > p:first-child > *, .legenda > *, .lacuna-f > *, .pin-par > *, .casas > * { margin: 0 6px 3px 0; }
+}
+@supports not (aspect-ratio: 1) { .quadro::before { content: ""; display: block; padding-top: 100%; } }

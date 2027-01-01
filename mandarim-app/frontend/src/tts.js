@@ -18,7 +18,8 @@ const carga = fetch("audio/manifest.json").then((r) => r.json()).then((m) => { m
 // situacao: verificando | instalada | internet | baixar | ausente | sem-android (navegador)
 let estadoVoz = { situacao: noAndroid ? "verificando" : "sem-android", vozes: [], atual: "", motorNome: "" };
 const ouvintes = new Set();
-let semRespostaAte = 0; // depois de uma falha, usa a gravada por um tempo em vez de esperar de novo
+// Depois de uma falha, usa a gravada por 10 s em vez de esperar de novo; se continuar falhando, por até 1 minuto.
+let semRespostaAte = 0, falhas = 0;
 
 function emitir(novo) { estadoVoz = { ...estadoVoz, ...novo }; ouvintes.forEach((f) => f(estadoVoz)); }
 
@@ -27,7 +28,7 @@ export async function conferirVoz(recarregar = false) {
   const antes = estadoVoz.situacao;
   try { emitir(await VozAndroid.estado({ voz: ler().prefs.vozId, recarregar })); }
   catch { emitir({ situacao: "ausente", vozes: [], atual: "" }); }
-  if (estadoVoz.situacao !== antes) semRespostaAte = 0;
+  if (estadoVoz.situacao !== antes) semRespostaAte = falhas = 0;
   return estadoVoz;
 }
 const primeiraConferencia = conferirVoz();
@@ -116,10 +117,11 @@ async function dizer(texto, { lento = false, pinyin = "", ritmo = 1, aoPalavra =
     try {
       const velocidade = Math.max(0.3, Math.min(2, p.velocidade * (lento ? 0.6 : 1) * ritmo));
       const r = await VozAndroid.falar({ texto: dito, velocidade, tom: p.tom, voz: p.vozId, chave });
+      falhas = 0;
       return r.ateOFim && valendo();
     } catch {
       if (!valendo()) return false;
-      semRespostaAte = Date.now() + 60000;
+      semRespostaAte = Date.now() + Math.min(60, 10 * 2 ** falhas++) * 1000;
     } finally { avisosDePalavra.delete(chave); }
   }
   return dizerGravada(texto, pinyin, (lento ? 0.65 : 1) * ritmo, valendo);

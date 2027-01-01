@@ -74,8 +74,8 @@ final class EscolhaDeVoz {
         if (preferida != null && !preferida.isEmpty()) {
             for (Voice voz : mandarim) if (voz.getName().equals(preferida)) return voz;
         }
-        if (padraoDoMotor != null && pronta(padraoDoMotor)) {
-            for (Voice voz : mandarim) if (voz.getName().equals(padraoDoMotor.getName())) return voz;
+        if (padraoDoMotor != null) {
+            for (Voice voz : mandarim) if (voz.getName().equals(padraoDoMotor.getName()) && pronta(voz)) return voz;
         }
         return mandarim.isEmpty() ? null : mandarim.get(0);
     }

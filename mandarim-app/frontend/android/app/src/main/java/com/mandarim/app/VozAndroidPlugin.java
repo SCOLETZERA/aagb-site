@@ -20,6 +20,7 @@ import com.getcapacitor.PluginCall;
 import com.getcapacitor.PluginMethod;
 import com.getcapacitor.annotation.ActivityCallback;
 import com.getcapacitor.annotation.CapacitorPlugin;
+import java.io.File;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
@@ -58,6 +59,7 @@ public class VozAndroidPlugin extends Plugin {
     private Voice vozAtual;
     private Voice vozPadrao;
     private String vozPreferida = "";
+    private String vozAquecida = "";
     private boolean idiomaDisponivel = false;
     private boolean voltandoDosAjustes = false;
 
@@ -164,10 +166,24 @@ public class VozAndroidPlugin extends Plugin {
         vozAtual = EscolhaDeVoz.escolher(vozes, vozPreferida, vozPadrao);
     }
 
+    /**
+     * Carrega a voz antes da primeira palavra, gerando um som que ninguém ouve (vai para um arquivo temporário).
+     * Num celular lento a carga leva vários segundos, e sem isto a primeira palavra sairia na voz gravada.
+     */
+    private void aquecer() {
+        if (vozAtual == null || !EscolhaDeVoz.pronta(vozAtual) || !falando.isEmpty()) return;
+        if (vozAtual.getName().equals(vozAquecida)) return;
+        vozAquecida = vozAtual.getName();
+        try {
+            if (aplicarVoz()) tts.synthesizeToFile("你好", new Bundle(), new File(getContext().getCacheDir(), "voz.wav"), "aquecer");
+        } catch (Exception e) { /* sem aquecimento, só a primeira palavra demora mais */ }
+    }
+
     private void desligar() {
         geracao++;
         conectando = false;
         respondeu = false;
+        vozAquecida = "";
         if (tts != null) {
             try {
                 tts.stop();
@@ -189,7 +205,10 @@ public class VozAndroidPlugin extends Plugin {
             if (recarregar && respondeu) desligar();
             comMotor(() -> {
                 vozPreferida = preferida;
-                if (pronto()) atualizarVozes();
+                if (pronto()) {
+                    atualizarVozes();
+                    aquecer();
+                }
                 call.resolve(descrever());
             });
         });

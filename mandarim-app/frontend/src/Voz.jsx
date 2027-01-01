@@ -54,6 +54,7 @@ export default function Voz() {
   const [titulo, desc] = TEXTOS[v.situacao] || TEXTOS.ausente;
   const android = prefs.voz !== "gravada" && v.situacao !== "sem-android";
   const opcoes = pessoas(v.vozes);
+  const escolhida = opcoes.some((x) => x.id === prefs.vozId) ? prefs.vozId : "";
   useEffect(() => { conferirVoz(); }, []);
   const mudar = (x) => { preferir(x); setTimeout(() => falar(TESTE), 50); };
   return (
@@ -82,7 +83,7 @@ export default function Voz() {
         <>
           <b className="mt">Quem fala</b>
           <div className="chips" role="radiogroup" aria-label="Quem fala">
-            {opcoes.map((x, i) => <button type="button" key={x.id} role="radio" aria-checked={v.atual === x.id} className={"chip" + (v.atual === x.id ? " on" : "")} onClick={async () => { preferir({ vozId: x.id }); await conferirVoz(); falar(TESTE); }}>Voz {i + 1}{x.internet ? " (internet)" : ""}</button>)}
+            {[{ id: "" }, ...opcoes].map((x, i) => <button type="button" key={x.id} role="radio" aria-checked={escolhida === x.id} className={"chip" + (escolhida === x.id ? " on" : "")} onClick={async () => { preferir({ vozId: x.id }); await conferirVoz(); falar(TESTE); }}>{i ? `Voz ${i}` : "Padrão do Android"}{x.internet ? " (internet)" : ""}</button>)}
           </div>
         </>
       )}
