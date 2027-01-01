@@ -21,7 +21,7 @@ export function TelaLicao({ id, aoVoltar, exercitar, abrirGramatica, trocar }) {
   useEffect(() => { setAba("texto"); }, [id]);
   if (!l) return <Tela titulo="Livro" aoVoltar={aoVoltar}><Carregando /></Tela>;
   const seg = d[i + 1];
-  const fazer = (parte) => exercitar({ onde: "livro", id: l.id, parte, exercicios: exerciciosDaLicao(l, parte) });
+  const fazer = (parte) => exercitar({ onde: "livro", id: l.id, parte, frases, exercicios: exerciciosDaLicao(l, parte) });
   return (
     <Tela titulo={<span lang="zh">{l.z}</span>} aoVoltar={aoVoltar} acoes={<Estrelas n={s.livro[l.id]} />} className="tela-leitor" rodape={aba === "texto" ? <BarraLeitura leitor={leitor} tocar={() => leitor.tocar()} /> : null}>
       <div className="leitura-cab"><p className="leitura-t">{l.t}</p><p className="mini">{l.o}</p></div>
@@ -47,8 +47,9 @@ export function TelaLicao({ id, aoVoltar, exercitar, abrirGramatica, trocar }) {
       {aba === "vocab" && (l.v.length ? <Vocabulario v={l.v} /> : <p className="mini">Esta lição só usa palavras das listas do HSK. Toque nelas no texto para ver o significado e guardar.</p>)}
       {aba === "ex" && (
         <>
-          <div className="lista">{PARTES_EX.map(([p, nome, desc, zh]) => <button type="button" key={p} className="linha baralho" onClick={() => fazer(p)}><span className="selo" lang="zh">{zh}</span><span className="baralho-t"><b>{nome}</b><small>{desc}</small></span><Icone nome="ir" t={18} /></button>)}</div>
-          <button type="button" className="btn" onClick={() => fazer("tudo")}>Fazer todos e concluir a lição</button>
+          <div className="lista">{PARTES_EX.map(([p, nome, desc, zh]) => <button type="button" key={p} className="linha baralho" onClick={() => fazer(p)}><span className="selo" lang="zh">{zh}</span><span className="baralho-t"><b>{nome}</b><small>{desc}</small></span>{s.livro[`${l.id}/${p}`] ? <Estrelas n={s.livro[`${l.id}/${p}`]} /> : <Icone nome="ir" t={18} />}</button>)}</div>
+          <p className="mini">Faça os três, um de cada vez ou todos juntos, para concluir a lição.</p>
+          <button type="button" className="btn" onClick={() => fazer("tudo")}>Fazer todos juntos</button>
           {s.livro[l.id] && seg && <button type="button" className="btn-ghost cheio" onClick={() => trocar(seg.id)}>Próxima lição: {seg.t}</button>}
         </>
       )}

@@ -16,7 +16,7 @@
 + 林雪 = Lin Xue (nome)
 ? Quem já estava no quarto? | Lin Xue* / Ana / A professora
 ? O que Lin Xue oferece a Ana? | Que entre e se sente* / Um chá / Um livro
-? 安娜 说 什么 ？ (no fim da conversa) | 谢谢你* / 对不起 / 再见
+? 安娜说什么？ (no fim da conversa) | 谢谢你* / 对不起 / 再见
 ~ 我 ___ 安娜 。 | 叫* / 很 / 吗 | Eu me chamo Ana.
 ~ 很 高兴 ___ 你 ！ | 认识* / 名字 / 什么 | Muito prazer em conhecer você!
 ~ 你 是 学生 ___ ？ | 吗* / 谁 / 的 | Você é estudante?

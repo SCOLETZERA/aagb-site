@@ -301,11 +301,16 @@ def ler_mao(vs):
     return out
 
 
+PRIMEIRAS = set()    # (palavra, pinyin sem espaços): leitura que aparece antes das outras
+
+
 def ler_manual():
-    """dicionario.txt: {(palavra, pinyin sem espaços ou None): significado}"""
+    """dicionario.txt: {(palavra, pinyin sem espaços ou None): significado}. Linha com "!": leituras que vêm primeiro."""
     out = OrderedDict()
     for l in Path(CONTEUDO, "dicionario.txt").read_text(encoding="utf8").splitlines():
-        if l and l[0] != "#":
+        if l[:1] == "!":
+            PRIMEIRAS.update(tuple(x.split()) for x in l[1:].split("|"))
+        elif l and l[0] != "#":
             for item in l.split("|"):
                 esq, pt = item.split("=", 1)
                 h, *p = esq.split()
@@ -319,6 +324,24 @@ def ler_manual():
 NUMEROS = {"一": "um", "二": "dois", "三": "três", "四": "quatro", "五": "cinco", "六": "seis", "七": "sete", "八": "oito", "九": "nove", "十": "dez"}
 
 
+# 一 que conta ou põe em ordem (第一, 一月, 一级) continua yī; 统一 e 唯一 são palavras que terminam em 一.
+ORDINAIS = set("一声 一级 一号 一类 一战 一月 一月份 一二 一等 一等奖 一品 一维 一审 一作 一秘 一等一 一对一 一楼 一线 一流 一党 一一对应 一一映射".split())
+
+
+def falado(h, p):
+    """Pinyin como se fala: 一 e 不 mudam conforme a sílaba seguinte (yí cì, bú shì) e o 儿 cola na sílaba anterior (wánr)."""
+    from comum import tom
+    ps = p.split()
+    if len(ps) == len(h):
+        for i in range(len(h) - 1):
+            a, t = h[i - 1] if i else "", tom(ps[i + 1])
+            if h[i] == "不" and ps[i] == "bù":
+                ps[i] = "bu" if a == h[i + 1] else "bú" if t == 4 else "bù"
+            elif h[i] == "一" and ps[i] == "yī" and h not in ORDINAIS and a not in set("第周期拜十百统唯") and h[i + 1] not in "一二三四五六七八九十〇零月号楼":
+                ps[i] = "yi" if len(h) == 3 and a == h[2] else "yí" if t == 4 or h[i + 1] == "个" else "yì" if t else "yī"
+    return re.sub(r" r(?= |$)", "r", " ".join(ps))
+
+
 def tirar_cl(t):
     return re.sub(r"[\t\n\r]+", " ", t).strip(" ;")
 
@@ -330,7 +353,7 @@ def montar():
     por_h = defaultdict(list)
     for (h, num), v in vs.items():
         v["h"], v["num"] = h, num
-        v["pin"] = " ".join(marcar(x) for x in v["p"].split())
+        v["pin"] = falado(h, " ".join(marcar(x) for x in v["p"].split()))
         por_h[h].append(v)
     linhas, sem_par = [], []
     letras = lambda p: re.sub(r"[^a-z]", "", sem_tom(p).replace("ü", "u"))
@@ -400,7 +423,7 @@ def montar():
             num_tons = "".join(str(tom(x)) for x in v["pin"].split())
             campos = [h, "/".join(v["t"]), v["pin"], letras(v["pin"]) + num_tons, n, c, marca + tirar_cl(pt), tirar_cl("; ".join(en_txt)), ",".join(x for x in cl if x != h)]
             # leituras da mesma palavra: primeiro a que o app ensina, depois a mais usada
-            linhas.append((v["r"], h, int(n or 9), 0 if v.get("app") else 1, 0 if v["pin"][:1].islower() else 1, -v.get("peso", 0), "\t".join(campos).rstrip("\t")))
+            linhas.append((v["r"], h, 0 if (h, junto(v)) in PRIMEIRAS else 1, int(n or 9), 0 if v.get("app") else 1, 0 if v["pin"][:1].islower() else 1, -v.get("peso", 0), "\t".join(campos).rstrip("\t")))
             usados.append(h)
             total += 1
     linhas.sort()

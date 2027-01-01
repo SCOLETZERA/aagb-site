@@ -13,7 +13,8 @@ const KEY = "mandarim_musica";
 const salvo = (() => { try { return JSON.parse(localStorage.getItem(KEY) || "{}"); } catch { return {}; } })();
 const audio = new Audio();
 audio.preload = "auto";
-let st = { atual: salvo.atual || null, tocando: false, vol: salvo.vol ?? 0.3, usuario: [], aleatorio: !!salvo.aleatorio };
+// escondida: o tocador só aparece depois que a pessoa toca alguma música (e some quando ela fecha).
+let st = { atual: salvo.atual || null, escondida: true, tocando: false, vol: salvo.vol ?? 0.3, usuario: [], aleatorio: !!salvo.aleatorio };
 let duckAtivo = false, urlAtual = null, voltar = false;
 const ouvintes = new Set();
 const emitir = () => { localStorage.setItem(KEY, JSON.stringify({ atual: st.atual, vol: st.vol, aleatorio: st.aleatorio })); ouvintes.forEach((f) => f({ ...st })); };
@@ -45,9 +46,10 @@ export function tocar(id) {
     if (f.blob) { urlAtual = URL.createObjectURL(f.blob); audio.src = urlAtual; } else audio.src = f.arq;
     st.atual = id;
   }
-  audio.play().then(() => { st.tocando = true; emitir(); }).catch(() => { st.tocando = false; emitir(); });
+  audio.play().then(() => { st.tocando = true; st.escondida = false; emitir(); }).catch(() => { st.tocando = false; emitir(); });
 }
 export function pausar() { audio.pause(); st.tocando = false; emitir(); }
+export function fecharMusica() { st.escondida = true; pausar(); }
 export function alternar() { if (st.tocando) pausar(); else tocar(st.atual || FAIXAS[0].id); }
 export function proxima() {
   const l = todas(); if (!l.length) return;

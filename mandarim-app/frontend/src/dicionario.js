@@ -78,6 +78,9 @@ export function palavrasCom(h, quantas = 60) {
 
 // ---------------------------------------------------------------- busca por pinyin
 
+/** Compara os tons digitados. 一 e 不 mudam de tom dentro das palavras: neles qualquer tom serve (yī cì ou yí cì). */
+const mesmosTons = (v, t, tons) => t === tons || (t.length === tons.length && v.h.length === t.length && [...t].every((x, i) => x === tons[i] || v.h[i] === "一" || v.h[i] === "不"));
+
 function buscarPinyin({ letras, tons, trema }) {
   const exatos = [], comeco = [], alvo = "\t" + letras;
   for (let i = texto.indexOf(alvo); i >= 0 && exatos.length + comeco.length < 400;) {
@@ -85,7 +88,7 @@ function buscarPinyin({ letras, tons, trema }) {
     const v = lerLinha(ini), fim = texto.indexOf("\n", i);
     if (v.chave.startsWith(letras) && (!trema || /[üǖǘǚǜ]/i.test(v.p))) {
       const [, resto, t] = /^([a-z]*)(\d*)$/.exec(v.chave.slice(letras.length)) || [];
-      if (resto === "" && (!tons || t === tons)) exatos.push(v);
+      if (resto === "" && (!tons || mesmosTons(v, t, tons))) exatos.push(v);
       else if (resto && !tons && letras.length > 1) comeco.push(v);
     }
     i = texto.indexOf(alvo, fim);

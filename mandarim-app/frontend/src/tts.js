@@ -23,13 +23,18 @@ function emitir(novo) { estadoVoz = { ...estadoVoz, ...novo }; ouvintes.forEach(
 
 export async function conferirVoz(recarregar = false) {
   if (!noAndroid) return estadoVoz;
-  semRespostaAte = 0;
+  const antes = estadoVoz.situacao;
   try { emitir(await VozAndroid.estado({ voz: ler().prefs.vozId, recarregar })); }
   catch { emitir({ situacao: "ausente", vozes: [], atual: "" }); }
+  if (estadoVoz.situacao !== antes) semRespostaAte = 0;
   return estadoVoz;
 }
 const primeiraConferencia = conferirVoz();
-if (noAndroid) VozAndroid.addListener("mudou", () => conferirVoz());
+if (noAndroid) {
+  VozAndroid.addListener("mudou", () => conferirVoz());
+  // Enquanto o Android baixa a voz, confere de tempos em tempos.
+  setInterval(() => { if (estadoVoz.situacao === "baixar" && !document.hidden) conferirVoz(); }, 15000);
+}
 
 // Enquanto lê, o Android avisa em que palavra está (só para quem pediu, pela chave).
 const avisosDePalavra = new Map();

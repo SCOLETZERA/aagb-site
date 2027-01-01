@@ -39,7 +39,7 @@ class Leitor:
         self.avisos = OrderedDict()
 
     def _por(self, h, p, fonte):
-        p = re.sub(r"[.,?!]", "", p)
+        p = re.sub(r" r(?= |$)", "r", re.sub(r"[.,?!]", "", p))      # 玩儿 wánr
         if h not in self.lex or (self.fonte[h] == "curso" and fonte == "hsk"):
             self.lex[h], self.fonte[h] = [p], fonte
         elif p not in self.lex[h]:
@@ -103,9 +103,9 @@ class Leitor:
                 prox = None
             t = tom(sil[prox[0]][prox[1]]) if prox else None
             ant = ks[i][j - 1] if j else (ks[i - 1] if i else "")
-            if c == "不" and len(ks[i]) == 1 or c == "不" and j == 0:
+            if c == "不" and (j == 0 or ks[i] in ("从不", "决不", "绝不", "毫不", "并不", "永不", "再不")):
                 sil[i][j] = "bú" if t == 4 else "bù"
-            elif c == "一" and len(ks[i]) == 1 or c == "一" and j == 0:
+            elif c == "一" and j == 0:
                 seguinte = ks[prox[0]][prox[1]:prox[1] + 1] if prox else ""
                 numero = ant.endswith(("第", "十", "百", "零", "〇", "周", "星期")) or seguinte in tuple("月号日楼") or (prox and prox[0] == i and seguinte in "一二三四五六七八九十")
                 if not numero and prox:

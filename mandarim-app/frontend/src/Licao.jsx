@@ -1,183 +1,220 @@
+// Tela de exercícios: sem limite de erros; o que a pessoa erra volta no fim.
 import { useEffect, useMemo, useRef, useState } from "react";
-import { falar } from "./tts.js";
-import { normPinyin } from "./exercicios.js";
+import { createPortal } from "react-dom";
+import { emChines, mesmaFrase, pinyinCerto } from "./exercicios.js";
+import { falar, falarLista } from "./tts.js";
 import { ler, vibrar } from "./store.js";
+import { useVoltar } from "./voltar.js";
+import { BotaoCartao } from "./Verbete.jsx";
+import { Hz, Icone, Misto, Ouvir, Py } from "./pecas.jsx";
 
 const auto = () => ler().prefs.auto;
+const Sons = ({ texto, pinyin }) => <div className="sons"><Ouvir className="btn-c" rotulo="Ouvir" texto={texto} pinyin={pinyin} /><Ouvir className="btn-c" rotulo="Devagar" lento texto={texto} pinyin={pinyin} /></div>;
 
-function BotoesSom({ texto }) {
-  return (
-    <div className="sons">
-      <button className="btn-som" aria-label="Ouvir" onClick={() => falar(texto)}>🔊 Ouvir</button>
-      <button className="btn-som" aria-label="Ouvir devagar" onClick={() => falar(texto, { lento: true })}>🐢 Devagar</button>
-    </div>
-  );
-}
-
-function Cartao({ ex, onNext }) {
-  useEffect(() => { if (auto()) falar(ex.h); }, [ex]);
+function Cartao({ ex, aoSeguir }) {
+  useEffect(() => { if (auto()) falar(ex.h, { pinyin: ex.p }); }, [ex]);
   return (
     <div className="ex">
-      <p className="ex-titulo">Palavra nova ✨</p>
+      <p className="ex-titulo">Palavra nova</p>
       <div className="cartao-novo pop">
-        <div className="hanzi-gg" lang="zh">{ex.h}</div>
-        <div className="pinyin">{ex.p}</div>
-        <div className="trad">{ex.t}</div>
-        <BotoesSom texto={ex.h} />
+        <p className={"carta-hz" + (ex.h.length > 4 ? " longa" : ex.h.length > 2 ? " media" : "")}><Hz h={ex.h} p={ex.p} /></p>
+        <Py p={ex.p} className="carta-py" />
+        <p className="carta-t">{ex.t}</p>
+        <div className="sons"><Ouvir className="btn-c" rotulo="Ouvir" texto={ex.h} pinyin={ex.p} /><Ouvir className="btn-c" rotulo="Devagar" lento texto={ex.h} pinyin={ex.p} /><BotaoCartao className="btn-c" rotulo="Cartão" h={ex.h} p={ex.p} t={ex.t} /></div>
       </div>
-      <div className="rodape"><button className="btn" onClick={() => onNext()}>Entendi</button></div>
+      <div className="rodape"><button type="button" className="btn" onClick={aoSeguir}>Entendi</button></div>
     </div>
   );
 }
 
-function Rodape({ resposta, onVerificar, onContinuar, desativado }) {
-  if (!resposta)
-    return <div className="rodape"><button className="btn" disabled={desativado} onClick={onVerificar}>Verificar</button></div>;
+function Rodape({ resposta, verificar, continuar, pode }) {
+  if (!resposta) return <div className="rodape"><button type="button" className="btn" disabled={!pode} onClick={verificar}>Verificar</button></div>;
   return (
     <div className={"rodape fb " + (resposta.ok ? "ok" : "err")} role="status" aria-live="polite">
-      <div className="fb-msg">{resposta.ok ? "✅ " + resposta.elogio : "💭 Quase! Resposta: " + resposta.certa}</div>
-      {resposta.dica && <div className="fb-dica">{resposta.dica}</div>}
-      {!resposta.ok && <div className="fb-dica">Esta pergunta volta no fim — errar faz parte de aprender.</div>}
-      <button className="btn" autoFocus onClick={onContinuar}>Continuar</button>
+      <p className="fb-msg">{resposta.ok ? <><Icone nome="check" t={20} /> <Misto texto={resposta.elogio} /></> : <>Quase! Resposta: <Misto texto={resposta.certa} /></>}</p>
+      {resposta.dica && <p className="fb-dica"><Misto texto={resposta.dica} /></p>}
+      {!resposta.ok && !resposta.repetida && <p className="fb-dica">Esta pergunta volta no fim.</p>}
+      <button type="button" className="btn" autoFocus onClick={continuar}>Continuar</button>
     </div>
   );
 }
 
-function Escolha({ ex, resposta, onResp, onContinuar }) {
+/** O alto da pergunta: a palavra ou frase, o pinyin e os botões de som. */
+function Enunciado({ ex }) {
+  const zh = emChines(ex.destaque), tam = !zh ? "grande-pt" : ex.destaque.length > 9 ? "frase-g" : ex.destaque.length > 4 ? "hanzi-g longa" : "hanzi-g";
+  if (!ex.destaque && !ex.falar) return null;
+  return (
+    <div className="enunciado">
+      {ex.destaque ? <p lang={zh ? "zh" : undefined} className={tam}>{ex.destaque}</p> : <button type="button" className="som-g" aria-label="Ouvir" onClick={() => falar(ex.falar, { pinyin: ex.pinyin })}><Icone nome="som" t={44} /></button>}
+      {ex.sub && (zh && ex.tipo === "escolha" ? <Py p={ex.sub} /> : <p className="trad">{ex.sub}</p>)}
+      {ex.falar && !ex.mudo && ex.destaque && <Sons texto={ex.falar} pinyin={ex.pinyin} />}
+      {ex.falar && !ex.destaque && <Ouvir className="btn-c" rotulo="Devagar" lento texto={ex.falar} pinyin={ex.pinyin} />}
+    </div>
+  );
+}
+
+function Opcoes({ ex, sel, resposta, escolher }) {
+  return (
+    <div className={"opcoes" + (ex.opcoes.every((o) => o.length <= 7) ? " curtas" : "")} role="radiogroup" aria-label="Alternativas">
+      {ex.opcoes.map((o) => {
+        const zh = emChines(o);
+        return <button key={o} type="button" role="radio" aria-checked={sel === o} lang={zh ? "zh" : undefined} disabled={!!resposta}
+          className={"opcao" + (sel === o ? " sel" : "") + (resposta && o === ex.certa ? " certa" : "") + (resposta && sel === o && o !== ex.certa ? " errada" : "") + (o.length > 26 ? " comprida" : "")}
+          onClick={() => { escolher(o); vibrar(8); }}>{o}</button>;
+      })}
+    </div>
+  );
+}
+
+function TextoDaLicao({ frases }) {
+  return (
+    <details className="texto-l" open>
+      <summary>Texto da lição</summary>
+      <div>{frases.map((f, i) => <p key={i}>{f.quem && <b lang="zh">{f.quem}：</b>}<button type="button" className="zh-toque" lang="zh" onClick={() => falar(f.h)}>{f.h}</button></p>)}</div>
+      <button type="button" className="btn-c" onClick={() => falarLista(frases.map((f) => f.h))}><Icone nome="tocar" t={18} /><span>Ouvir o texto</span></button>
+    </details>
+  );
+}
+
+function Escolha({ ex, resposta, responder, continuar, frases }) {
   const [sel, setSel] = useState(null);
-  useEffect(() => { if (ex.auto && auto()) falar(ex.falar); }, [ex]);
+  useEffect(() => { if (ex.auto) falar(ex.falar, { pinyin: ex.pinyin }); }, [ex]);
   return (
     <div className="ex">
       <p className="ex-titulo">{ex.titulo}</p>
-      <div className="enunciado">
-        <div lang="zh" className={ex.destaque === "🔊" ? "som" : ex.grande ? "grande-pt" : "hanzi-g"}>{ex.destaque}</div>
-        {ex.sub && <div className="pinyin">{ex.sub}</div>}
-        {ex.falar && <BotoesSom texto={ex.falar} />}
-      </div>
-      <div className="opcoes" role="radiogroup">
-        {ex.opcoes.map((o) => (
-          <button key={o} role="radio" aria-checked={sel === o} disabled={!!resposta}
-            className={"opcao" + (sel === o ? " sel" : "") + (resposta && o === ex.certa ? " certa" : "") + (resposta && sel === o && o !== ex.certa ? " errada" : "")}
-            onClick={() => { setSel(o); vibrar(8); if (/[一-鿿]/.test(o) && o.length < 8) falar(o); }}>{o}</button>
-        ))}
-      </div>
-      <Rodape resposta={resposta} desativado={!sel} onVerificar={() => onResp(sel === ex.certa, ex.certa, ex.dica)} onContinuar={onContinuar} />
+      {ex.texto && frases && <TextoDaLicao frases={frases} />}
+      {ex.pergunta && <p className="pergunta"><Misto texto={ex.pergunta} /></p>}
+      <Enunciado ex={ex} />
+      <Opcoes ex={ex} sel={sel} resposta={resposta} escolher={setSel} />
+      <Rodape resposta={resposta} pode={!!sel} verificar={() => responder(sel === ex.certa, ex.certa, ex.dica)} continuar={continuar} />
     </div>
   );
 }
 
-function Digitar({ ex, resposta, onResp, onContinuar }) {
+function Lacuna({ ex, resposta, responder, continuar }) {
+  const [sel, setSel] = useState(null);
+  return (
+    <div className="ex">
+      <p className="ex-titulo">{ex.titulo}</p>
+      <div className="enunciado">
+        <p className="lacuna-f" lang="zh">
+          {ex.palavras.map((w, i) => {
+            if (i > ex.pos && i < ex.pos + ex.n) return null;
+            if (i === ex.pos) return <span key={i} className={"lacuna" + (resposta ? (resposta.ok ? " certa" : " errada") : sel ? " cheia" : "")}>{resposta ? ex.certa : sel || "　　"}</span>;
+            return <span key={i} className="lacuna-p">{w.p && ler().prefs.pinyin && <small className="py" lang="zh-Latn">{w.p}</small>}<span>{w.h}</span></span>;
+          })}
+        </p>
+        <p className="trad">{ex.t}{ex.auto && <small> (tradução automática)</small>}</p>
+      </div>
+      <Opcoes ex={ex} sel={sel} resposta={resposta} escolher={setSel} />
+      <Rodape resposta={resposta} pode={!!sel} verificar={() => { const ok = sel === ex.certa; if (auto()) falar(ex.falar); responder(ok, ex.certa, ex.dica); }} continuar={continuar} />
+    </div>
+  );
+}
+
+function Digitar({ ex, resposta, responder, continuar }) {
   const [v, setV] = useState("");
-  const verificar = () => onResp(normPinyin(v) === normPinyin(ex.certa), ex.certa);
+  const verificar = () => responder(pinyinCerto(v, ex.certa), ex.certa);
   return (
     <div className="ex">
       <p className="ex-titulo">{ex.titulo}</p>
-      <div className="enunciado">
-        <div lang="zh" className="hanzi-g">{ex.destaque}</div>
-        <div className="trad">{ex.sub}</div>
-        <BotoesSom texto={ex.falar} />
-      </div>
+      <Enunciado ex={ex} />
       <input className="input" autoCapitalize="off" autoCorrect="off" autoComplete="off" spellCheck="false" aria-label="Digite o pinyin" placeholder="ex.: ni hao" value={v} disabled={!!resposta}
-        onChange={(e) => setV(e.target.value)} onKeyDown={(e) => e.key === "Enter" && v && !resposta && verificar()} />
-      <Rodape resposta={resposta} desativado={!v.trim()} onVerificar={verificar} onContinuar={onContinuar} />
+        onChange={(e) => setV(e.target.value)} onKeyDown={(e) => e.key === "Enter" && v.trim() && !resposta && verificar()} />
+      <Rodape resposta={resposta} pode={!!v.trim()} verificar={verificar} continuar={continuar} />
     </div>
   );
 }
 
-function Ordenar({ ex, resposta, onResp, onContinuar }) {
+function Ordenar({ ex, resposta, responder, continuar }) {
   const [usados, setUsados] = useState([]);
-  useEffect(() => { if (ex.auto && auto()) falar(ex.falar); }, [ex]);
-  const banco = ex.tokens.map((t, i) => ({ t, i }));
+  useEffect(() => { if (ex.auto) falar(ex.falar); }, [ex]);
+  const pecas = ex.tokens.map((t, i) => ({ t, i }));
   return (
     <div className="ex">
       <p className="ex-titulo">{ex.titulo}</p>
-      <div className="enunciado">
-        <div className={ex.destaque === "🔊" ? "som" : "grande-pt"}>{ex.destaque}</div>
-        {ex.falar && <BotoesSom texto={ex.falar} />}
-      </div>
+      <Enunciado ex={ex} />
       <div className="linha-resp" aria-label="Sua frase">
-        {usados.length === 0 && <span className="dica-vazia">Toque nas peças abaixo na ordem certa</span>}
-        {usados.map((u) => (
-          <button key={u.i} lang="zh" className="ficha" disabled={!!resposta} aria-label={"Remover " + u.t} onClick={() => setUsados(usados.filter((x) => x.i !== u.i))}>{u.t}</button>
-        ))}
+        {!usados.length && <span className="dica-vazia">Toque nas peças na ordem certa</span>}
+        {usados.map((u) => <button key={u.i} type="button" lang="zh" className="ficha" disabled={!!resposta} aria-label={"Tirar " + u.t} onClick={() => setUsados(usados.filter((x) => x.i !== u.i))}>{u.t}</button>)}
       </div>
       <div className="banco">
-        {banco.map((b) => {
+        {pecas.map((b) => {
           const usado = usados.some((u) => u.i === b.i);
-          return <button key={b.i} lang="zh" className={"ficha" + (usado ? " vazia" : "")} disabled={!!resposta || usado}
-            onClick={() => { setUsados([...usados, b]); vibrar(8); falar(b.t); }}>{b.t}</button>;
+          return <button key={b.i} type="button" lang="zh" className={"ficha" + (usado ? " vazia" : "")} disabled={!!resposta || usado} onClick={() => { setUsados([...usados, b]); vibrar(8); if (!ex.auto) falar(b.t); }}>{b.t}</button>;
         })}
       </div>
-      <Rodape resposta={resposta} desativado={usados.length === 0} onVerificar={() => onResp(usados.map((u) => u.t).join("|") === ex.certa.join("|"), ex.resposta)} onContinuar={onContinuar} />
+      <Rodape resposta={resposta} pode={usados.length > 0} verificar={() => { if (!ex.auto && auto()) falar(ex.falar); responder(mesmaFrase(usados.map((u) => u.t), ex.certa), ex.resposta, ex.dica); }} continuar={continuar} />
     </div>
   );
 }
 
-function Pares({ ex, onNext }) {
+function Pares({ ex, aoSeguir }) {
   const esq = useMemo(() => [...ex.pares].sort(() => Math.random() - 0.5), [ex]);
   const dir = useMemo(() => [...ex.pares].sort(() => Math.random() - 0.5), [ex]);
   const [a, setA] = useState(null), [b, setB] = useState(null);
-  const [ok, setOk] = useState([]), [erro, setErro] = useState(false), [tremer, setTremer] = useState(false);
+  const [feitos, setFeitos] = useState([]), [errou, setErrou] = useState(false), [tremer, setTremer] = useState(false);
   useEffect(() => {
     if (a === null || b === null) return;
-    if (a === b) { setOk((o) => [...o, a]); setA(null); setB(null); vibrar(12); }
-    else { setErro(true); setTremer(true); vibrar(40); setTimeout(() => { setA(null); setB(null); setTremer(false); }, 500); }
+    if (a === b) { setFeitos((o) => [...o, a]); setA(null); setB(null); vibrar(12); return; }
+    setErrou(true); setTremer(true); vibrar(40);
+    const t = setTimeout(() => { setA(null); setB(null); setTremer(false); }, 500);
+    return () => clearTimeout(t);
   }, [a, b]);
-  useEffect(() => { if (ok.length === ex.pares.length) setTimeout(() => onNext(!erro), 400); }, [ok]);
+  useEffect(() => { if (feitos.length === ex.pares.length) { const t = setTimeout(() => aoSeguir(!errou), 400); return () => clearTimeout(t); } }, [feitos]);
+  const classe = (base, k, sel) => base + (sel === k ? " sel" : "") + (feitos.includes(k) ? " feito" : "") + (tremer && sel === k ? " tremer" : "");
   return (
     <div className="ex">
       <p className="ex-titulo">{ex.titulo}</p>
-      <p className="mini centro">Toque em um caractere e depois no significado</p>
+      <p className="mini centro">Toque numa palavra e depois no significado dela</p>
       <div className="pares">
-        <div>{esq.map((p) => <button key={p.a} lang="zh" disabled={ok.includes(p.a)} className={"par hz" + (a === p.a ? " sel" : "") + (ok.includes(p.a) ? " feito" : "") + (tremer && a === p.a ? " tremer" : "")} onClick={() => { setA(p.a); falar(p.a); }}>{p.a}</button>)}</div>
-        <div>{dir.map((p) => <button key={p.a} disabled={ok.includes(p.a)} className={"par" + (b === p.a ? " sel" : "") + (ok.includes(p.a) ? " feito" : "") + (tremer && b === p.a ? " tremer" : "")} onClick={() => setB(p.a)}>{p.b}</button>)}</div>
+        <div>{esq.map((p) => <button key={p.a} type="button" lang="zh" disabled={feitos.includes(p.a) || tremer} className={classe("par hz", p.a, a)} onClick={() => { setA(p.a); falar(p.a, { pinyin: p.p }); }}>{p.a}</button>)}</div>
+        <div>{dir.map((p) => <button key={p.a} type="button" disabled={feitos.includes(p.a) || tremer} className={classe("par", p.a, b)} onClick={() => setB(p.a)}>{p.b}</button>)}</div>
       </div>
     </div>
   );
 }
 
-// modo: "licao" | "teste" | "treino" — vidas infinitas: erros só repetem a pergunta no fim.
-export default function Licao({ exercicios, modo, onAcerto, onSair, onFim }) {
+const ELOGIOS = ["Muito bem!", "太棒了！", "加油！", "Perfeito!", "很好！"];
+const TELAS = { escolha: Escolha, lacuna: Lacuna, digitar: Digitar, ordenar: Ordenar };
+
+/** frases: texto da lição do livro, para as perguntas de leitura. */
+export default function Licao({ exercicios, frases, aoAcertar, aoSair, aoFim }) {
+  useVoltar(true, aoSair);
   const [fila, setFila] = useState(exercicios);
   const [i, setI] = useState(0);
   const [resposta, setResposta] = useState(null);
-  const [acertos, setAcertos] = useState(0);
-  const [erros, setErros] = useState(0);
-  const total = useRef(exercicios.filter((e) => e.tipo !== "cartao").length);
+  const conta = useRef({ acertos: 0, erros: 0 });
+  const total = exercicios.filter((e) => e.tipo !== "cartao").length;
+  const corpo = useRef(null);
   const ex = fila[i];
-  useEffect(() => { window.scrollTo(0, 0); }, [i]);
-  const elogios = ["Muito bem!", "太棒了!", "加油!", "Perfeito!", "很好!"];
+  useEffect(() => { corpo.current?.scrollTo(0, 0); }, [i]);
 
-  const terminar = (a, e) => onFim({ acertos: a, erros: e, total: total.current });
-  function registrar(ok, certa, dica) {
-    if (ex.h) onAcerto(ex.h, ok);
+  const seguir = () => { setResposta(null); if (i + 1 >= fila.length) aoFim({ ...conta.current, total }); else setI(i + 1); };
+  function responder(ok, certa, dica) {
+    if (ex.h) aoAcertar(ex.h, ok);
     vibrar(ok ? 20 : 50);
-    if (ok) setAcertos((a) => a + 1); else {
-      setErros((e) => e + 1);
-      if (!ex.repetida) setFila((f) => [...f, { ...ex, opcoes: ex.opcoes && [...ex.opcoes].sort(() => Math.random() - 0.5), repetida: true }]);
-    }
-    setResposta({ ok, certa, dica, elogio: elogios[Math.floor(Math.random() * elogios.length)] });
-  }
-  function proximo() {
-    setResposta(null);
-    if (i + 1 >= fila.length) terminar(acertos, erros); else setI(i + 1);
+    // Errou de novo na repetição: não conta outra vez, só mostra a resposta.
+    if (ok) conta.current.acertos += ex.repetida ? 0 : 1;
+    else if (!ex.repetida) { conta.current.erros++; setFila([...fila, { ...ex, opcoes: ex.opcoes && [...ex.opcoes].sort(() => Math.random() - 0.5), repetida: true }]); }
+    setResposta({ ok, certa, dica, repetida: ex.repetida, elogio: ELOGIOS[Math.floor(Math.random() * ELOGIOS.length)] });
   }
   const pct = Math.round((i / fila.length) * 100);
-  const props = { ex, resposta, onResp: registrar, onContinuar: proximo };
-
-  return (
-    <div className="shell"><div className="janela licao">
-      <div className="licao-topo">
-        <button className="x" aria-label="Sair da lição" onClick={onSair}>✕</button>
-        <div className="barra" role="progressbar" aria-valuenow={pct} aria-valuemin="0" aria-valuemax="100"><div style={{ width: pct + "%" }} /></div>
-        <div className="vidas">{modo === "teste" ? "📜" : "🌸"}</div>
+  const Exercicio = TELAS[ex.tipo];
+  return createPortal(
+    <div className="tela licao" role="dialog" aria-modal="true" aria-label="Exercícios">
+      <div className="tela-in">
+        <div className="licao-topo">
+          <button type="button" className="btn-i" aria-label="Sair da lição" onClick={aoSair}><Icone nome="fechar" /></button>
+          <div className="barra" role="progressbar" aria-label="Progresso da lição" aria-valuenow={pct} aria-valuemin="0" aria-valuemax="100"><div style={{ width: pct + "%" }} /></div>
+          <span className="licao-n">{i + 1}/{fila.length}</span>
+        </div>
+        <div className="tela-corpo" ref={corpo}>
+          {ex.repetida && <p className="aviso">Vamos tentar esta de novo</p>}
+          {ex.tipo === "cartao" && <Cartao key={i} ex={ex} aoSeguir={seguir} />}
+          {ex.tipo === "pares" && <Pares key={i} ex={ex} aoSeguir={(ok) => { conta.current[ok ? "acertos" : "erros"]++; seguir(); }} />}
+          {Exercicio && <Exercicio key={i} ex={ex} frases={frases} resposta={resposta} responder={responder} continuar={seguir} />}
+        </div>
       </div>
-      {ex.repetida && <div className="aviso">Vamos tentar de novo — é assim que a memória se firma 🌱</div>}
-      {ex.tipo === "cartao" && <Cartao key={i} ex={ex} onNext={() => { if (i + 1 >= fila.length) terminar(acertos, erros); else setI(i + 1); }} />}
-      {ex.tipo === "escolha" && <Escolha key={i + "-" + fila.length} {...props} />}
-      {ex.tipo === "digitar" && <Digitar key={i + "-" + fila.length} {...props} />}
-      {ex.tipo === "ordenar" && <Ordenar key={i + "-" + fila.length} {...props} />}
-      {ex.tipo === "pares" && <Pares key={i} ex={ex} onNext={(ok) => { const a = acertos + (ok ? 1 : 0), e = erros + (ok ? 0 : 1); setAcertos(a); setErros(e); if (i + 1 >= fila.length) terminar(a, e); else setI(i + 1); }} />}
-    </div></div>
-  );
+    </div>, document.body);
 }
