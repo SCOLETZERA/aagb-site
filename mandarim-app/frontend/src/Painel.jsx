@@ -7,6 +7,7 @@ import { useCartoes, paraHoje } from "./cartoes.js";
 import { useDados } from "./dados.js";
 import { useVoz } from "./tts.js";
 import { BotoesInstalar, faltaVoz } from "./Voz.jsx";
+import { sonsFeitos } from "./sons.js";
 import { comecandoDoZero, passosFeitos } from "./passos.js";
 import { definir } from "./store.js";
 import Comeco from "./Passos.jsx";
@@ -101,8 +102,14 @@ function Completo({ s, abrir, iniciar }) {
       <AvisoVoz s={s} />
       {!s.passosVisto && !passosFeitos(s) && (
         <section className="cartao cta area-passos">
-          <div><span className="mini">Novo para quem está começando</span><h3>Primeiros passos</h3><span className="mini">Como reconhecer e memorizar caracteres, do zero.</span></div>
+          <div><span className="mini">Novo para quem está começando</span><h3>Primeiros passos</h3><span className="mini">Caracteres com desenho e sons com figuras, do zero.</span></div>
           <div className="cta-b"><button type="button" className="btn pequeno" onClick={() => abrir("passos")}>Conhecer</button><button type="button" className="ver-mais" onClick={() => definir({ passosVisto: true })}>Dispensar</button></div>
+        </section>
+      )}
+      {(s.passosVisto || passosFeitos(s) > 0) && !s.sonsVisto && !sonsFeitos(s) && (
+        <section className="cartao cta area-passos">
+          <div><span className="mini">Novo</span><h3>Sons com figuras</h3><span className="mini">O pinyin explicado um som de cada vez, com a figura de cada palavra.</span></div>
+          <div className="cta-b"><button type="button" className="btn pequeno" onClick={() => abrir("sons")}>Conhecer</button><button type="button" className="ver-mais" onClick={() => definir({ sonsVisto: true })}>Dispensar</button></div>
         </section>
       )}
       {atual ? (

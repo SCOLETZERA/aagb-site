@@ -3,43 +3,14 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { useDados } from "./dados.js";
 import { UNIDADES } from "./data.js";
 import { ehHanzi, marcar, tomDe } from "./pinyin.js";
+import { FINAIS, GRUPOS, INICIAIS, parecidas, silaba } from "./silabas.js";
 import { embaralhar } from "./exercicios.js";
 import { calar, falar, falarLista } from "./tts.js";
 import { abrirVerbete } from "./abertos.js";
 import { cumprir, ganharXP, vibrar } from "./store.js";
+import { Curva, Ilustra } from "./Som.jsx";
 import { Abas, Carregando, Hz, Icone, Misto, Py, Tela } from "./pecas.jsx";
 
-const INICIAIS = ["b", "p", "m", "f", "d", "t", "n", "l", "g", "k", "h", "j", "q", "x", "zh", "ch", "sh", "r", "z", "c", "s", "0"];
-const GRUPOS = [
-  ["Vogais", ["a", "o", "e", "-i", "i", "u", "ü"]],
-  ["Ditongos", ["ai", "ei", "ao", "ou", "er"]],
-  ["Com n e ng", ["an", "en", "ang", "eng", "ong"]],
-  ["Com i", ["ia", "ie", "iao", "iu", "ian", "in", "iang", "ing", "iong"]],
-  ["Com u", ["ua", "uo", "uai", "ui", "uan", "un", "uang", "ueng"]],
-  ["Com ü", ["üe", "üan", "ün"]],
-];
-const FINAIS = GRUPOS.flatMap((g) => g[1]);
-const SEM_INICIAL = { i: "yi", ia: "ya", ie: "ye", iao: "yao", iu: "you", ian: "yan", in: "yin", iang: "yang", ing: "ying", iong: "yong", u: "wu", ua: "wa", uo: "wo", uai: "wai", ui: "wei", uan: "wan", un: "wen", uang: "wang", ueng: "weng", ü: "yu", üe: "yue", üan: "yuan", ün: "yun", "-i": "" };
-
-/** Como se escreve a sílaba, ou "" se ela não existe em mandarim. */
-function silaba(ini, fin, existe) {
-  let s;
-  if (ini === "0") s = SEM_INICIAL[fin] ?? fin;
-  else if (fin === "-i") s = ["zh", "ch", "sh", "r", "z", "c", "s"].includes(ini) ? ini + "i" : "";
-  else if (["zh", "ch", "sh", "r", "z", "c", "s"].includes(ini) && /^i/.test(fin)) s = "";
-  else if (["j", "q", "x"].includes(ini)) s = /^ü/.test(fin) ? ini + "u" + fin.slice(1) : /^u/.test(fin) ? "" : ini + fin;
-  else s = ini + fin;
-  return s && existe[s] ? s : "";
-}
-
-const CURVAS = { 1: "M8 10H52", 2: "M8 26C22 25 38 18 52 8", 3: "M8 24C16 34 26 36 32 33C40 29 47 21 52 15", 4: "M8 8C24 11 40 21 52 36", 0: "M26 22H34" };
-export function Curva({ tom, t = 60 }) {
-  return (
-    <svg viewBox="0 0 60 44" width={t} height={(t * 44) / 60} aria-hidden="true" className={"curva t" + tom}>
-      <path d="M6 8H54M6 22H54M6 36H54" className="curva-l" /><path d={CURVAS[tom]} className="curva-c" />
-    </svg>
-  );
-}
 const ORDINAL = { 1: "1º tom", 2: "2º tom", 3: "3º tom", 4: "4º tom", 0: "Tom neutro" };
 /** "爸|pai" -> { c: "爸", t: "pai" } */
 const exemplo = (x) => { if (!x) return null; const [c, t] = x.split("|"); return { c, t }; };
@@ -50,17 +21,14 @@ function Detalhe({ d, sel, escolher, fechar }) {
   const [ativo, setAtivo] = useState(0);
   const tocarTodos = () => { const l = ex.map((x, i) => x && { texto: x.c, pinyin: marcar(s, i + 1), i }).filter(Boolean); falarLista(l, { pausa: 450, aoMudar: (k) => setAtivo(k < 0 ? 0 : l[k].i + 1) }); };
   useEffect(() => { setAtivo(0); tocarTodos(); return calar; }, [s]);
-  const parecidos = [
-    ...(d.i[ini][1] ? d.i[ini][1].split(" ").map((i) => [i, fin]) : []),
-    ...(d.f[fin]?.[1] ? d.f[fin][1].split(" ").map((f) => [ini, f]) : []),
-  ].map(([i, f]) => ({ ini: i, fin: f, s: silaba(i, f, d.s) })).filter((x) => x.s && x.s !== s);
+  const parecidos = parecidas(ini, fin, d);
   return (
     <div className="pin-det" role="region" aria-label={`Sílaba ${s}`}>
       <div className="pin-det-cab"><h3>{s}</h3><button type="button" className="btn-c" onClick={tocarTodos}><Icone nome="som" t={18} /><span>Ouvir os quatro</span></button><button type="button" className="btn-i" aria-label="Fechar" onClick={fechar}><Icone nome="fechar" t={20} /></button></div>
       <div className="pin-tons">
         {ex.map((x, i) => (
           <button type="button" key={i} disabled={!x} className={"pin-tom" + (ativo === i + 1 ? " on" : "")} aria-label={x ? `Ouvir ${marcar(s, i + 1)}, ${x.c}, ${x.t}` : `${marcar(s, i + 1)} não é usada`} onClick={() => falar(x.c, { pinyin: marcar(s, i + 1) })}>
-            <Curva tom={i + 1} t={48} /><b className={"t" + (i + 1)}>{marcar(s, i + 1)}</b>{x ? <><span lang="zh">{x.c}</span><small>{x.t}</small></> : <small>não é usada</small>}
+            <Curva tom={i + 1} t={48} /><b className={"t" + (i + 1)}>{marcar(s, i + 1)}</b>{x ? <><Ilustra h={x.c} className="ilu-t" /><span lang="zh">{x.c}</span><small>{x.t}</small></> : <small>não é usada</small>}
           </button>
         ))}
       </div>
@@ -227,13 +195,13 @@ function Rodada({ modo, d, aoSair }) {
     </div>
   );
 }
-function Treino({ d }) {
+function Treino({ d, aoAulas }) {
   const [modo, setModo] = useState("");
   if (modo) return <Rodada key={modo} modo={modo} d={d} aoSair={() => setModo("")} />;
   return (
     <>
       <p className="mini">Dez perguntas por rodada. Use fones se puder: a diferença fica mais clara.</p>
-      <div className="lista">{MODOS.map(([id, n, desc, zh]) => <button type="button" key={id} className="linha baralho" onClick={() => setModo(id)}><span className="selo" lang="zh">{zh}</span><span className="baralho-t"><b>{n}</b><small>{desc}</small></span><Icone nome="ir" t={18} /></button>)}</div>
+      <div className="lista">{aoAulas && <button type="button" className="linha baralho" onClick={aoAulas}><span className="selo" lang="zh">图</span><span className="baralho-t"><b>Aulas com figuras</b><small>Um som de cada vez, do zero</small></span><Icone nome="ir" t={18} /></button>}{MODOS.map(([id, n, desc, zh]) => <button type="button" key={id} className="linha baralho" onClick={() => setModo(id)}><span className="selo" lang="zh">{zh}</span><span className="baralho-t"><b>{n}</b><small>{desc}</small></span><Icone nome="ir" t={18} /></button>)}</div>
     </>
   );
 }
@@ -253,7 +221,7 @@ const REGRAS = [
 ];
 const Regras = () => <div>{REGRAS.map(([t, x, exs]) => <section key={t} className="cartao"><h3><Misto texto={t} /></h3><p><Misto texto={x} /></p><div className="chips">{exs.map((h) => <button type="button" key={h} className="chip" onClick={() => falar(h)}><Icone nome="som" t={16} /> <span lang="zh">{h}</span></button>)}</div></section>)}</div>;
 
-export default function Pinyin({ aoVoltar, inicio = "tabela" }) {
+export default function Pinyin({ aoVoltar, aoAulas, inicio = "tabela" }) {
   const d = useDados("pinyin.json");
   const [aba, setAba] = useState(inicio);
   const [sel, setSel] = useState(null);
@@ -263,7 +231,7 @@ export default function Pinyin({ aoVoltar, inicio = "tabela" }) {
       {!d && <Carregando />}
       {d && aba === "tabela" && <Tabela d={d} sel={sel} setSel={setSel} />}
       {d && aba === "tons" && <Tons d={d} />}
-      {d && aba === "treino" && <Treino d={d} />}
+      {d && aba === "treino" && <Treino d={d} aoAulas={aoAulas} />}
       {d && aba === "regras" && <Regras />}
     </Tela>
   );

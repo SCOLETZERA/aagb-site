@@ -14,6 +14,8 @@ const inicial = () => ({
   iniciante: false,  // nunca estudou chinês: o Painel mostra só os Primeiros passos
   passos: {},        // aula dos Primeiros passos -> estrelas
   passosVisto: false, // dispensou o convite dos Primeiros passos
+  sons: {},          // aula dos Sons com figuras -> estrelas
+  sonsVisto: false,  // dispensou o convite dos Sons com figuras
   feitas: {},        // etapa da trilha -> estrelas (1-3)
   sabidas: [],       // palavras já estudadas nas versões antigas do app, que não pertencem a uma etapa feita
   livres: {},        // seção -> quantas unidades já estavam abertas antes de o vocabulário ser reorganizado
@@ -70,7 +72,7 @@ export function ganharXP(n) {
 }
 /** Conta uma tarefa da rotina de hoje: aula, cartoes, leitura, escrita ou som. */
 export function cumprir(tarefa, n = 1) { normalizar(); estado.rotina = { ...estado.rotina, [tarefa]: (estado.rotina[tarefa] || 0) + n }; salvar(); }
-/** Guarda a melhor nota de uma etapa. onde: feitas | passos | livro | gramatica. */
+/** Guarda a melhor nota de uma etapa. onde: feitas | passos | sons | livro | gramatica. */
 export function concluirLicao(id, estrelas, onde = "feitas") { estado[onde] = { ...estado[onde], [id]: Math.max(estado[onde][id] || 0, estrelas) }; salvar(); }
 export function ajustarForca(h, ok) { estado.forca = { ...estado.forca, [h]: Math.max(0, Math.min(5, (estado.forca[h] || 0) + (ok ? 1 : -1))) }; salvar(); }
 export function definir(parcial) { estado = { ...estado, ...parcial }; salvar(); }

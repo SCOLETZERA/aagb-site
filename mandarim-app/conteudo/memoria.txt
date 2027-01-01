@@ -1,4 +1,4 @@
-# Como lembrar de cada caractere das primeiras unidades e dos Primeiros passos.
+# Como lembrar de cada caractere dos Primeiros passos, do HSK 1 e do HSK 2.
 # caractere|peças na ordem dos traços (peça:nome ou peça:nome:nº de traços)|origem (só o que é aceito sobre a história do caractere)|truque (ajuda de memória inventada para o app)
 # Peças sem pintura por traço (fechadas uma dentro da outra de outro jeito): nome seguido dos traços, como 囗:cerca:0,1,7
 # --- desenhos e peças de base
@@ -312,3 +312,130 @@
 正|||Cinco traços retos: correto. Na China, conta-se de cinco em cinco desenhando um 正.
 玩|王:jade+元:primeiro|元 (yuán) deu o som.|Um rei (王) sem nada para fazer: brincar.
 喂|口:boca+畏:temer|口 (boca) dá o sentido. 畏 (wèi) empresta o som.|A boca (口) ao telefone: alô?
+# --- HSK 2
+黑|灬:fogo:-4||Uma janela coberta de fuligem, com o fogo (灬) embaixo: preto.
+红|纟:fio+工:trabalho|纟 (fio) dá o sentido: fio tingido. 工 (gōng) deu o som.|
+长||Desenho de uma pessoa de cabelo bem comprido.|Também se lê zhǎng, “crescer”.
+真|十:dez+具:utensílio||Dez (十) pessoas conferiram com o olho (目): é de verdade.
+非||Desenho de duas asas abertas para lados opostos. Foi tomado emprestado para dizer “não”.|
+常|巾:pano:-3|巾 (pano) dá o sentido: era uma roupa. 尚 (shàng) deu o som.|O pano (巾) que se usa todo dia: sempre.
+最|日:sol+取:pegar||Pegar (取) até o sol (日): não dá para ir mais alto. O máximo.
+近|斤:machado+辶:caminho:3|辶 (caminho) dá o sentido. 斤 (jīn) empresta o som.|
+时|日:sol+寸:polegar|日 (sol) dá o sentido.|O sol (日) medido palmo a palmo (寸): o tempo.
+候|亻:pessoa:2|亻 (pessoa) dá o sentido.|Uma pessoa (亻) parada, esperando o momento certo.
+间|门:porta+日:sol|A luz que passa pela fresta da porta (门): o espaço entre duas coisas.|
+已|||Uma volta quase fechada: já está quase pronto. Não confunda com 己, que é aberto.
+经|纟:fio+圣:passar:5|纟 (fio) dá o sentido: os fios do tear.|O fio (纟) que passa e passa de novo: já passou.
+还|不:não+辶:caminho:3||Não (不) chegou ao fim do caminho (辶): ainda.
+就|京:capital+尤:especial||Já estou vendo a capital (京): logo eu chego.
+次|冫:gelo+欠:boca aberta||Dois pingos (冫) e mais um bocejo (欠): é a segunda vez.
+每|母:mãe:-5||Cada mãe (母) tem o seu jeito: cada.
+始|女:mulher+台:plataforma|女 (mulher) dá o sentido.|Toda vida começa numa mulher (女): começo.
+教|孝:respeito aos pais+攵:mão que age|À direita, uma mão com uma vareta (攵); à esquerda, uma criança (子): ensinar à moda antiga.|
+室|宀:telhado+至:chegar|宀 (telhado) dá o sentido. 至 (zhì) deu o som.|O telhado (宀) aonde a gente chega (至): sala.
+考|耂:velho:4+丂:bengala|Era o desenho de uma pessoa idosa com bengala, como 老.|O velho mestre (耂) faz as perguntas: prova.
+试|讠:fala+式:modelo|讠 (fala) dá o sentido. 式 (shì) empresta o som.|
+题|是:ser+页:cabeça|页 (cabeça) dá o sentido. 是 (shì) deu o som.|É (是) uma pergunta que faz a cabeça (页) pensar.
+答|⺮:bambu+合:combinar|⺮ (bambu) lembra as tirinhas em que se escrevia.|A resposta tem de combinar (合) com a pergunta.
+错|钅:metal+昔:passado||O metal (钅) do passado (昔) enferrujou: deu errado.
+知|矢:flecha+口:boca||A boca (口) certeira como uma flecha (矢): quem sabe responde na hora.
+道|首:cabeça+辶:caminho:3|辶 (caminho) e 首 (cabeça): seguir um rumo.|É o Dao (ou Tao) do taoismo: o Caminho.
+司|口:boca:-3||Uma boca (口) debaixo de um braço: quem dá as ordens e administra.
+忙|忄:coração+亡:perder|忄 (coração) dá o sentido. 亡 (wáng) deu o som.|O coração (忄) se perde (亡) no meio de tanta coisa: ocupado.
+累|田:campo+糸:fio de seda:6||Puxar um campo (田) inteiro com um fio (糸): cansa!
+等|⺮:bambu+寺:templo||Em fila, como os bambus (⺮) na frente do templo (寺): esperar.
+告|⺧:boi:4+口:boca||Uma boca (口) que fala alto como um boi: avisar.
+诉|讠:fala+斥:repreender|讠 (fala) dá o sentido.|Pôr para fora em palavras (讠): contar.
+介|人:pessoa:2||Uma pessoa (人) entre dois lados: quem apresenta um ao outro.
+绍|纟:fio+召:chamar|召 (zhào) deu o som.|O fio (纟) que liga quem foi chamado (召): apresentar.
+准|冫:gelo+隹:ave||O pássaro (隹) pousa certinho no gelo (冫): exato, pronto.
+备|夂:andar devagar+田:campo||Os pés (夂) já estão no campo (田): preparado.
+情|忄:coração+青:verde-azulado|忄 (coração) dá o sentido: sentimento. 青 (qīng) empresta o som.|
+跳|⻊:pé:7+兆:sinal|⻊ (pé) dá o sentido. 兆 (zhào) deu o som.|
+舞||Vem do desenho de uma pessoa dançando com enfeites nas mãos.|Embaixo estão os dois pés (舛), que não param.
+游|氵:água+斿:bandeira ao vento:9|氵 (água) dá o sentido.|Na água (氵), uma criança (子) brinca: nadar, passear.
+泳|氵:água+永:para sempre|氵 (água) dá o sentido. 永 (yǒng) empresta o som.|
+跑|⻊:pé:7+包:bolsa|⻊ (pé) dá o sentido. 包 (bāo) deu o som.|Os pés (⻊) de quem corre com a bolsa (包) para não perder o ônibus.
+步||Desenho de dois pés, um na frente do outro: um passo.|
+运|云:nuvem+辶:caminho:3|辶 (caminho) dá o sentido. 云 (yún) empresta o som.|As nuvens (云) a caminho (辶): mover-se.
+动|云:nuvem+力:força|力 (força) dá o sentido.|Mover até as nuvens (云) pede força (力).
+旅||Vem do desenho de pessoas andando atrás de uma bandeira: viajar em grupo.|
+笑|⺮:bambu+夭:curvar-se||Em cima, dois olhos apertados (⺮) de tanto rir.
+踢|⻊:pé:7+易:fácil|⻊ (pé) dá o sentido.|Com o pé (⻊) é fácil (易): chutar.
+足||Desenho de uma perna com o pé embaixo.|Como peça, vira ⻊ e aparece em correr, pular e chutar.
+球|王:jade+求:pedir|王 (jade) dá o sentido: era uma conta redonda de jade. 求 (qiú) empresta o som.|
+篮|⺮:bambu+监:vigiar|⺮ (bambu) dá o sentido: cesto. 监 (jiān) deu o som.|篮球 é a bola do cesto: basquete.
+床|广:galpão+木:árvore||Madeira (木) debaixo do teto (广): cama.
+洗|氵:água+先:antes|氵 (água) dá o sentido. 先 (xiān) deu o som.|Antes (先) de comer, água (氵): lavar.
+穿|穴:buraco+牙:dente|Um dente (牙) fazendo um buraco (穴): atravessar.|Vestir é passar o braço pelo buraco da manga.
+到|至:chegar+刂:faca|至 (chegar) dá o sentido. 刂 é 刀 (dāo) e empresta o som.|
+进|井:poço+辶:caminho:3|辶 (caminho) dá o sentido. 井 (jǐng) deu o som.|
+走||Era o desenho de uma pessoa balançando os braços, com um pé embaixo.|A parte de baixo parece uma perna dando um passo.
+送|关:fechar+辶:caminho:3||Fecho (关) o pacote e sigo pelo caminho (辶): entregar.
+找|扌:mão+戈:lança||A mão (扌) procura a lança (戈). Não confunda com 我 (eu), que tem um traço a mais.
+让|讠:fala+上:em cima|讠 (fala) dá o sentido. 上 (shàng) deu o som.|Eu digo (讠): pode subir (上)! Deixar.
+牛||Desenho de uma cabeça de boi com chifres.|
+奶|女:mulher+乃:então|女 (mulher) dá o sentido. 乃 (nǎi) empresta o som.|
+咖|口:boca+加:somar|口 (boca) avisa que é só pelo som.|咖啡 (kā fēi) imita “coffee”.
+啡|口:boca+非:não|口 (boca) avisa que é só pelo som. 非 (fēi) empresta o som.|
+鸡|又:mão+鸟:pássaro|鸟 (pássaro) dá o sentido.|O pássaro (鸟) que a mão (又) alimenta: galinha.
+蛋|疋:pé+虫:bicho||Um bicho (虫) vai nascer debaixo do pé (疋) da galinha: ovo.
+瓜||Desenho de uma fruta pendurada na rama.|O traço do meio é a fruta: melancia, melão, abóbora.
+身||Desenho de uma pessoa com a barriga grande, grávida: o corpo.|
+体|亻:pessoa+本:base||A base (本) de uma pessoa (亻): o corpo.
+孩|子:criança+亥:javali|子 (criança) dá o sentido. 亥 (hài) empresta o som.|
+妻|女:mulher:-3||Uma mão ajeita o cabelo de uma mulher (女): esposa.
+丈|||Um braço comprido medindo: 丈 era uma medida de mais de 3 metros.
+夫||Uma pessoa adulta (大) com um grampo no cabelo: homem.|
+斤||Desenho de um machado.|Hoje é uma medida: 1 斤 é meio quilo, e 公斤 é o quilo.
+房|户:porta+方:quadrado, lado|户 (porta) dá o sentido. 方 (fāng) empresta o som.|
+宾|宀:telhado+兵:soldado|宀 (telhado) dá o sentido. 兵 (bīng) dá a pista do som.|Debaixo do meu telhado (宀), até o soldado (兵) é visita.
+馆|饣:comida+官:oficial|饣 (comida) dá o sentido: hospedaria. 官 (guān) empresta o som.|
+路|⻊:pé:7+各:cada um|⻊ (pé) dá o sentido.|Cada um (各) com seus pés (⻊) no caminho.
+旁|方:quadrado, lado:-4|方 (fāng) deu o som.|Embaixo está 方, que também quer dizer “lado”: ao lado.
+离|||Um bicho que escapou da armadilha e foi para longe.
+从|人:pessoa+人:pessoa|Uma pessoa seguindo a outra: seguir, a partir de.|
+吧|口:boca+巴:grudar|口 (boca) mostra que é palavra de falar. 巴 (bā) empresta o som.|A boca (口) sugere: vamos?
+虽|口:boca+虫:bicho||Embora seja pequeno, o bicho (虫) tem uma boca (口) enorme.
+然|灬:fogo:-4|Queria dizer “queimar”, por isso o fogo (灬) embaixo. Foi tomado emprestado para dizer “assim”.|
+姓|女:mulher+生:nascer|Nascer (生) de uma mulher (女): o nome da família, o sobrenome.|
+意|音:som+心:coração|O som (音) do coração (心): intenção, sentido.|
+思|田:campo+心:coração|心 (coração) dá o sentido.|O campo (田) onde o coração (心) planta ideias: pensar.
+件|亻:pessoa+牛:boi||Uma pessoa (亻) e um boi (牛): conte as peças. Serve para contar roupas e assuntos.
+票|覀:tampa:6+示:mostrar||O papel que você mostra (示) na entrada: bilhete.
+报|扌:mão:3||A mão (扌) que entrega a notícia: avisar, jornal.
+纸|纟:fio+氏:clã|纟 (fio) dá o sentido: papel se faz de fibras. 氏 (shì) deu o som.|
+零|雨:chuva+令:ordem|雨 (chuva) dá o sentido: gotas caindo. 令 (lìng) empresta o som.|Caiu a última gota (雨): sobrou zero.
+百|一:um+白:branco|白 (bái) empresta o som.|Um (一) em cima de 白: cem.
+两|||Duas pessoas (人人) dentro da mesma moldura: um par, dois.
+务|夂:andar devagar+力:força|力 (força) dá o sentido: trabalho.|
+员|口:boca+贝:concha, dinheiro||Uma boca (口) que ganha o seu dinheiro (贝): funcionário.
+阴|阝:colina+月:lua|O lado da colina (阝) sem sol. É o yin de yin e yang.|Só aparece a lua (月): escuro, nublado.
+绿|纟:fio+录:registrar|纟 (fio) dá o sentido: fio tingido. 录 (lù) empresta o som.|
+画|||Um desenho (田) dentro da moldura: quadro, pintar.
+晴|日:sol+青:verde-azulado|日 (sol) dá o sentido. 青 (qīng) empresta o som.|O sol (日) num céu azul (青).
+词|讠:fala+司:administrar|讠 (fala) dá o sentido. 司 (sī) deu o som.|
+笔|⺮:bambu+毛:pelo|Um cabo de bambu (⺮) com pelos (毛) na ponta: o pincel chinês.|
+楼|木:árvore+娄:empilhar|木 (madeira) dá o sentido. 娄 (lóu) empresta o som.|
+位|亻:pessoa+立:ficar de pé|Uma pessoa (亻) de pé (立) no seu lugar: posição.|
+交||Desenho de uma pessoa de pernas cruzadas: cruzar, trocar.|
+往|彳:passo, caminho+主:dono||Os passos (彳) vão atrás do dono (主): em direção a.
+爷|父:pai+卩:joelho dobrado:2|父 (pai) dá o sentido.|Dobro o joelho (卩) para o pai (父) do meu pai: avô.
+己|||Um cordão que dá a volta e termina em si mesmo: eu próprio.
+网||Desenho de uma rede de pesca.|Hoje é também a rede em que a gente navega: a internet.
+鸟||Desenho de um pássaro (antes era 鳥).|O pontinho é o olho.
+裤|衤:roupa:5+库:depósito|衤 (roupa) dá o sentido. 库 (kù) empresta o som.|
+表||Era uma roupa (衣) com o pelo (毛) para fora: o lado de fora, mostrar.|手表 é o que mostra a hora na mão: relógio de pulso.
+拿|合:juntar+手:mão|Juntar (合) os dedos da mão (手): pegar.|
+忘|亡:perder+心:coração|心 (coração) dá o sentido. 亡 (wáng) empresta o som.|O coração (心) perdeu (亡): esquecer.
+记|讠:fala+己:si mesmo|讠 (fala) dá o sentido. 己 (jǐ) empresta o som.|Palavras (讠) que guardo para mim mesmo (己): lembrar, anotar.
+舒|舍:casa simples+予:dar||Uma casa (舍) que me dá (予) descanso: confortável.
+乐||Antes era 樂, um instrumento de cordas sobre madeira (木): música, alegria.|
+坏|土:terra+不:não||Terra (土) que não (不) presta mais: estragada.
+周|冂:moldura+土:terra+口:boca||A cerca dá a volta inteira no terreno (土): a semana que volta ao começo.
+完|宀:telhado+元:primeiro|元 (yuán) deu o som.|Até o telhado (宀) está no lugar: a obra acabou.
+万||Antes era 萬, o desenho de um escorpião, tomado emprestado para o número dez mil.|
+跟|⻊:pé:7+艮:parar|⻊ (pé) dá o sentido: o calcanhar. 艮 (gèn) empresta o som.|Vou no seu calcanhar: seguir, ir com.
+比||Duas pessoas lado a lado: comparar.|
+着|羊:carneiro:6+目:olho||O carneiro (羊) fica de olho (目) aberto: a ação continua.
+啊|口:boca+阿:ah|口 (boca) mostra que é palavra de falar. 阿 (ā) empresta o som.|

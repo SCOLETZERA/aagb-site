@@ -1,0 +1,358 @@
+# Figura: caracteres e palavras que ela ilustra. Nomes do Noto Emoji. "a*3" repete; "a+b" põe lado a lado.
+# Só entra o que a figura mostra de verdade: palavra abstrata fica sem figura.
+# --- pessoas
+person-standing: 人 身 体 身体
+woman: 女 女士
+man: 男 先生
+man-standing: 他
+woman-standing: 她
+index-pointing-at-the-viewer: 你
+selfie: 我
+people-holding-hands: 我们
+busts-in-silhouette: 们 群 大家
+child: 子 孩 孩子 小朋友
+boy: 儿 儿子 弟 弟弟 男孩儿
+girl: 女儿 妹 妹妹 女孩儿
+baby: 娃
+woman-feeding-baby: 妈 妈妈
+man-feeding-baby: 爸 爸爸
+old-man: 爷 爷爷 翁
+old-woman: 婆 奶奶
+older-person: 老
+people-hugging: 朋 友 朋友 抱 拥
+person-with-veil: 妻 妻子
+person-in-tuxedo: 丈夫
+student: 学 学生 大学生
+teacher: 师 教 老师
+health-worker: 医 医生
+police-officer: 警
+construction-worker: 劳
+technologist: 工作
+superhero: 英
+prince: 帅
+crown: 王
+ghost: 鬼
+# --- corpo
+mouth: 口 嘴
+eye: 目 眼 睛 眼睛
+eyes: 看 见 看见
+ear: 听 听见 耳朵
+nose: 鼻
+tooth: 牙 齿
+brain: 脑
+raised-hand: 手
+palm-up-hand: 掌
+foot: 足
+leg: 腿
+footprints: 步
+flexed-biceps: 力 努力 强
+red-heart: 心
+drop-of-blood: 血
+# --- sentimentos
+smiling-face-with-hearts: 爱
+smiling-face-with-heart-eyes: 喜欢 喜
+grinning-squinting-face: 笑 哈
+beaming-face-with-smiling-eyes: 高兴 开心 快乐
+loudly-crying-face: 哭
+crying-face: 难过
+angry-face: 怒
+face-with-symbols-on-mouth: 骂
+fearful-face: 怕
+weary-face: 累
+persevering-face: 疼 痛
+worried-face: 担心
+relieved-face: 舒服
+sleepy-face: 困
+face-with-spiral-eyes: 晕
+face-with-thermometer: 病 生病
+hot-face: 热
+cold-face: 冷
+crossed-fingers: 希望
+thinking-face: 猜
+# --- ações
+person-walking: 走 走路
+person-running: 跑 跑步
+person-swimming: 游 泳 游泳
+person-biking: 骑
+person-climbing: 爬
+person-lifting-weights: 运动
+woman-dancing: 舞 跳舞
+kangaroo: 跳
+person-in-bed: 睡 睡觉 躺
+person-bowing: 对不起
+person-gesturing-no: 不
+person-raising-hand: 问 请问
+folded-hands: 谢 谢谢
+waving-hand: 你好 再见
+handshake: 帮 助 帮助 介绍
+raised-fist: 加油
+thumbs-up: 好 棒
+ok-hand: 可以
+check-mark-button: 对
+cross-mark: 错
+fork-and-knife-with-plate: 吃 餐 餐厅 饭馆
+cup-with-straw: 喝
+cook: 做饭
+speaking-head: 说 说话 讲
+speech-balloon: 话 言
+thought-balloon: 想
+microphone: 唱 唱歌
+musical-notes: 歌 音乐
+writing-hand: 写
+open-book: 读 读书 念
+shopping-bags: 买 买东西 商场
+magnifying-glass-tilted-left: 找 寻
+hourglass-not-done: 等
+shower: 洗
+beach-with-umbrella: 休 休息
+sleeping-face: 梦 晚安
+kite: 玩 飘
+wrapped-gift: 送 礼物
+locked: 关
+unlocked: 开
+stop-sign: 停
+chequered-flag: 完
+# --- natureza
+sun: 日 阳 太阳 晴
+sun-behind-cloud: 天气
+crescent-moon: 月 月亮
+sun+crescent-moon: 明
+star: 星
+mountain: 山
+water-wave: 海 浪 洋
+droplet: 水
+fire: 火
+cloud: 云 阴
+cloud-with-rain: 雨 下雨
+cloud-with-lightning: 雷
+snowflake: 雪 下雪
+wind-face: 风
+dashing-away: 气 吹
+ice: 冰
+rainbow: 颜色 彩虹
+artist-palette: 色
+deciduous-tree: 木 树
+evergreen-tree*2: 林
+evergreen-tree*3: 森
+cherry-blossom: 花
+white-flower: 梅
+tulip: 春
+maple-leaf: 秋
+herb: 草
+seedling: 苗
+sunrise: 早 早上 早上好
+night-with-stars: 晚 晚上 夜
+rock: 硬
+# --- animais
+horse: 马
+ox: 牛
+dog: 狗 犬
+cat: 猫
+cat-face: 喵
+pig: 猪
+rooster: 鸡
+bird: 鸟
+fish: 鱼
+tiger: 虎 老虎
+dragon: 龙
+rabbit: 兔 兔子
+rat: 鼠
+snake: 蛇
+donkey: 驴
+wolf: 狼
+ewe: 咩
+bug: 虫
+elephant: 大
+mouse: 小
+giraffe: 高
+snail: 慢
+sloth: 懒
+nest-with-eggs: 窝
+# --- comida
+sheaf-of-rice: 米
+cooked-rice: 饭 米饭
+steaming-bowl: 面条 面条儿
+pot-of-food: 汤
+bread: 面包
+dumpling: 饺 饺子
+flatbread: 饼
+cut-of-meat: 肉
+egg: 蛋 鸡蛋 卵
+leafy-green: 菜
+red-apple: 苹 苹果
+cherries: 果
+red-apple+banana: 水果
+watermelon: 西瓜
+melon: 瓜
+peach: 桃
+grapes: 葡 葡萄
+coconut: 椰
+lemon: 酸
+hot-pepper: 辣
+beans: 豆
+candy: 糖
+lollipop: 甜
+salt: 咸
+teacup-without-handle: 茶
+hot-beverage: 咖 啡 咖啡
+glass-of-milk: 奶 牛奶 乳
+bubble-tea: 奶茶
+wine-glass: 酒
+# --- coisas
+door: 门
+window: 窗
+house: 家 房 宅
+bed: 床 房间
+chair: 椅 椅子
+seat: 坐
+glass-of-milk+hot-beverage: 杯 杯子
+spoon: 勺
+kitchen-knife: 刀
+cooking: 锅
+light-bulb: 灯 亮
+key: 钥匙
+closed-book: 书
+notebook: 本子
+pen: 笔
+memo: 考 试 考试
+page-facing-up: 纸
+newspaper: 报 报纸
+envelope: 信
+framed-picture: 画
+world-map: 地图 图
+laptop: 电脑
+mobile-phone: 手机
+telephone: 电话 打电话
+telephone-receiver: 喂
+television: 电视
+clapper-board: 电影
+cinema: 电影院
+high-voltage: 电
+globe-with-meridians: 网 上网
+camera: 照 照相机
+printer: 印
+package: 东西
+ticket: 票
+airplane+ticket: 机票
+luggage: 旅 旅游
+basket: 篮 筐
+umbrella: 伞 雨伞
+folding-hand-fan: 扇
+t-shirt: 衣 衣服
+jeans: 裤 裤子
+socks: 袜
+womans-boot: 靴
+coat: 穿 袄
+handbag: 包
+watch: 手表
+mantelpiece-clock: 钟
+stopwatch: 分钟
+alarm-clock: 时 时间 起床
+tear-off-calendar: 期 星期
+birthday-cake: 岁 生日 蛋糕
+name-badge: 名字
+pill: 药
+stethoscope: 诊
+soccer-ball: 足球 踢 踢足球
+volleyball: 球
+basketball: 篮球 打篮球
+ping-pong: 乒 乓
+violin: 琴
+toothbrush: 刷
+water-pistol: 枪
+wood: 柴
+wheel: 轮
+bullseye: 中 靶
+balance-scale: 斤 公斤 秤
+money-bag: 钱
+yen-banknote: 元 块
+gem-stone: 贵 钻
+trophy: 最
+cigarette: 烟
+headstone: 坟
+skull: 死
+# --- lugares e transporte
+school: 校 学校
+hospital: 医院
+convenience-store: 店 商店
+shopping-cart: 超市
+hotel: 酒店 宾馆
+office-building: 楼 公司
+restroom: 洗手间
+cityscape: 市 城
+motorway: 路 公路
+bridge-at-night: 桥
+automobile: 车
+taxi: 出租车
+bus: 公共汽车 公交车
+metro: 地铁
+locomotive: 火车
+station: 火车站
+bus-stop: 站
+airplane: 飞机
+airplane-departure: 飞 机场
+ship: 船
+racing-car: 快
+bicycle: 自行车
+bandeira-china: 中国
+bandeira-brasil: 巴西
+bandeira-china+bandeira-brasil: 国
+# --- direção
+up-arrow: 上
+down-arrow: 下
+left-arrow: 左 左边
+right-arrow: 右 右边
+# --- cores
+white-circle: 白 白色
+black-circle: 黑 黑色
+red-circle: 红 红色
+green-circle: 绿 绿色
+yellow-circle: 黄 黄色
+blue-circle: 蓝 蓝色
+purple-circle: 紫
+# --- números
+red-apple*1: 一
+red-apple*2: 二 两
+red-apple*3: 三
+red-apple*4: 四
+red-apple*5: 五
+red-apple*6: 六
+red-apple*7: 七
+red-apple*8: 八
+red-apple*9: 九
+red-apple*10: 十
+hundred-points: 百
+red-question-mark: 吗 题 问题
+# --- mais palavras
+panda: 熊猫
+bear: 熊
+monkey: 猴子
+butterfly: 蝴蝶
+honeybee: 蜜蜂
+phoenix: 凤凰
+banana: 香蕉
+tangerine: 橙子 橘子
+strawberry: 草莓
+tomato: 西红柿
+potato: 土豆
+carrot: 胡萝卜
+mushroom: 蘑菇
+chocolate-bar: 巧克力
+soft-ice-cream: 冰淇淋
+hamburger: 汉堡
+beer-mug: 啤酒
+moon-cake: 月饼
+red-envelope: 红包
+red-paper-lantern: 灯笼
+lotus: 莲花
+chopsticks: 筷子
+glasses: 眼镜
+dress: 裙子
+womans-hat: 帽子
+running-shoe: 鞋 鞋子
+scissors: 剪刀
+pencil: 铅笔
+couch-and-lamp: 沙发
+bank: 银行
+rocket: 火箭
+dagger: 剑

@@ -62,12 +62,12 @@ function Trilha({ s, iniciar, testarNivel }) {
   });
 }
 
-export default function Aulas({ s, sub, trocarSub, iniciar, iniciarPasso, testarNivel, abrirLicao, abrirPonto }) {
+export default function Aulas({ s, sub, trocarSub, iniciar, iniciarPasso, iniciarSom, parte, trocarParte, testarNivel, abrirLicao, abrirPonto }) {
   return (
     <div>
       <h1 className="titulo-pg">Aulas</h1>
       <Abas rotulo="Tipo de aula" abas={[["passos", "Começo"], ["trilha", "Trilha"], ["livro", "Livro"], ["gramatica", "Gramática"]]} atual={sub} trocar={trocarSub} />
-      {sub === "passos" && <AbaPassos s={s} iniciarPasso={iniciarPasso} />}
+      {sub === "passos" && <AbaPassos {...{ s, iniciarPasso, iniciarSom, parte, trocarParte }} />}
       {sub === "trilha" && <Trilha s={s} iniciar={iniciar} testarNivel={testarNivel} />}
       {sub === "livro" && <Livro abrir={abrirLicao} />}
       {sub === "gramatica" && <Gramatica abrir={abrirPonto} />}

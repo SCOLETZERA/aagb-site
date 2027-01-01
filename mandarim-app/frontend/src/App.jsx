@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { App as CapApp } from "@capacitor/app";
 import { UNIDADES, PROVERBIOS, ELOGIOS } from "./data.js";
-import { montarLicao, montarTesteNivel, revisaoDePalavras } from "./exercicios.js";
+import { embaralhar, montarLicao, montarTesteNivel, revisaoDePalavras } from "./exercicios.js";
 import { ajustarForca, concluirLicao, cumprir, definir, ganharXP, ler, reiniciar, useEstado } from "./store.js";
 import { carregarHSK } from "./hsk.js";
 import { palavrasAprendidas, proximasEtapas } from "./progresso.js";
@@ -11,7 +11,8 @@ import { temFigura } from "./Memoria.jsx";
 import { adicionar, chave, useCartoes } from "./cartoes.js";
 import { fecharUltimo, useAbertos } from "./abertos.js";
 import { useVoltar, voltar } from "./voltar.js";
-import { calar } from "./tts.js";
+import { calar, falar } from "./tts.js";
+import { carregar } from "./dados.js";
 import { ComCores, Estrelas, Icone, Misto, Modal, Py } from "./pecas.jsx";
 import Licao from "./Licao.jsx";
 import Painel from "./Painel.jsx";
@@ -24,6 +25,8 @@ import { Estudo } from "./Cartoes.jsx";
 import { TelaLicao } from "./Livro.jsx";
 import { PontoGramatica } from "./Gramatica.jsx";
 import Pinyin from "./Pinyin.jsx";
+import { AULAS_DE_SOM, montarSom, palavrasDaAula, proximoSom } from "./sons.js";
+import { Ilustra } from "./Som.jsx";
 import Palavras from "./Palavras.jsx";
 import Musicas, { MiniPlayer } from "./Musicas.jsx";
 import Perfil, { Avatar } from "./Perfil.jsx";
@@ -81,6 +84,15 @@ function FimDoPasso({ id }) {
     </div>
   );
 }
+function FimDoSom({ id }) {
+  const a = AULAS_DE_SOM.find((x) => x.id === id), prox = proximoSom(ler());
+  return (
+    <div className="cartao citacao">
+      <div className="ilu-l">{embaralhar(palavrasDaAula(a)).slice(0, 4).map((w) => <button type="button" key={w.h} onClick={() => falar(w.h, { pinyin: w.p })} aria-label={`Ouvir ${w.p}, ${w.t}`}><Ilustra h={w.h} className="ilu-m" /><small>{w.p}</small></button>)}</div>
+      <p>{prox ? `Toque e repita mais uma vez em voz alta. Depois vem: ${prox.titulo}.` : "Você passou por todos os sons do pinyin. Agora treine o ouvido em Mais, Pinyin e tons."}</p>
+    </div>
+  );
+}
 function Resultado({ r, aoFechar, repetir }) {
   useVoltar(true, aoFechar);
   const c = useCartoes();
@@ -109,8 +121,9 @@ function Resultado({ r, aoFechar, repetir }) {
         )}
         {novas.length > 0 && <button type="button" className="btn-ghost cheio" onClick={() => adicionar(novas)}>Guardar as palavras nos cartões ({novas.length})</button>}
         {r.passo && <FimDoPasso id={r.passo} />}
+        {r.som && <FimDoSom id={r.som} />}
         {r.palavras && !novas.length && <p className="mini">As palavras desta lição já estão nos seus cartões.</p>}
-        {!r.passo && <div className="cartao citacao"><p className="prov-h" lang="zh">{p.h}</p><p className="prov-p"><Py p={p.p} /></p><p className="mini">{p.t}</p></div>}
+        {!r.passo && !r.som && <div className="cartao citacao"><p className="prov-h" lang="zh">{p.h}</p><p className="prov-p"><Py p={p.p} /></p><p className="mini">{p.t}</p></div>}
         <button type="button" className="btn" onClick={aoFechar}>Continuar</button>
         {r.falhou && repetir && <button type="button" className="btn-ghost cheio" onClick={repetir}>Tentar o teste de novo</button>}
       </div></div></div>
@@ -118,7 +131,7 @@ function Resultado({ r, aoFechar, repetir }) {
 }
 
 const ABAS = [["painel", "Painel"], ["aulas", "Aulas"], ["leitura", "Leitura"], ["escrever", "Escrever"], ["dicionario", "Dicionário"], ["mais", "Mais"]];
-const TITULOS = { passo: "Aula concluída!", teste: "Unidade concluída!", nivel: "Nível liberado!", treino: "Treino concluído!", livro: "Lição concluída!", gramatica: "Ponto praticado!", licao: "Etapa concluída!" };
+const TITULOS = { som: "Aula concluída!", passo: "Aula concluída!", teste: "Unidade concluída!", nivel: "Nível liberado!", treino: "Treino concluído!", livro: "Lição concluída!", gramatica: "Ponto praticado!", licao: "Etapa concluída!" };
 
 /* ---------- telas abertas por cima das abas ---------- */
 function Abertos() {
@@ -130,6 +143,7 @@ export default function App() {
   const [pronto, setPronto] = useState(false);
   const [aba, setAba] = useState("painel");
   const [subs, setSubs] = useState({ aulas: ler().iniciante ? "passos" : "trilha", leitura: "historias", dicionario: "buscar" });
+  const [parte, setParte] = useState("caracteres");                             // lista aberta em Aulas > Começo
   const [licao, setLicao] = useState(""), [ponto, setPonto] = useState("");     // lição do livro e ponto de gramática abertos
   const [pagina, setPagina] = useState(""), [treino, setTreino] = useState("tabela");
   const [estudo, setEstudo] = useState(null);                                   // baralho em estudo ("" = todos)
@@ -156,6 +170,7 @@ export default function App() {
     comecar({ modo: parte === 4 ? "teste" : "licao", u, parte, palavras, exercicios: montarLicao(u, parte) });
   }
   const iniciarPasso = (id) => comecar({ modo: "passo", id, exercicios: montarPasso(id, temFigura) });
+  const iniciarSom = (id) => Promise.all([carregar("pinyin.json"), carregar("ilustra.json")]).then(([d, f]) => comecar({ modo: "som", id, exercicios: montarSom(id, d, f) })).catch(() => {});
   const testarNivel = (secao) => comecar({ modo: "nivel", secao, exercicios: montarTesteNivel(secao) });
   const treinar = (palavras) => comecar({ modo: "treino", exercicios: revisaoDePalavras(palavras) });
   /** Exercícios do livro e da gramática. */
@@ -177,6 +192,7 @@ export default function App() {
       concluirLicao(a.id, estrelas, "passos");
       adicionar([...novosDe(p), ...(p.w || [])], "passos", { vistos: true, nome: "Primeiros passos" });
     }
+    if (a.modo === "som") { concluirLicao(a.id, estrelas, "sons"); cumprir("som"); }
     if (a.modo === "licao") concluirLicao(`${a.u}-${a.parte}`, estrelas);
     if (a.modo === "gramatica") concluirLicao(a.id, estrelas, "gramatica");
     if (a.modo === "livro") {
@@ -189,9 +205,9 @@ export default function App() {
       }
     }
     ganharXP(xp);
-    if (["passo", "licao", "teste", "livro", "gramatica"].includes(a.modo) && !falhou) cumprir("aula");
+    if (["passo", "som", "licao", "teste", "livro", "gramatica"].includes(a.modo) && !falhou) cumprir("aula");
     const titulo = a.modo === "livro" && a.parte !== "tudo" ? "Exercícios concluídos!" : TITULOS[a.modo];
-    setRes({ ...r, modo: a.modo, passo: a.modo === "passo" ? a.id : "", titulo, estrelas, xp, falhou, palavras: a.palavras, refazer: a });
+    setRes({ ...r, modo: a.modo, passo: a.modo === "passo" ? a.id : "", som: a.modo === "som" ? a.id : "", titulo, estrelas, xp, falhou, palavras: a.palavras, refazer: a });
   }
   const refazer = (a) => (a.modo === "nivel" ? testarNivel(a.secao) : iniciar(a.u, a.parte));
 
@@ -201,7 +217,8 @@ export default function App() {
     else if (o === "estudo") setEstudo("");
     else if (o === "som") { setTreino("treino"); setPagina("pinyin"); }
     else if (o === "cartoes") irPara("dicionario", "cartoes");
-    else if (["passos", "trilha", "livro"].includes(o)) irPara("aulas", o);
+    else if (o === "sons" || o === "passos") { setParte(o === "sons" ? "sons" : "caracteres"); irPara("aulas", "passos"); }
+    else if (["trilha", "livro"].includes(o)) irPara("aulas", o);
     else if (o === "leitura") irPara("leitura", "historias");
     else irPara(o);
   }
@@ -229,10 +246,10 @@ export default function App() {
                     <span className="pilula" role="img" aria-label={`${s.xp} XP no total`}><Icone nome="brilho" t={18} />{s.xp}</span>
                   </div>
                 </header>
-                <Painel s={s} abrir={abrir} iniciar={iniciar} iniciarPasso={iniciarPasso} />
+                <Painel s={s} abrir={abrir} iniciar={iniciar} iniciarPasso={iniciarPasso} iniciarSom={iniciarSom} />
               </>
             )}
-            {aba === "aulas" && <Aulas s={s} sub={subs.aulas} trocarSub={(x) => sub("aulas", x)} iniciar={iniciar} iniciarPasso={iniciarPasso} testarNivel={testarNivel} abrirLicao={setLicao} abrirPonto={setPonto} />}
+            {aba === "aulas" && <Aulas s={s} sub={subs.aulas} trocarSub={(x) => sub("aulas", x)} iniciar={iniciar} iniciarPasso={iniciarPasso} iniciarSom={iniciarSom} parte={parte} trocarParte={setParte} testarNivel={testarNivel} abrirLicao={setLicao} abrirPonto={setPonto} />}
             {aba === "leitura" && <Leitura sub={subs.leitura} trocarSub={(x) => sub("leitura", x)} abrirLicao={setLicao} />}
             {aba === "escrever" && <Escrever aprendidas={aprendidas} />}
             {aba === "dicionario" && <Dicionario sub={subs.dicionario} trocarSub={(x) => sub("dicionario", x)} estudar={setEstudo} />}
@@ -244,7 +261,7 @@ export default function App() {
 
       {licao && <TelaLicao id={licao} aoVoltar={() => setLicao("")} exercitar={exercitar} abrirGramatica={setPonto} trocar={setLicao} />}
       {ponto && <PontoGramatica key={ponto} id={ponto} aoVoltar={() => setPonto("")} exercitar={exercitar} trocar={setPonto} />}
-      {pagina === "pinyin" && <Pinyin inicio={treino} aoVoltar={fechar} />}
+      {pagina === "pinyin" && <Pinyin inicio={treino} aoVoltar={fechar} aoAulas={() => { fechar(); abrir("sons"); }} />}
       {pagina === "palavras" && <Palavras aoVoltar={fechar} treinar={treinar} />}
       {pagina === "musicas" && <Musicas aoVoltar={fechar} />}
       {pagina === "perfil" && <Perfil aoVoltar={fechar} pedirReset={() => setModal("reset")} />}

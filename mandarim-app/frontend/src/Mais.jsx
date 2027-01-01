@@ -65,10 +65,11 @@ export function Sobre({ aoVoltar }) {
   return (
     <Tela titulo="Sobre e créditos" aoVoltar={aoVoltar}>
       <section className="cartao creditos">
-        <p>Mandarim 2.5. Funciona sem internet, sem anúncios e sem conta: tudo o que você faz fica só neste celular.</p>
+        <p>Mandarim 2.6. Funciona sem internet, sem anúncios e sem conta: tudo o que você faz fica só neste celular.</p>
         <h3>Conteúdo</h3>
         <ul>
           <li><b>Primeiros passos e “Como lembrar”:</b> desenhos e textos feitos para este app com ajuda de inteligência artificial. “Origem” conta o que se sabe da história do caractere; “Dica” é só uma ajuda de memória inventada. Nenhum professor revisou.</li>
+          <li><b>Figuras dos significados:</b> Noto Emoji, do Google (licença Apache 2.0). As bandeiras foram desenhadas para o app. <b>Aulas de sons e dicas de pronúncia:</b> escritas com ajuda de inteligência artificial, sem revisão de um professor.</li>
           <li><b>Níveis:</b> lista oficial de palavras do HSK 3.0 (programa de 2025), organizada a partir do projeto hsk31 (licença MIT). Os níveis 7 a 9 formam uma lista única.</li>
           <li><b>Livro, histórias, gramática e significados das palavras do HSK:</b> textos originais, escritos para este app com ajuda de inteligência artificial. Não foram revisados por um professor: se algo parecer estranho, confira em outra fonte.</li>
           <li><b>Dicionário:</b> CC-CEDICT (CC BY-SA 4.0). Os significados em português foram lidos um a um e escritos ou revisados com ajuda de inteligência artificial, sem revisão de um professor ou falante nativo. Parte dos textos vem de tradução automática (modelos do Firefox), do Wikcionário (CC BY-SA 4.0) e do OpenWordnet-PT (CC BY-SA).</li>

@@ -8,6 +8,7 @@ import { abrirEscrita, abrirVerbete } from "./abertos.js";
 import { cumprir, ganharXP, ler, vibrar } from "./store.js";
 import { falar } from "./tts.js";
 import { ComoLembrar } from "./Memoria.jsx";
+import { ComoSeLe, Ilustra } from "./Som.jsx";
 import { Carregando, Hz, Icone, Janela, Modal, Ouvir, Py, Tela, Vazio } from "./pecas.jsx";
 
 const NOTAS = [["Errei", "n0"], ["Difícil", "n1"], ["Bom", "n2"], ["Fácil", "n3"]];
@@ -59,6 +60,7 @@ export function Estudo({ baralho, aoVoltar }) {
       <div className={"carta" + (aberto ? " aberta" : "")} onClick={() => !aberto && setAberto(true)}>
         {(frente === "zh" || aberto) && <p className={"carta-hz" + (c.h.length > 5 ? " longa" : c.h.length > 2 ? " media" : "")}>{aberto ? <Hz h={c.h} p={c.p} /> : <span lang="zh">{c.h}</span>}</p>}
         {frente === "som" && !aberto && <p className="carta-som"><Icone nome="som" t={64} /></p>}
+        {(aberto || frente === "pt") && <Ilustra h={c.h} className="ilu-g" />}
         {aberto && <Py p={c.p} className="carta-py" />}
         {(aberto || frente === "pt") && <p className="carta-t">{c.t}</p>}
         {aberto && (
@@ -68,6 +70,7 @@ export function Estudo({ baralho, aoVoltar }) {
               <Ouvir className="btn-c" rotulo="Devagar" lento texto={c.h} pinyin={c.p} />
               <button type="button" className="btn-c" onClick={() => abrirEscrita(c.h, c.p)}><Icone nome="escrever" /><span>Escrever</span></button>
             </div>
+            <ComoSeLe h={c.h} p={c.p} aberta={false} />
             <ComoLembrar h={c.h} p={c.p} soEscritas mostrar={false} titulo="" />
             <Exemplo h={c.h} />
           </>

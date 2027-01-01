@@ -10,6 +10,7 @@ import { cumprir, definir, ler, vibrar } from "./store.js";
 import { escutar, falar, temMicrofone } from "./tts.js";
 import { Carregando, Hz, Icone, Janela, Ouvir, Py, Selo, Tela, Vazio } from "./pecas.jsx";
 import { ComoLembrar } from "./Memoria.jsx";
+import { ComoSeLe, Ilustra } from "./Som.jsx";
 
 const CLASSES = { v: "verbo", s: "substantivo", adj: "adjetivo", adv: "advérbio", pron: "pronome", num: "numeral", cl: "classificador", prep: "preposição", conj: "conjunção", part: "partícula", interj: "interjeição", onom: "onomatopeia", pref: "prefixo", suf: "sufixo", expr: "expressão" };
 export const nomeDaClasse = (c) => (c || "").split("/").map((x) => CLASSES[x]).filter(Boolean).join(", ");
@@ -181,6 +182,7 @@ export default function Verbete({ h, p, aoVoltar }) {
       {v && (
         <>
           <div className={"verbete-cab" + (v.h.length > 4 ? " longa" : "")}>
+            <Ilustra h={v.h} className="ilu-v" />
             <p className="verbete-hz"><Hz h={v.h} p={v.p} />{v.trad.length > 0 && <span lang="zh" className="trad-c">〔{v.trad.join("/")}〕</span>}</p>
             <p className="verbete-py"><Py p={v.p} /><Selo n={v.n} /></p>
             {nomeDaClasse(v.c) && <p className="mini">{nomeDaClasse(v.c)}</p>}
@@ -192,6 +194,7 @@ export default function Verbete({ h, p, aoVoltar }) {
             {temMicrofone && <Falar key={v.i} h={v.h} p={v.p} />}
           </div>
           <Significados v={v} />
+          <ComoSeLe h={v.h} p={v.p} aberta={v.h.length === 1} />
           {vs.length > 1 && (
             <section className="bloco">
               <h3>{vs.length > 2 ? "Outras leituras" : "Outra leitura"}</h3>

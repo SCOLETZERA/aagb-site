@@ -14,7 +14,7 @@ for f in (SAIDA.parent / "hanzi/t").glob("*.json"):
     for c, d in json.loads(f.read_text(encoding="utf8")).items():
         TRACOS[c] = len(d["s"])
 # Formas que só existem como peça.
-FORMAS = {g: int(n) for g, n in re.findall(r"(\S)(\d)", "亻2 讠2 宀3 𠂇2 饣3 灬4 丂2 阝2 厶2 冖2 攵4 忄3 钅5 扌3 冫2 疒5 丩2 礻4 彡3 刂2 冂2 ⺮6 勹2 亠2 氵3 犭3 纟3 丷2 匚2 卬4 丿1 巳3 彳3 丨1 丶1 彐3 爫4 豕7 隹8 夂3 戋5")}
+FORMAS = {g: int(n) for g, n in re.findall(r"(\S)(\d)", "亻2 讠2 宀3 𠂇2 饣3 灬4 丂2 阝2 厶2 冖2 攵4 忄3 钅5 扌3 冫2 疒5 丩2 礻4 彡3 刂2 冂2 ⺮6 勹2 亠2 氵3 犭3 纟3 丷2 匚2 卬4 丿1 巳3 彳3 丨1 丶1 彐3 爫4 豕7 隹8 夂3 戋5 疋5 𠂉2 耂4 ⺧4 覀6 衤5 卩2 糸6 ⻊7 斿9")}
 
 
 def pecas(c, texto):
