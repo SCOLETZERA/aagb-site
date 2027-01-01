@@ -5,9 +5,9 @@ const S = (tokens, p, t, punct = "。") => ({ tokens, h: tokens.join("") + punct
 export const SECOES = [
   { id: "inicio", nome: "入门 · Início", cor: "#b3262d" },
   { id: "base", nome: "基础 · Base", cor: "#7b5ea7" },
-  { id: "jornada", nome: "旅程 · Jornada", cor: "#6b7f4e" },
-  { id: "hsk1", nome: "一级 · HSK 1 completo", cor: "#c4622d" },
-  { id: "hsk2", nome: "二级 · HSK 2", cor: "#4a6b8a" },
+  { id: "jornada", nome: "旅程 · Jornada", cor: "#5f7243" },
+  { id: "hsk1", nome: "一级 · HSK 1, parte 1", cor: "#b0541f" },
+  { id: "hsk2", nome: "二级 · HSK 2, parte 1", cor: "#4a6b8a" },
 ];
 
 export const UNIDADES = [
@@ -132,4 +132,4 @@ export const PROVERBIOS = [
   { h: "书山有路勤为径。", p: "shū shān yǒu lù qín wéi jìng.", t: "Na montanha dos livros, a diligência é o caminho." },
   { h: "志同道合。", p: "zhì tóng dào hé.", t: "Mesmos ideais, mesmo caminho — andar junto." },
 ];
-export const ELOGIOS = ["太棒了！ Tài bàng le! — Incrível!", "加油！ Jiā yóu! — Força!", "很好！ Hěn hǎo! — Muito bem!", "继续！ Jì xù! — Continue!", "真厉害！ Zhēn lì hai! — Você é demais!"];
+export const ELOGIOS = [["太棒了！", "Tài bàng le!", "Incrível!"], ["加油！", "Jiā yóu!", "Força!"], ["很好！", "Hěn hǎo!", "Muito bem!"], ["继续！", "Jì xù!", "Continue assim!"], ["真厉害！", "Zhēn lì hai!", "Você é demais!"]];

@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState } from "react";
 import { lerFrase, useDados } from "./dados.js";
 import { useEstado } from "./store.js";
 import { falar } from "./tts.js";
-import { exerciciosDaLicao } from "./exercicios.js";
+import { exerciciosDaLicao, palavrasDaLicao } from "./exercicios.js";
 import { BarraLeitura, Frases, PainelPalavra, useLeitor, Vocabulario } from "./Leitor.jsx";
 import Caderno from "./Caderno.jsx";
 import { Abas, Carregando, Estrelas, Icone, Misto, Tela } from "./pecas.jsx";
@@ -14,6 +14,7 @@ export function TelaLicao({ id, aoVoltar, exercitar, abrirGramatica, trocar }) {
   const d = useDados("livro.json"), gr = useDados("gramatica.json"), s = useEstado();
   const i = d ? d.findIndex((x) => x.id === id) : -1, l = d?.[i];
   const frases = useMemo(() => (l ? l.x.map(lerFrase) : []), [l]);
+  const palavras = useMemo(() => (l ? palavrasDaLicao(d, i) : []), [l]);
   const leitor = useLeitor(frases);
   leitor.tocarUma = (k) => { leitor.parar(); falar(frases[k].h, { ritmo: s.prefs.ritmo }); };
   const [aba, setAba] = useState("texto");
@@ -44,7 +45,7 @@ export function TelaLicao({ id, aoVoltar, exercitar, abrirGramatica, trocar }) {
           </section>
         </>
       )}
-      {aba === "vocab" && (l.v.length ? <Vocabulario v={l.v} /> : <p className="mini">Esta lição só usa palavras das listas do HSK. Toque nelas no texto para ver o significado e guardar.</p>)}
+      {aba === "vocab" && (palavras.length ? <><p className="mini">{palavras.length} {palavras.length === 1 ? "palavra nova" : "palavras novas"} nesta lição</p><Vocabulario v={palavras} /></> : <p className="mini">Esta lição não traz palavras novas do nível. Toque em qualquer palavra do texto para ver o significado.</p>)}
       {aba === "ex" && (
         <>
           <div className="lista">{PARTES_EX.map(([p, nome, desc, zh]) => <button type="button" key={p} className="linha baralho" onClick={() => fazer(p)}><span className="selo" lang="zh">{zh}</span><span className="baralho-t"><b>{nome}</b><small>{desc}</small></span>{s.livro[`${l.id}/${p}`] ? <Estrelas n={s.livro[`${l.id}/${p}`]} /> : <Icone nome="ir" t={18} />}</button>)}</div>

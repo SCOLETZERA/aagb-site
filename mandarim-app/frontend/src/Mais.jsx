@@ -1,5 +1,5 @@
 // Mais: as outras partes do app, recursos recomendados e créditos.
-import { Icone, Tela } from "./pecas.jsx";
+import { ComZh, Icone, Tela } from "./pecas.jsx";
 
 const ITENS = [
   ["pinyin", "音", "Pinyin e tons", "Tabela com som, os quatro tons e treino de ouvido"],
@@ -50,7 +50,7 @@ export function Recursos({ aoVoltar }) {
         <section key={grupo} className="bloco"><h3>{grupo}</h3>
           <div className="lista">
             {itens.map(([nome, desc, url]) => {
-              const corpo = <span className="baralho-t"><b>{nome.split(/([\u3400-\u9fff]+)/).map((x, i) => (i % 2 ? <span key={i} lang="zh">{x}</span> : x))}</b><small>{desc}</small></span>;
+              const corpo = <span className="baralho-t"><b><ComZh texto={nome} /></b><small>{desc}</small></span>;
               return url ? <a key={nome} className="linha recurso" href={url} target="_blank" rel="noreferrer">{corpo}<Icone nome="link" t={18} /></a> : <div key={nome} className="linha recurso">{corpo}</div>;
             })}
           </div>

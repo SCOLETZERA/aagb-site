@@ -65,6 +65,9 @@ export function Misto({ texto }) {
     ehHanzi(s) ? <button key={i} type="button" className="zh-toque" lang="zh" onClick={(e) => { e.stopPropagation(); falar(s); }}>{s}</button> : s);
 }
 
+/** Português com trechos em chinês: marca o idioma de cada trecho (para a letra certa e o leitor de tela). */
+export const ComZh = ({ texto }) => texto.split(/([\u3400-\u9fff]+)/).map((s, i) => (i % 2 ? <span key={i} lang="zh">{s}</span> : s));
+
 /* ---------- botões de som ---------- */
 export function Ouvir({ texto, pinyin = "", lento = false, rotulo, className = "btn-i" }) {
   const nome = lento ? "Ouvir devagar" : "Ouvir";

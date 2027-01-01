@@ -26,7 +26,7 @@ export function liberada(s, ui) {
   if (ui === 0) return true;
   const u = UNIDADES[ui], ant = UNIDADES[ui - 1];
   if (s.feitas[u.id + "-1"] || s.feitas[ant.id + "-4"]) return true;
-  if (u.gerada && (s.livres[u.secao] || 0) >= u.k) return true;
+  if ((s.livres[u.secao] || 0) >= u.k) return true;
   return ant.secao !== u.secao && !!s.pulos[u.secao];
 }
 

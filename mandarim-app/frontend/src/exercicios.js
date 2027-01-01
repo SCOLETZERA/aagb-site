@@ -2,32 +2,38 @@
 // Tipos: cartao | escolha | digitar | ordenar | lacuna | pares (telas em Licao.jsx).
 import { UNIDADES } from "./data.js";
 import { lerFrase, PONTO, pinyinDaFrase } from "./dados.js";
-import { soLetras, temHanzi } from "./pinyin.js";
+import { soLetras, temHanzi, tomDe } from "./pinyin.js";
 
+const som = (p) => p.toLowerCase().replace(/[\s'’]/g, "");
 export let TODAS_PALAVRAS = [];
 export let TODAS_FRASES = [];
 export const MAPA_PALAVRAS = new Map();
+const LEITURAS = new Map();          // caracteres -> todas as palavras escritas assim (重 chóng e zhòng)
 export function reconstruirPalavras() {
   TODAS_PALAVRAS = UNIDADES.flatMap((u) => u.palavras.map((w) => ({ ...w, u: u.id, secao: u.secao })));
   TODAS_FRASES = UNIDADES.flatMap((u) => u.frases.map((f) => ({ ...f, u: u.id, secao: u.secao })));
-  MAPA_PALAVRAS.clear();
-  for (const w of TODAS_PALAVRAS) if (!MAPA_PALAVRAS.has(w.h)) MAPA_PALAVRAS.set(w.h, w);
+  MAPA_PALAVRAS.clear(); LEITURAS.clear();
+  for (const w of TODAS_PALAVRAS) {
+    if (!MAPA_PALAVRAS.has(w.h)) MAPA_PALAVRAS.set(w.h, w);
+    const ls = LEITURAS.get(w.h) || [];
+    if (!ls.some((x) => som(x.p) === som(w.p))) LEITURAS.set(w.h, [...ls, w]);
+  }
 }
 reconstruirPalavras();
 
 export const embaralhar = (a) => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const amostra = (a, n) => embaralhar(a).slice(0, n);
-const som = (p) => p.toLowerCase().replace(/[\s'’]/g, "");
 const silabas = (p) => p.trim().split(/\s+/).length;
 
 // ---------------------------------------------------------------- alternativas
 
-/** Partes de um significado, para não pôr duas alternativas que querem dizer a mesma coisa. */
-const partes = (t) => t.toLowerCase().replace(/\([^)]*\)/g, " ").split(/[;,/]/).map((x) => x.trim()).filter(Boolean);
+/** Partes de um significado, para não pôr duas alternativas que querem dizer a mesma coisa.
+    O que está entre parênteses só conta quando é o significado inteiro: (partícula de pergunta). */
+const partes = (t) => (t.replace(/\([^)]*\)/g, " ").trim() || t.replace(/[()]/g, " ")).toLowerCase().split(/[;,/]/).map((x) => x.trim()).filter(Boolean);
 function mesmoSentido(a, b) {
   if (a === b) return true;
-  const pa = partes(a), pb = new Set(partes(b));
-  return !pa.length || !pb.size || pa.some((x) => pb.has(x));
+  const pb = new Set(partes(b));
+  return partes(a).some((x) => pb.has(x));
 }
 
 /** Até n alternativas: a certa e outras que não poderiam estar certas também. Prefere as de tamanho parecido. */
@@ -47,7 +53,9 @@ function alternativas(certa, pool, campo, n = 4) {
 // ---------------------------------------------------------------- palavras
 
 const TIPOS = ["sig", "han", "pin", "ouvir", "digitar"];
-function exPalavra(w, pool, tipo = TIPOS[Math.floor(Math.random() * TIPOS.length)]) {
+/** "Como se lê?" mostra só os caracteres: não serve para os que têm mais de uma leitura. */
+const tiposPara = (w) => TIPOS.filter((t) => t !== "pin" || LEITURAS.get(w.h)?.length === 1);
+function exPalavra(w, pool, tipo = amostra(tiposPara(w), 1)[0]) {
   const base = { h: w.h, falar: w.h, pinyin: w.p };
   switch (tipo) {
     case "sig": return { ...base, tipo: "escolha", titulo: "O que significa?", destaque: w.h, sub: w.p, opcoes: alternativas(w, pool, "t"), certa: w.t };
@@ -58,12 +66,14 @@ function exPalavra(w, pool, tipo = TIPOS[Math.floor(Math.random() * TIPOS.length
   }
 }
 /** Dois exercícios diferentes para a mesma palavra. */
-const doisDe = (w, pool) => amostra(TIPOS, 2).map((t) => exPalavra(w, pool, t));
+const doisDe = (w, pool) => amostra(tiposPara(w), 2).map((t) => exPalavra(w, pool, t));
 
-function exPares(ws) {
-  const pares = [];
-  for (const w of ws) if (!pares.some((x) => x.a === w.h || mesmoSentido(x.b, w.t))) pares.push({ a: w.h, b: w.t, p: w.p });
-  return { tipo: "pares", titulo: "Una os pares", pares: pares.slice(0, 5), h: null };
+/** Até 5 pares de palavras com significados diferentes; as de reserva entram só quando faltam para chegar a 4. */
+function exPares(ws, reserva = []) {
+  const pares = [], por = (w) => { if (!pares.some((x) => x.a === w.h || mesmoSentido(x.b, w.t))) pares.push({ a: w.h, b: w.t, p: w.p }); };
+  for (const w of ws) if (pares.length < 5) por(w);
+  for (const w of reserva) if (pares.length < 4) por(w);
+  return { tipo: "pares", titulo: "Una os pares", pares, h: null };
 }
 
 // ---------------------------------------------------------------- frases
@@ -129,9 +139,9 @@ export function montarLicao(unidade, parte) {
   if (parte === 1 || parte === 2) {
     const ws = parte === 1 ? u.palavras.slice(0, 5) : u.palavras.slice(5);
     const ex = embaralhar(ws.flatMap((w) => doisDe(w, pool)));
-    return [...ws.map((w) => ({ tipo: "cartao", ...w })), ...ex.slice(0, 6), exPares(ws), ...ex.slice(6)];
+    return [...ws.map((w) => ({ tipo: "cartao", ...w })), ...ex.slice(0, 6), exPares(ws, u.palavras), ...ex.slice(6)];
   }
-  if (parte === 3 && !u.frases.length) return embaralhar([...u.palavras.map((w) => exPalavra(w, pool)), exPares(u.palavras.slice(0, 5)), exPares(u.palavras.slice(5))]);
+  if (parte === 3 && !u.frases.length) return embaralhar([...u.palavras.map((w) => exPalavra(w, pool)), exPares(u.palavras.slice(0, 5), u.palavras), exPares(u.palavras.slice(5), u.palavras)]);
   if (parte === 3) return [...embaralhar(u.frases.flatMap((f) => [exFrase(f, u, 0), exFrase(f, u, 1)])), ...amostra(u.palavras, 4).map((w) => exPalavra(w, pool))];
   // parte 4: teste da unidade
   return embaralhar([...amostra(u.palavras, u.frases.length ? 8 : 10).map((w) => exPalavra(w, pool)), ...u.frases.map((f, i) => exFrase(f, u, i % 2)), exPares(embaralhar(u.palavras))]);
@@ -185,6 +195,27 @@ export function exerciciosDaLicao(l, parte) {
     ];
   };
   return { leitura, gramatica, audicao, tudo: () => [...leitura(), ...gramatica(), ...audicao()] }[parte]();
+}
+
+/** A palavra das listas que tem a leitura do texto; aceita diferença de tom neutro (地方 dì fang, dì fāng) e de 一 e 不. */
+function palavraDoTexto(h, p) {
+  const ls = LEITURAS.get(h) || [], tons = (x) => x.split(" ").map(tomDe);
+  return ls.find((w) => som(w.p) === som(p)) || ls.find((w) => soLetras(w.p) === soLetras(p) && (/[一不]/.test(h) || tons(w.p).every((t, i) => !t || !tons(p)[i] || t === tons(p)[i])));
+}
+/** Palavras da lição, na ordem do texto: as do nível dela que aparecem pela primeira vez no livro e as que não estão nas listas do HSK. */
+export function palavrasDaLicao(livro, i) {
+  const l = livro[i], vistas = new Set(), deFora = new Map(l.v.map((w) => [w[0], w])), r = [];
+  for (const ant of livro.slice(0, i)) for (const x of ant.x) for (const h of x[0].split("|")) vistas.add(h);
+  for (const [k, p] of l.x) {
+    const ps = p.split("|");
+    k.split("|").forEach((h, j) => {
+      const w = !vistas.has(h) && !deFora.has(h) && palavraDoTexto(h, ps[j]);
+      if (deFora.has(h)) r.push(deFora.get(h));
+      else if (w && (w.n || (w.secao === "hsk2" ? 2 : 1)) >= l.n) r.push([w.h, w.p, w.t]);
+      deFora.delete(h); vistas.add(h);
+    });
+  }
+  return [...r, ...deFora.values()];
 }
 
 // ---------------------------------------------------------------- correção

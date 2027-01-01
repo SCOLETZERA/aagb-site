@@ -76,7 +76,7 @@ function Resultado({ r, aoFechar, repetir }) {
             <p className="res-zh pop" lang="zh">{r.estrelas === 3 ? "完美" : "很好"}</p>
             <h1>{r.titulo}</h1>
             <p className="estrelas"><Estrelas n={r.estrelas} /></p>
-            <p className="el"><Misto texto={elogio} /></p>
+            <p className="el"><Misto texto={elogio[0]} /> <Py p={elogio[1]} /><br />{elogio[2]}</p>
             <p className="res-xp">+{r.xp} XP</p>
             <p className="mini centro">{r.acertos} {r.acertos === 1 ? "acerto" : "acertos"} e {r.erros} {r.erros === 1 ? "erro" : "erros"}</p>
           </>
@@ -222,7 +222,7 @@ export default function App() {
       {res && <Resultado r={res} aoFechar={() => setRes(null)} repetir={["teste", "nivel"].includes(res.modo) ? () => refazer(res.refazer) : null} />}
       <Abertos />
       {modal === "sair" && <Modal titulo="Sair da lição?" texto="O que você fez nesta lição será perdido, mas dá para recomeçar quando quiser." confirmar="Continuar estudando" cancelar="Sair" onOk={() => setModal("")} onFundo={() => setModal("")} onCancel={() => { setModal(""); setAtiva(null); calar(); }} />}
-      {modal === "reset" && <Modal perigo titulo="Apagar todo o progresso?" texto="XP, sequência, etapas, leituras e lições concluídas serão apagados. Seus cartões continuam. Isso não pode ser desfeito." confirmar="Apagar tudo" onOk={() => { reiniciar(); setModal(""); setPagina(""); }} onCancel={() => setModal("")} />}
+      {modal === "reset" && <Modal perigo titulo="Apagar todo o progresso?" texto="XP, sequência, etapas, leituras e lições concluídas serão apagados e não dá para desfazer. Seus cartões, nome, foto e preferências continuam." confirmar="Apagar tudo" onOk={() => { reiniciar(); setModal(""); setPagina(""); }} onCancel={() => setModal("")} />}
     </ComCores>
   );
 }

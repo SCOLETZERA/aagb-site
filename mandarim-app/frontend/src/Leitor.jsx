@@ -205,7 +205,7 @@ export default function Leitor({ texto, aoVoltar }) {
       {menu && (
         <Janela titulo="Leitura" aoFechar={() => setMenu(false)}>
           <div className="chips">{paginas.map((_, i) => <button type="button" key={i} className={"chip" + (i === pag ? " on" : "")} onClick={() => { ir(i); setMenu(false); }}>Página {i + 1}</button>)}<button type="button" className={"chip" + (noFim ? " on" : "")} onClick={() => { ir(total - 1); setMenu(false); }}>Palavras e perguntas</button></div>
-          <Interruptor rotulo="Cor por tom" desc="Cada tom do pinyin com uma cor" ligado={s.prefs.cores} onChange={(v) => preferir({ cores: v })} />
+          <Interruptor rotulo="Cores dos tons" desc="Cada tom do chinês com uma cor" ligado={s.prefs.cores} onChange={(v) => preferir({ cores: v })} />
           <button type="button" className="btn-ghost cheio" onClick={() => { setMenu(false); leitor.parar(); setCaderno(true); }}>Copiar no caderno</button>
           <p className="mini mt">O traço embaixo de cada palavra mostra o nível:</p>
           <p className="legenda">{NIVEIS.map((n, i) => <span key={n} className={"nv" + (i + 1)}>{n}</span>)}</p>

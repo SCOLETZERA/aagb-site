@@ -7,7 +7,7 @@ import { definir, useEstado } from "./store.js";
 import { escutar, temMicrofone } from "./tts.js";
 import { LinhaVerbete } from "./Verbete.jsx";
 import Desenho from "./Desenho.jsx";
-import { Abas, Carregando, Hz, Icone, Py, Tela, Vazio } from "./pecas.jsx";
+import { Abas, Carregando, ComZh, Hz, Icone, Py, Tela, Vazio } from "./pecas.jsx";
 import Cartoes from "./Cartoes.jsx";
 
 function Grupos({ q }) {
@@ -21,7 +21,7 @@ function Grupos({ q }) {
     const n = quantos[i] || (grupos.length > 1 ? 6 : 25);
     return (
       <section key={g.titulo + i} className="bloco">
-        {g.titulo && <h3 lang={/[\u3400-\u9fff]/.test(g.titulo) ? "zh" : undefined}>{g.titulo}</h3>}
+        {g.titulo && <h3><ComZh texto={g.titulo} /></h3>}
         <div className="lista">{g.itens.slice(0, n).map((v) => <LinhaVerbete key={v.i} v={v} />)}</div>
         {g.itens.length > n && <button type="button" className="btn-ghost cheio" onClick={() => setQuantos({ ...quantos, [i]: n + 25 })}>Mostrar mais ({g.itens.length - n})</button>}
       </section>

@@ -27,6 +27,13 @@ function Cartao({ ex, aoSeguir }) {
   );
 }
 
+/** Recebe o foco (teclado e leitor de tela) sem mexer na rolagem. */
+function Continuar({ onClick }) {
+  const b = useRef(null);
+  useEffect(() => { b.current?.focus({ preventScroll: true }); }, []);
+  return <button ref={b} type="button" className="btn" onClick={onClick}>Continuar</button>;
+}
+
 function Rodape({ resposta, verificar, continuar, pode }) {
   if (!resposta) return <div className="rodape"><button type="button" className="btn" disabled={!pode} onClick={verificar}>Verificar</button></div>;
   return (
@@ -34,7 +41,7 @@ function Rodape({ resposta, verificar, continuar, pode }) {
       <p className="fb-msg">{resposta.ok ? <><Icone nome="check" t={20} /> <Misto texto={resposta.elogio} /></> : <>Quase! Resposta: <Misto texto={resposta.certa} /></>}</p>
       {resposta.dica && <p className="fb-dica"><Misto texto={resposta.dica} /></p>}
       {!resposta.ok && !resposta.repetida && <p className="fb-dica">Esta pergunta volta no fim.</p>}
-      <button type="button" className="btn" autoFocus onClick={continuar}>Continuar</button>
+      <Continuar onClick={continuar} />
     </div>
   );
 }
@@ -54,12 +61,14 @@ function Enunciado({ ex }) {
 }
 
 function Opcoes({ ex, sel, resposta, escolher }) {
+  const maior = Math.max(...ex.opcoes.map((o) => o.length));
+  const jeito = maior > 26 ? " compridas" : maior > 7 ? "" : ex.opcoes.length === 3 && maior < 5 ? " curtas tres" : " curtas";
   return (
-    <div className={"opcoes" + (ex.opcoes.every((o) => o.length <= 7) ? " curtas" : "")} role="radiogroup" aria-label="Alternativas">
+    <div className={"opcoes" + jeito} role="radiogroup" aria-label="Alternativas">
       {ex.opcoes.map((o) => {
         const zh = emChines(o);
         return <button key={o} type="button" role="radio" aria-checked={sel === o} lang={zh ? "zh" : undefined} disabled={!!resposta}
-          className={"opcao" + (sel === o ? " sel" : "") + (resposta && o === ex.certa ? " certa" : "") + (resposta && sel === o && o !== ex.certa ? " errada" : "") + (o.length > 26 ? " comprida" : "")}
+          className={"opcao" + (sel === o ? " sel" : "") + (resposta && o === ex.certa ? " certa" : "") + (resposta && sel === o && o !== ex.certa ? " errada" : "")}
           onClick={() => { escolher(o); vibrar(8); }}>{o}</button>;
       })}
     </div>

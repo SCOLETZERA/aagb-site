@@ -182,7 +182,7 @@ export default function Cartoes({ estudar }) {
   return (
     <div>
       <section className="cartao cta">
-        <div><span className="mini">Para hoje</span><h3>{n ? `${h.revisar.length} para revisar, ${h.novos.length} ${h.novos.length === 1 ? "novo" : "novos"}` : Object.keys(s.c).length ? "Tudo em dia" : "Você ainda não tem cartões"}</h3></div>
+        <div><span className="mini">Para hoje</span><h3>{n ? [h.revisar.length && `${h.revisar.length} para revisar`, h.novos.length && `${h.novos.length} ${h.novos.length === 1 ? "novo" : "novos"}`].filter(Boolean).join(" e ") : Object.keys(s.c).length ? "Tudo em dia" : "Você ainda não tem cartões"}</h3></div>
         {n > 0 && <button type="button" className="btn pequeno" onClick={() => estudar("")}>Estudar</button>}
       </section>
       <div className="cab-sec"><h3>Meus baralhos</h3><button type="button" className="ver-mais" onClick={() => setForm("baralho")}>Novo baralho</button></div>

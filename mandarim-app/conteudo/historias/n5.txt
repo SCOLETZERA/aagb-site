@@ -53,7 +53,7 @@
 - 秦 师傅 没 说话 ， 从 抽屉 里 拿出 自己 的 一 块 表 ， 放 在 桌子 上 。 | Mestre Qin não disse nada. Tirou da gaveta um relógio seu e o pôs na mesa.
 - 那 块 表 也 停 着 ， 停 在 七 点 整 。 | Aquele também estava parado, às sete em ponto.
 /
-- “ 我 修 了 一辈子 表 ， 只有 这 一 块 ， 我 下不了手{xià bù liǎo shǒu} 。 ” | "Consertei relógios a vida inteira. Só neste eu não tive coragem de mexer."
+- “ 我 修 了 一辈子 表 ， 只有 这 一 块 ， 我 下不了手 。 ” | "Consertei relógios a vida inteira. Só neste eu não tive coragem de mexer."
 - 两 个 人 就 这样 坐 着 ， 听 满 屋子 的 表 滴答 滴答 地 响 。 | E os dois ficaram ali sentados, ouvindo a sala cheia de relógios no seu tique-taque.
 - 过 了 好久 ， 男人 说 ： “ 要不 ， 我们 一起 让 它们 走 吧 。 ” | Muito tempo depois, o homem disse: "Que tal a gente fazer os dois andarem juntos?"
 - 秦 师傅 笑 了 。 他 把 两 块 表 并排 放好 ， 轻轻 拨 了 一下 。 | Mestre Qin sorriu. Pôs os dois relógios lado a lado e deu um toque leve.
@@ -69,7 +69,7 @@
 + 毛病 = defeito
 + 故意 = de propósito
 + 一辈子 = a vida inteira
-+ 下不了手{xià bù liǎo shǒu} = não ter coragem de fazer
++ 下不了手 = não ter coragem de fazer
 + 滴答 = tique-taque
 + 并排 = lado a lado
 + 拨 = mover com o dedo

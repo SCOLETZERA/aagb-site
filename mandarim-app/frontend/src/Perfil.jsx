@@ -24,8 +24,8 @@ export function Avatar({ tamanho = 52, foto }) {
   if (foto) return <img className="avatar foto" src={foto} width={tamanho} height={tamanho} alt="" />;
   return (
     <svg className="avatar" width={tamanho} height={tamanho} viewBox="0 0 64 64" aria-hidden="true">
-      <defs><linearGradient id="av" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#e6a6b8" /><stop offset="1" stopColor="#8a6a9a" /></linearGradient></defs>
-      <circle cx="32" cy="32" r="32" fill="url(#av)" />
+      <defs><linearGradient id={"av" + tamanho} x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#e6a6b8" /><stop offset="1" stopColor="#8a6a9a" /></linearGradient></defs>
+      <circle cx="32" cy="32" r="32" fill={`url(#av${tamanho})`} />
       <circle cx="32" cy="26" r="10" fill="#f5e3d6" /><path d="M10 60c2-14 12-20 22-20s20 6 22 20z" fill="#f5e3d6" />
       <path d="M21 25c0-9 6-13 12-12 6 0 10 5 9 12-3-5-7-7-11-7s-8 2-10 7z" fill="#4a3050" /><circle cx="32" cy="9" r="4" fill="#b3262d" />
     </svg>
