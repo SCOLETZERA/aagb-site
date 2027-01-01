@@ -1,0 +1,68 @@
+# Como se pronuncia cada parte da sílaba, explicado para quem fala português do Brasil.
+# [iniciais]  letra | explicação | confunde com
+b | Como o "p" de "sapo", sem soltar ar. A garganta não vibra: não é o nosso "b". | p
+p | "P" com um sopro forte. Ponha a mão na frente da boca: você tem de sentir o vento. | b
+m | Igual ao "m" de "mala". | n
+f | Igual ao "f" de "faca". | h
+d | Como o "t" de "bota", sem soltar ar. Não é o nosso "d": a garganta não vibra. | t
+t | "T" com um sopro forte. Antes de "i" continua "t" mesmo: não vira "tchi". | d
+n | Igual ao "n" de "nada". | l
+l | Igual ao "l" de "lata". | r n
+g | Como o "c" de "boca", sem soltar ar. Não é o nosso "g" de "gato". | k
+k | "C" de "casa" com um sopro forte. | g
+h | Como o "rr" de "carro", um pouco mais raspado no fundo da garganta. | f k
+j | Parecido com o "ti" de "tia" em São Paulo e no Rio, sem soprar. Sorria: a ponta da língua fica atrás dos dentes de baixo. | q zh
+q | O mesmo "ti" de "tia", agora com um sopro forte. Continue sorrindo. | j ch
+x | Entre o "s" de "sim" e o "ch" de "chia". Sorria e deixe o ar passar pelo meio da língua. | sh s
+zh | Como "tch", com a ponta da língua virada para trás, no céu da boca, e sem soprar. | ch z j
+ch | A mesma posição do zh, com um sopro forte. | zh c q
+sh | Como o "ch" de "chuva", com a ponta da língua virada para trás. | x s r
+r | A posição do sh com a garganta vibrando: entre o "j" de "janela" e o "r" caipira. | l sh
+z | Como o "ts" de "tsunami", sem soprar. | c zh
+c | O mesmo "ts", com um sopro forte. Nunca tem som de "k" nem de "s". | z ch s
+s | Igual ao "s" de "sapo". | sh x c
+0 | Sem consoante. As letras y e w só marcam o começo da sílaba: yi = i, wu = u, yu = ü. |
+# [finais]  final | explicação | confunde com
+a | "A" bem aberto, como em "já". |
+o | Depois de b, p, m e f soa "uó", bem rápido. | uo e
+e | Não existe em português: diga "ô" e, sem mexer a língua, abra os lábios num sorriso. | o
+i | O "i" de "vida". | ü ei
+-i | Depois de z, c, s, zh, ch, sh e r não é "i": segure a consoante e deixe a voz vibrar. | e i
+u | O "u" de "lua", com os lábios bem redondos. | ü ou
+ü | Diga "i" e, sem mexer a língua, arredonde os lábios como se fosse dizer "u". Depois de j, q, x e y escreve-se só "u". | u i
+ai | Igual ao "ai" de "pai". | ei
+ei | Igual ao "ei" de "lei". | ai
+ao | Igual ao "au" de "mau". | ou
+ou | Como o "ou" de "sou" dito com calma. | ao uo
+an | "A" e termina com a ponta da língua atrás dos dentes de cima, sem nasalizar: não é "ã". | ang
+en | Vogal curta e neutra, e a língua termina atrás dos dentes. | eng an
+ang | Termina no fundo da boca, como o som antes do "g" em "manga". A ponta da língua não toca em nada. | an
+eng | Vogal neutra que termina no fundo da boca, como em "ang". | en ong
+ong | Como "ung", com os lábios redondos, terminando no fundo da boca. | eng
+er | Vogal neutra com a língua enrolada, parecida com o "r" caipira de "porta". | e
+ia | "Iá" numa sílaba só. | a
+ie | "Ié" com "é" aberto, numa sílaba só. | ei üe
+iao | Igual ao "iau" de "miau". | iu
+iu | "Iou" bem rápido: liu soa "liou". | iao
+ian | Escreve-se com "a", mas soa "ién", com a língua atrás dos dentes. | iang in
+in | "I" que termina com a língua atrás dos dentes, sem nasalizar. | ing
+iang | "I" + "ang": aqui o "a" é aberto mesmo. | ian
+ing | "I" que termina no fundo da boca, quase "iang" bem fechado. | in
+iong | "I" + "ong", com os lábios redondos. | ong
+ua | "Uá", como em "quadro". | a
+uo | "Uó", como em "quórum". | o ou
+uai | O mesmo "uai" dos mineiros! | ui
+ui | "Uei" bem rápido: dui soa "tuei". | uai
+uan | "U" + "an", com a língua terminando atrás dos dentes. | uang un
+un | "Uen" bem rápido: dun soa "tuen". | ong uan
+uang | "U" + "ang", terminando no fundo da boca. | uan
+ueng | "U" + "eng". Só existe na sílaba weng. | ong
+üe | "Ü" + "é" aberto: os lábios começam redondos e se abrem. | ie
+üan | "Ü" + "én": soa mais como "üén" do que "üan". | uan ian
+ün | "Ü" que termina com a língua atrás dos dentes. | un in
+# [tons]  número | nome | como fazer
+1 | Alto e reto | Segure uma nota alta, como quem canta "lááá".
+2 | Sobe | Suba a voz, como em "hein?" ou "quê?".
+3 | Baixo | Desça e fique no grave, como um "ahn…" pensativo. Só sobe de leve no fim da frase.
+4 | Cai | Caia rápido e firme, como uma ordem: "Já!".
+0 | Neutro | Curto e leve, sem força.

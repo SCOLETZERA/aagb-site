@@ -37,6 +37,15 @@ PRON = r"(me|te|se|lhe|lhes|nos|o|a|os|as|lo|la|los|las|no|na)"
 INF = {"ar": "ando", "er": "endo", "ir": "indo", "or": "ondo"}
 
 
+def _juntar(mapa):
+    """Um único padrão com todas as trocas, das expressões mais longas para as mais curtas."""
+    return re.compile(r"(?<![\w-])(?:" + "|".join(re.escape(a) for a in sorted(mapa, key=len, reverse=True)) + r")(?![\w-])", re.I)
+
+
+TROCAS_MIN = {a.lower(): b for a, b in TROCAS.items()}
+_TROCAS, _TU = _juntar(TROCAS), _juntar(TU)
+
+
 def _igual(m, novo):
     return novo[:1].upper() + novo[1:] if m[0][:1].isupper() else novo
 
@@ -44,10 +53,8 @@ def _igual(m, novo):
 def brasil(t):
     """Devolve a tradução com vocabulário e colocação de pronomes do Brasil."""
     t = re.sub(r"^[-–—]\s+", "", t.replace("’", "'").strip())
-    for a, b in TROCAS.items():
-        t = re.sub(rf"(?<![\w-]){re.escape(a)}(?![\w-])", lambda m: _igual(m, b), t, flags=re.I)
-    for a, b in TU.items():
-        t = re.sub(rf"(?<![\w-]){a}(?![\w-])", lambda m: _igual(m, b), t, flags=re.I)
+    t = _TROCAS.sub(lambda m: _igual(m, TROCAS_MIN[m[0].lower()]), t)
+    t = _TU.sub(lambda m: _igual(m, TU[m[0].lower()]), t)
     t = re.sub(r"(\w)ámos\b", r"\1amos", t)
     # estou a fazer -> estou fazendo
     t = re.sub(r"\b(est(?:ou|á|amos|ão|ava|avam|ávamos|eve|iveram)|continu(?:a|am|ou|aram)|and(?:a|am|ava)) a (\w+)(ar|er|ir)\b", lambda m: f"{m[1]} {m[2]}{INF[m[3]]}", t, flags=re.I)
