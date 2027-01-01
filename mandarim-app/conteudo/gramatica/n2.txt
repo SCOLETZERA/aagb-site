@@ -111,7 +111,7 @@ Serve também para hábitos: 他一喝酒就脸红, "é só beber que ele fica v
 ? 他 从 早上 忙 ___ 晚上 。 | 到* / 离 / 在 | Ele fica ocupado de manhã até a noite.
 ## 2.12 | 给 · 跟 · 对 | Para quem, com quem | 给/跟/对 + pessoa + verbo
 Em português a pessoa vem depois: "ligo para você". Em chinês, antes do verbo: 我给你打电话.
-给 (gěi) — para alguém, em favor de. 跟/和 (gēn/hé) — junto com. 对 (duì) — dirigido a: 他对我很好, "ele é bom comigo"; 对身体好, "faz bem à saúde".
+给 (gěi): para alguém, em favor de. 跟/和 (gēn/hé): junto com. 对 (duì): dirigido a, como em 他对我很好, "ele é bom comigo"; 对身体好, "faz bem à saúde".
 ! 我打电话给你 é aceito na fala, mas 我说话跟你, não: diga 我跟你说话.
 = 我 给 妈妈 买 了 花 。 | Comprei flores para a mamãe.
 = 你 想 跟 我 一起 去 吗 ？ | Você quer ir comigo?
@@ -151,9 +151,9 @@ Também junta duas ações: 他笑着说, "disse sorrindo".
 ? 很 近 ， 走 五 分钟 ___ 到 了 。 | 就* / 才 / 都 | É perto, em cinco minutos você chega.
 ? 我 找 了 很 久 ___ 找 到 。 | 才* / 就 / 再 | Procurei muito e só então achei.
 ## 2.16 | 还 · 再 · 又 | Ainda e de novo | 还/再/又 + verbo
-还 (hái) — ainda, e mais: 他还在睡, "ainda está dormindo".
-再 (zài) — de novo no futuro: 再说一次, "diga de novo"; 再见, "ver de novo".
-又 (yòu) — de novo no passado, às vezes com irritação: 他又来了, "ele veio de novo".
+还 (hái): ainda, ou mais, como em 他还在睡, "ainda está dormindo".
+再 (zài): de novo no futuro, como em 再说一次, "diga de novo"; 再见, "ver de novo".
+又 (yòu): de novo no passado, às vezes com irritação, como em 他又来了, "ele veio de novo".
 ! "De novo" depende do tempo: amanhã é 再, ontem é 又.
 = 请 再 说 一 次 。 | Diga mais uma vez, por favor.
 = 他 今天 又 迟到 了 。 | Ele se atrasou de novo hoje.
@@ -162,7 +162,7 @@ Também junta duas ações: 他笑着说, "disse sorrindo".
 ? 你 昨天 ___ 没 做 作业 ？ | 又* / 再 / 就 | Você não fez a lição de novo ontem?
 ? 我 ___ 没 吃饭 。 | 还* / 再 / 才 | Ainda não comi.
 ## 2.17 | 是…的 | Destacar o detalhe | 是 + quando/como/com quem + verbo + 的
-Quando o fato já é conhecido e o que interessa é o detalhe — quando, onde, como, com quem —, use 是…的: 我是坐飞机来的, "foi de avião que eu vim".
+Quando o fato já é conhecido e o que interessa é o detalhe (quando, onde, como, com quem), use 是…的: 我是坐飞机来的, "foi de avião que eu vim".
 Lembra o nosso "foi… que". 是 pode cair, 的 não.
 = 你 是 什么 时候 来 的 ？ | Quando foi que você chegou?
 = 我 是 坐 地铁 来 的 。 | Eu vim de metrô.

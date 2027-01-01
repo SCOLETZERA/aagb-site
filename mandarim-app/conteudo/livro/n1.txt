@@ -227,7 +227,7 @@
 * 会 é saber por ter aprendido: falar, escrever, nadar, dirigir. 可以 pede ou dá permissão.
 * 您 é o "senhor/senhora". Repare: é 你 com 心 (coração) embaixo.
 * Chamar uma senhora desconhecida de 奶奶 (vovó) é carinhoso e educado.
-* Para responder "sim", repita o verbo da pergunta: 会吗？ — 会。
+* Para responder "sim", repita o verbo da pergunta: 会吗？会。
 + 姑娘 = moça
 ? O que Ana faz todos os dias? | Escreve caracteres* / Anda de trem / Ensina inglês
 ? O que a senhora quer aprender? | A dizer "olá" em inglês* / A escrever / A cozinhar

@@ -117,7 +117,8 @@ function buscarPortugues(q) {
     let nota = 99;
     sentidos(v).forEach((s, k) => {
       const limpo = s.replace(/\([^)]*\)/g, "").trim();
-      const partes = limpo.split(/,\s*/);
+      // "água, líquido" são sinônimos; "os quatro elementos: terra, água, fogo" não.
+      const partes = limpo.includes(":") || limpo.length > 40 ? [limpo] : limpo.split(/,\s*/);
       const n = partes.length < 4 && partes.some((x) => igual.test(x)) ? 0 : inteira.test(limpo) ? 1.5 + limpo.length / 60 : comeca.test(limpo) ? 3 : inteira.test(s) ? 3.5 : 99;
       nota = Math.min(nota, n + k * 0.25);
     });

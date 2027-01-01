@@ -9,7 +9,7 @@ export async function configurarLembrete(ativo, hora) {
     if (perm.display !== "granted") return false;
     const p = PROVERBIOS[Math.floor(Math.random() * PROVERBIOS.length)];
     await LocalNotifications.schedule({
-      notifications: [{ id: 1, title: "今天学中文了吗？ Hora do mandarim", body: `${p.h} — ${p.t}`, schedule: { on: { hour: hora, minute: 0 }, allowWhileIdle: true } }],
+      notifications: [{ id: 1, title: "今天学中文了吗？ Hora do mandarim", body: `${p.h} ${p.t}`, schedule: { on: { hour: hora, minute: 0 }, allowWhileIdle: true } }],
     });
     return true;
   } catch { return false; }

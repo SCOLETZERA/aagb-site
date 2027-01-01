@@ -91,6 +91,20 @@ export function Interruptor({ rotulo, desc, ligado, onChange }) {
   );
 }
 
+/** Barra de arrastar (volume, velocidade), pintada até o valor atual. */
+export function Deslizador({ min, max, value, ...p }) {
+  return <input type="range" min={min} max={max} value={value} style={{ "--v": `${((value - min) / (max - min)) * 100}%` }} {...p} />;
+}
+export function CampoBusca({ valor, aoMudar, ...p }) {
+  return (
+    <div className="busca">
+      <span aria-hidden="true"><Icone nome="dicionario" t={20} /></span>
+      <input type="search" autoCapitalize="off" autoCorrect="off" autoComplete="off" spellCheck="false" value={valor} onChange={(e) => aoMudar(e.target.value)} {...p} />
+      {valor && <button type="button" className="btn-i" aria-label="Limpar" onClick={() => aoMudar("")}><Icone nome="fechar" t={20} /></button>}
+    </div>
+  );
+}
+
 /* ---------- janelas ---------- */
 export function Janela({ titulo, aoFechar, children }) {
   useVoltar(true, aoFechar);

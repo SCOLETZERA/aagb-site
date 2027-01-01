@@ -1,7 +1,7 @@
 // Músicas para estudar: trilhas originais do app e arquivos da própria pessoa.
 import { useRef } from "react";
 import { adicionarMusicas, aleatorio, alternar, fecharMusica, proxima, removerMusica, todas, tocar, useMusica, volume } from "./musica.js";
-import { Icone, Interruptor, Tela } from "./pecas.jsx";
+import { Deslizador, Icone, Interruptor, Tela } from "./pecas.jsx";
 
 export function MiniPlayer({ aoAbrir }) {
   const m = useMusica(), atual = todas().find((x) => x.id === m.atual);
@@ -28,7 +28,7 @@ export default function Musicas({ aoVoltar }) {
           <button type="button" className="redondo" aria-label={m.tocando ? "Pausar" : "Tocar"} onClick={alternar}><Icone nome={m.tocando ? "pausar" : "tocar"} t={26} /></button>
           <button type="button" className="redondo claro" aria-label="Próxima faixa" onClick={proxima}><Icone nome="ir" t={26} /></button>
         </div>
-        <label className="vol"><Icone nome="lento" t={20} /><input type="range" min="0" max="100" value={Math.round(m.vol * 100)} aria-label="Volume da música" onChange={(e) => volume(e.target.value / 100)} /><Icone nome="som" t={20} /></label>
+        <label className="vol"><Icone nome="lento" t={20} /><Deslizador min="0" max="100" value={Math.round(m.vol * 100)} aria-label="Volume da música" onChange={(e) => volume(e.target.value / 100)} /><Icone nome="som" t={20} /></label>
         <Interruptor rotulo="Ordem aleatória" desc="Ao terminar, toca outra faixa sorteada" ligado={m.aleatorio} onChange={aleatorio} />
       </section>
       <h3 className="sub">Faixas</h3>

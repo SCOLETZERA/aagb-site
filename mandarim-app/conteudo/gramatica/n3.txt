@@ -143,8 +143,8 @@ A coisa é sempre algo novo (um, alguns), nunca algo já conhecido.
 ? ___ 坐 着 一 个 老人 。 | 树 下* / 在 树 / 下 树 | Debaixo da árvore está sentado um senhor.
 ? 前面 开 ___ 了 一 辆 车 。 | 来* / 着 / 得 | Lá na frente veio vindo um carro.
 ## 3.16 | 让 · 叫 · 请 | Mandar, deixar, pedir | A 让/叫/请 + B + verbo
-让 (ràng) — deixar ou fazer alguém fazer: 妈妈不让我去, "mamãe não me deixa ir"; 让我高兴, "me deixa feliz".
-叫 (jiào) — mandar, mais coloquial. 请 (qǐng) — pedir com respeito ou convidar.
+让 (ràng): deixar ou fazer alguém fazer, como em 妈妈不让我去, "mamãe não me deixa ir"; 让我高兴, "me deixa feliz".
+叫 (jiào): mandar, mais coloquial. 请 (qǐng): pedir com respeito ou convidar.
 A negação vem antes de 让: 不让, 没让.
 = 医生 让 我 多 休息 。 | O médico me mandou descansar bastante.
 = 我 想 请 你 吃饭 。 | Quero te convidar para comer.

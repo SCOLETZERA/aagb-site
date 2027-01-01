@@ -6564,7 +6564,7 @@
 后裔	後裔	hòu yì	houyi44	7	s	descendente	descendant
 广为	廣為	guǎng wéi	guangwei32			~amplamente	widely
 抬起		tái qǐ	taiqi23			erguer	to lift up
-朕		zhèn	zhen4			~(usado por um imperador ou rei); eu, eu; nós (real "nós"); (literário) presságio	(used by an emperor or king) I; me; we (royal "we"); (literary) omen
+朕		zhèn	zhen4			eu (dito pelo imperador)	(used by an emperor or king) I; me; we (royal "we"); (literary) omen
 视觉	視覺	shì jué	shijue42	6	s	visão; visual	sight; vision; visual
 南宋		Nán sòng	nansong24			~a dinastia Song do Sul (1127-1279)	the Southern Song dynasty (1127-1279)
 涵盖	涵蓋	hán gài	hangai24	7	v	abranger	to cover; to comprise; to include
@@ -7960,7 +7960,7 @@
 河道		hé dào	hedao24			~curso do rio; canal do rio	river course; river channel
 老弟		lǎo dì	laodi34			~(forma afetuosa de endereço para um homem que não é muito mais jovem do que você) meu filho; velho amigo	(affectionate form of address for a male who is not very much younger than oneself) my boy; old pal
 法定		fǎ dìng	fading34	6	adj	legal; estabelecido por lei	statutory; law-based; legal
-妖		yāo	yao1			~bruxa; diabo; enfeitiçado; encantador; monstro	goblin; witch; devil; bewitching; enchanting; monster; phantom; demon
+妖		yāo	yao1			monstro, espírito maligno; encantador	goblin; witch; devil; bewitching; enchanting; monster; phantom; demon
 生下		shēng xià	shengxia14			~dar à luz	to give birth to
 鲜明	鮮明	xiān míng	xianming12	6	adj	vivo; nítido	(of colors) bright; fresh and clear; clear-cut; distinct
 鸽子	鴿子	gē zi	gezi10	7	s	pombo	pigeon; dove; various birds of the family Columbidae
@@ -10454,7 +10454,7 @@
 内涵	內涵	nèi hán	neihan42	6	s	conteúdo; significado profundo	meaningful content; implication; (semantics) connotation; inner qualities (of a person)
 动乱	動亂	dòng luàn	dongluan44			~tumulto; agitação	turmoil; upheaval; unrest
 毛衣		máo yī	maoyi21	4	s	suéter; blusa de lã	(wool) sweater	件
-声优	聲優	shēng yōu	shengyou11			~dublador (sundo emprestado orográfico de japonês "seiy")	voice actor (orthographic borrowing from Japanese 声優 "seiyū")
+声优	聲優	shēng yōu	shengyou11			dublador (de animação)	voice actor (orthographic borrowing from Japanese 声優 "seiyū")
 过身	過身	guò shēn	guoshen41			~morrer; passar	to die; to pass away
 声誉	聲譽	shēng yù	shengyu14	7	s	reputação	reputation; fame
 酋长	酋長	qiú zhǎng	qiuzhang23			~chefe (de povos primitivos); chefe tribal	headman (of primitive people); tribal chief; used as translation for foreign leaders, e.g. Indian Rajah or Arab Sheik or Emir
@@ -10552,7 +10552,7 @@
 翌日		yì rì	yiri44			~dia seguinte	next day
 门锁	門鎖	mén suǒ	mensuo23			~fechadura da porta	door lock
 把头	把頭	bǎ tóu	batou32			~empreiteiro de trabalho	labor contractor; gangmaster
-长老	長老	zhǎng lǎo	zhanglao33			~ancião; termo de respeito por um monge budista	elder; term of respect for a Buddhist monk
+长老	長老	zhǎng lǎo	zhanglao33			ancião (do clã, da seita); monge budista respeitado	elder; term of respect for a Buddhist monk
 炫耀		xuàn yào	xuanyao44	7	v	exibir-se; ostentar	dazzling; to show off; to flaunt
 盗窃	盜竊	dào qiè	daoqie44	7	v	furtar; furto	to steal
 资源县	資源縣	Zī yuán Xiàn	ziyuanxian124			~Ziyuan, um condado na cidade de Guilin, Guangxi	Ziyuan, a county in Guilin City 桂林市, Guangxi
@@ -15010,8 +15010,10 @@
 修真		xiū zhēn	xiuzhen11			cultivo (caminho da imortalidade)
 元婴		yuán yīng	yuanying21			alma nascente (estágio de cultivo)
 内力		nèi lì	neili44			força interna
+剑修		jiàn xiū	jianxiu41			cultivador da espada
 剑气		jiàn qì	jianqi44			qi da espada
 双修		shuāng xiū	shuangxiu11			cultivo em dupla
+嗑糖		kè táng	ketang42			(gíria) derreter-se com as cenas fofas do casal
 国漫		guó màn	guoman24			animação chinesa (donghua)
 在下		zài xià	zaixia44			este humilde ("eu", educado)
 城主		chéng zhǔ	chengzhu23			senhor da cidade
@@ -15019,7 +15021,10 @@
 天帝		tiān dì	tiandi14			imperador celestial
 太子殿下		tài zǐ diàn xià	taizidianxia4344			Sua Alteza, o príncipe herdeiro
 夺舍		duó shè	duoshe24			possuir o corpo de outro
+女主		nǚ zhǔ	nuzhu33			protagonista feminina
+女主角		nǚ zhǔ jué	nuzhujue332			protagonista feminina
 宗门		zōng mén	zongmen12			seita, escola de cultivo
+官配		guān pèi	guanpei14			casal oficial (da obra)
 少主		shào zhǔ	shaozhu43			jovem mestre
 少侠		shào xiá	shaoxia42			jovem herói
 师伯		shī bó	shibo12			tio marcial mais velho
@@ -15031,23 +15036,32 @@
 抹额		mò é	moe42			faixa de testa
 拂尘		fú chén	fuchen22			espanador ritual taoista
 掌门		zhǎng mén	zhangmen32			líder da seita
+撒糖		sǎ táng	satang32			(gíria) mostrar cenas fofas do casal
 本座		běn zuò	benzuo34			este venerável ("eu", dito por um líder)
 本王		běn wáng	benwang32			este príncipe ("eu")
+校草		xiào cǎo	xiaocao43			(gíria) o garoto mais bonito da escola
 渡劫		dù jié	dujie42			passar pela tribulação celestial
 灵力		líng lì	lingli24			poder espiritual
+灵根		líng gēn	linggen21			raiz espiritual (talento para o cultivo)
 生死与共		shēng sǐ yǔ gòng	shengsiyugong1334			juntos na vida e na morte
+男主		nán zhǔ	nanzhu23			protagonista masculino
+男主角		nán zhǔ jué	nanzhujue232			protagonista masculino
 番外		fān wài	fanwai14			capítulo extra
 白月光		bái yuè guāng	baiyueguang241			amor inesquecível e inalcançável
 真气		zhēn qì	zhenqi14			qi verdadeiro
 神君		shén jūn	shenjun21			senhor divino
 筑基		zhù jī	zhuji41			estabelecer a base (estágio de cultivo)
 结丹		jié dān	jiedan21			formar o núcleo
+网文		wǎng wén	wangwen32			web novel
+腐女		fǔ nǚ	funu33			fujoshi, garota fã de BL
 覆盖率	覆蓋率	fù gài lǜ	fugailu444			~cobertura	coverage
 谷主		gǔ zhǔ	guzhu33			mestre do vale
 道侣		dào lǚ	daolu43			parceiro(a) de cultivo
 金丹		jīn dān	jindan11			núcleo dourado
 阁主		gé zhǔ	gezhu23			mestre do pavilhão
 阵法		zhèn fǎ	zhenfa43			formação mágica
+霸总		bà zǒng	bazong43			(gíria) CEO dominador dos romances
+鬼市		guǐ shì	guishi34			mercado noturno, mercado dos fantasmas
 鬼王		guǐ wáng	guiwang32			rei fantasma
 鬼界		guǐ jiè	guijie34			reino dos fantasmas
 鬼道		guǐ dào	guidao34			caminho dos fantasmas
@@ -17148,7 +17162,7 @@
 低廉		dī lián	dilian12			~barato; baixo	cheap; inexpensive; low
 长话短说	長話短說	cháng huà duǎn shuō	changhuaduanshuo2431			~(expressão) fazer uma longa história curta	(idiom) to make a long story short; to keep it brief
 难为情	難為情	nán wéi qíng	nanweiqing222	7	adj	com vergonha	embarrassed
-修士		xiū shì	xiushi14			~membro da ordem religiosa	member of religious order; frater
+修士		xiū shì	xiushi14			cultivador; monge, frade	member of religious order; frater
 领悟	領悟	lǐng wù	lingwu34	7	v	compreender profundamente	to understand; to comprehend
 缪	繆	miù	miu4			variante de 谬	variant of 谬
 缪	繆	móu	mou2			usado em 绸缪	used in 绸缪
@@ -17162,7 +17176,7 @@
 好色		hào sè	haose44			~querer sexo; dado à luxúria; lascivo; com tesão	to want sex; given to lust; lecherous; lascivious; horny
 吨级	噸級	dūn jí	dunji12			~tonelagem; classe em toneladas (de um navio de passageiros)	tonnage; class in tons (of a passenger ship)
 布道	佈道	bù dào	budao44			~sermão; pregar; evangelizar; pregar (o evangelho cristão)	sermon; to sermonize; to preach; to evangelize; to preach (the Christian gospel)
-暗恋	暗戀	àn liàn	anlian44			~estar secretamente apaixonado	to be secretly in love with
+暗恋	暗戀	àn liàn	anlian44			gostar de alguém em segredo	to be secretly in love with
 唐宋		Táng Sòng	tangsong24			~as dinastias Tang (618-907) e Canção (960-1279)	the Tang (618-907) and Song (960-1279) dynasties
 喇嘛		lǎ ma	lama30			~lama, professor espiritual no budismo tibetano	lama, spiritual teacher in Tibetan Buddhism
 汇合	匯合	huì hé	huihe42	7	v	confluir; juntar-se	confluence; to converge; to join; to fuse; fusion
@@ -17981,7 +17995,7 @@
 省市		shěng shì	shengshi34			~províncias e cidades	provinces and cities
 转学	轉學	zhuǎn xué	zhuanxue32			~(de um aluno) para mudar de escola; transferir de uma escola para outra	(of a student) to change schools; to transfer from one school to another
 石化		shí huà	shihua24			~petrificar; indústria petroquímica	to petrify; petrochemical industry
-祖师	祖師	zǔ shī	zushi31			~fundador (de um ofício, seita religiosa etc.)	founder (of a craft, religious sect etc)
+祖师	祖師	zǔ shī	zushi31			fundador de uma escola ou de um ofício; patriarca	founder (of a craft, religious sect etc)
 第二轮	第二輪	dì èr lún	dierlun442			~segundo turno (de jogo ou eleição)	second round (of match, or election)
 等离子体	等離子體	děng lí zǐ tǐ	dengliziti3233			~plasma (física)	plasma (physics)
 阿嬷	阿嬤	ā mā	ama11			~(Taiwan) avó (também usada para se referir ou dirigir-se a uma mulher idosa) (de Taiwan, Tai-lo pr.)	(Tw) grandma (also used to refer to or address an elderly woman) (from Taiwanese 阿媽, Tai-lo pr. [a-má])
@@ -19704,7 +19718,7 @@
 多长		duō cháng	duochang12			quão longo; quanto tempo
 多雨		duō yǔ	duoyu13			chuvoso
 如梦		rú mèng	rumeng24			como um sonho
-家家		jiā jia	jiajia10			cada família
+家家		jiā jiā	jiajia11			cada família
 寄给		jì gěi	jigei43			enviar a
 小书		xiǎo shū	xiaoshu31			livrinho
 小洞		xiǎo dòng	xiaodong34			furinho
@@ -19723,7 +19737,7 @@
 打篮球		dǎ lán qiú	dalanqiu322			jogar basquete
 指着		zhǐ zhe	zhizhe30			apontando para
 换上		huàn shàng	huanshang44			trocar de roupa, vestir
-排排		pái pai	paipai20			fileiras
+排排		pái pái	paipai22			fileiras
 推了过去		tuī le guò qù	tuileguoqu1044			empurrou para lá
 提着		tí zhe	tizhe20			carregando na mão
 摆好		bǎi hǎo	baihao33			arrumar
@@ -19742,7 +19756,7 @@
 男学生		nán xué shēng	nanxuesheng221			aluno (rapaz)
 画完		huà wán	huawan42			terminar de pintar
 白纸		bái zhǐ	baizhi23			papel em branco
-短短		duǎn duan	duanduan30			curtinho
+短短		duǎn duǎn	duanduan33			curtinho
 空墙		kōng qiáng	kongqiang12			muro vazio
 窗外		chuāng wài	chuangwai14			fora da janela
 窗边		chuāng biān	chuangbian11			ao lado da janela
@@ -19757,7 +19771,7 @@
 脚步声		jiǎo bù shēng	jiaobusheng341			som de passos
 致力于		zhì lì yú	zhiliyu442	7	v	dedicar-se a
 落在		luò zài	luozai44			cair em
-薄薄		báo bao	baobao20			fininho
+薄薄		báo báo	baobao22			fininho
 补了		bǔ le	bule30			remendou
 见过		jiàn guò	jianguo44			já ter visto
 试试		shì shi	shishi40			experimentar
@@ -19767,7 +19781,7 @@
 走走		zǒu zou	zouzou30			dar uma volta
 踢足球		tī zú qiú	tizuqiu122			jogar futebol
 送来		sòng lái	songlai42			trazer
-静静		jìng jing	jingjing40			em silêncio
+静静		jìng jìng	jingjing44			em silêncio
 风雪		fēng xuě	fengxue13			vento e neve
 飘出来		piāo chū lái	piaochulai112			sair flutuando
 飞走		fēi zǒu	feizou13			sair voando
@@ -20170,7 +20184,7 @@
 再三		zài sān	zaisan41	6	adv	repetidamente	over and over again; again and again
 获救	獲救	huò jiù	huojiu44			~ser resgatado; ser salvo	to be rescued; to be saved
 萨莉	薩莉	Sà lì	sali44			~a Sally (nome)	Sally (name)
-虐		nüè	nue4			~(em compostos) brutal; opressivo; duro; (literário) desastre; catástrofe	(bound form) brutal; oppressive; harsh; (literary) disaster; catastrophe
+虐		nüè	nue4			cruel, maltratar; (gíria) cena de partir o coração	(bound form) brutal; oppressive; harsh; (literary) disaster; catastrophe
 贝鲁特	貝魯特	Bèi lǔ tè	beilute434			~Beirute, capital do Líbano	Beirut, capital of Lebanon
 同构	同構	tóng gòu	tonggou24			~O isomorfismo; isomórfico	isomorphism; isomorphic
 贞操	貞操	zhēn cāo	zhencao11			~(geralmente das mulheres) castidade; virgindade; virtude; honra; lealdade; integridade moral	(usually of women) chastity; virginity; virtue; honor; loyalty; moral integrity
@@ -20488,7 +20502,7 @@
 时差	時差	shí chā	shicha21	5	s	diferença de fuso; jet lag	time difference; time lag; jet lag
 系统性	系統性	xì tǒng xìng	xitongxing434			~sistemática	systematic
 纲要	綱要	gāng yào	gangyao14	7	s	linhas gerais; esboço	outline; essential points
-水壶	水壺	shuǐ hú	shuihu32			~chaleira; cantina; água	kettle; canteen; watering can
+水壶	水壺	shuǐ hú	shuihu32			chaleira; cantil	kettle; canteen; watering can
 猥亵	猥褻	wěi xiè	weixie34			~obscena; indecente; atacar indecentemente	obscene; indecent; to indecently assault
 疗程	療程	liáo chéng	liaocheng22			~curso de tratamento	course of treatment
 苗栗		Miáo lì	miaoli24			~cidade de Miaoli e condado no noroeste de Taiwan	Miaoli city and county in northwest Taiwan
@@ -34363,7 +34377,7 @@
 旧时代	舊時代	jiù shí dài	jiushidai424			~tempos passados; os velhos tempos	former times; the olden days
 早退		zǎo tuì	zaotui34			~sair mais cedo (antes do tempo de término estipulado); aposentar-se cedo (do seu trabalho)	to leave early (before the stipulated finishing time); to retire early (from one's job)
 晨间	晨間	chén jiān	chenjian21			~(da) manhã	(of the) morning
-正太		zhèng tài	zhengtai44			~jovem, menino bonito	young, cute boy; derived from Japanese loanword shotacon 正太控
+正太		zhèng tài	zhengtai44			(gíria) menino fofo de anime	young, cute boy; derived from Japanese loanword shotacon 正太控
 月色		yuè sè	yuese44			~luar	moonlight
 殿试	殿試	diàn shì	dianshi44			~exame judicial, o exame imperial de primeira classe	court examination, the top grade imperial exam
 有电	有電	yǒu diàn	youdian34			~elétrico (aparelho); eletrificado; com fornecimento de eletricidade (de uma casa)	electric (apparatus); electrified; having electricity supply (of a house)
@@ -37011,7 +37025,7 @@
 明言		míng yán	mingyan22			~dizer claramente; argumentar claramente; pronunciar; pronunciado	to say clearly; to argue clearly; to pronounce; pronounced
 蔬		shū	shu1			~legumes	vegetables
 蚁后	蟻后	yǐ hòu	yihou34			~rainha formiga	queen ant
-晚辈	晚輩	wǎn bèi	wanbei34			~a geração mais jovem; aqueles que vêm depois	the younger generation; those who come after
+晚辈	晚輩	wǎn bèi	wanbei34			geração mais nova; este júnior ("eu", humilde)	the younger generation; those who come after
 晞		xī	xi1			~amanhecer; secar ao sol	dawn; to dry in the sun
 螚		nài	nai4			~	Eristalis tenax
 蟹肉		xiè ròu	xierou44			~carne de caranguejo	crab meat
@@ -37572,7 +37586,7 @@
 判若两人	判若兩人	pàn ruò liǎng rén	panruoliangren4432			~ser uma pessoa diferente; não ser o eu habitual	to be a different person; not to be one's usual self
 利多		lì duō	liduo41			ver 利好	see 利好
 磁极	磁極	cí jí	ciji22			~	magnetic pole
-剧透	劇透	jù tòu	jutou44			~vazamento de enredo	plot leak; spoiler
+剧透	劇透	jù tòu	jutou44			spoiler; contar o final	plot leak; spoiler
 功亏一篑	功虧一簣	gōng kuī yí kuì	gongkuiyikui1124			~falhar por falta de um esforço final	lit. to ruin the enterprise for the sake of one basketful; to fail through lack of a final effort; to spoil the ship for a ha'penny worth of tar (idiom)
 动武	動武	dòng wǔ	dongwu43			~usar a força; vir a golpes	to use force; to come to blows
 祖辈	祖輩	zǔ bèi	zubei34			~antepassados; ascendência	ancestors; forefathers; ancestry
@@ -44594,7 +44608,7 @@
 精深		jīng shēn	jingshen11			~refinado; profundo	refined; profound
 绞肉机	絞肉機	jiǎo ròu jī	jiaorouji341			~moedor de carne	meat grinder
 绿树	綠樹	lǜ shù	lushu44			~árvores; vegetação verde	trees; greenery
-糖葫芦	糖葫蘆	táng hú lu	tanghulu220			~espinheiro chinês revestido de açúcar ou outras frutas em um espeto de bambu	sugar-coated Chinese hawthorn or other fruit on a bamboo skewer; tanghulu
+糖葫芦	糖葫蘆	táng hú lu	tanghulu220			tanghulu: espetinho de frutas caramelizadas	sugar-coated Chinese hawthorn or other fruit on a bamboo skewer; tanghulu
 糖酵解		táng jiào jiě	tangjiaojie243			~glicólise (metabolismo anaeróbico da glucose)	glycolysis (anaerobic metabolism of glucose)
 繁简	繁簡	fán jiǎn	fanjian23			~complicado e simples; forma tradicional e simplificada de caracteres chineses	complicated and simple; traditional and simplified form of Chinese characters
 群龙无首	群龍無首	qún lóng wú shǒu	qunlongwushou2223			~lit. um trovão de dragões sem cabeça; fig. um grupo que carece de um líder	lit. a thunder of dragons without a head; fig. a group lacking a leader
@@ -45762,7 +45776,7 @@
 对话框	對話框	duì huà kuàng	duihuakuang444			~caixa de diálogo (informática)	dialog box (computing)
 松垮	鬆垮	sōng kuǎ	songkua13			~indisciplinado; solto; folga	undisciplined; loose; slack
 枪栓	槍栓	qiāng shuān	qiangshuan11			~parafuso da arma	gun bolt
-校花		xiào huā	xiaohua41			~A menina mais bonita da escola (ver também); rainha da beleza da escola; baile rainha	the prettiest girl in the school (see also 校草); school beauty queen; campus belle; prom queen
+校花		xiào huā	xiaohua41			(gíria) a garota mais bonita da escola	the prettiest girl in the school (see also 校草); school beauty queen; campus belle; prom queen
 岩画	巖畫	yán huà	yanhua24			~pintura de rocha; imagem ou escrita esculpida em rochas	rock painting; picture or writing carved on rocks
 嶷		yí	yi2			~	name of a mountain in Hunan
 横膈膜	橫膈膜	héng gé mó	henggemo222			~diafragma (anatomia)	diaphragm (anatomy)
@@ -45844,7 +45858,7 @@
 破土		pò tǔ	potu43			~abrir caminho; começar a cavar; arar; romper o solo (de mudas); fig. o início de um projeto de construção	to break ground; to start digging; to plough; to break through the ground (of seedling); fig. the start of a building project
 披甲		pī jiǎ	pijia13			~vestir armadura	to don armor
 硬壳	硬殼	yìng ké	yingke42			~crosta; casca dura	crust; hard shell
-祖师爷	祖師爺	zǔ shī yé	zushiye312			~fundador (de um ofício, seita religiosa etc.)	founder (of a craft, religious sect etc)
+祖师爷	祖師爺	zǔ shī yé	zushiye312			fundador de uma escola ou de um ofício	founder (of a craft, religious sect etc)
 祝酒辞	祝酒辭	zhù jiǔ cí	zhujiuci432			~discurso curto proferido em propor um brinde	short speech given in proposing a toast
 拥兵自重	擁兵自重	yōng bīng zì zhòng	yongbingzizhong1144			~(de um senhor da guerra, etc.) para reunir o exército pessoal, apresentando assim um desafio ao governo central	(of a warlord etc) to assemble one's personal army, thereby presenting a challenge to the central government
 私交		sī jiāo	sijiao11			~amizade pessoal	personal friendship
@@ -46621,7 +46635,7 @@
 开合	開合	kāi hé	kaihe12			~abrir e fechar	to open and close
 待业	待業	dài yè	daiye44			~esperar pelo emprego; estar desempregado	to wait for employment; to be unemployed
 弄堂		lòng táng	longtang42			~(dialeto) beco; lane	(dialect) alley; lane
-弹幕	彈幕	dàn mù	danmu44			~barragem (militar); tela de bala", função que permite aos espectadores postar comentários na tela em vídeos, filmes etc. em tempo real	barrage (military); "bullet screen", function which allows viewers to post on-screen comments in videos, movies etc in real time; danmaku (video game subgenre)
+弹幕	彈幕	dàn mù	danmu44			comentários que passam pela tela do vídeo; (militar) barragem de fogo	barrage (military); "bullet screen", function which allows viewers to post on-screen comments in videos, movies etc in real time; danmaku (video game subgenre)
 心坎		xīn kǎn	xinkan13			~fundo do coração	bottom of one's heart
 心搏		xīn bó	xinbo12			~batimento cardíaco; pulso	heartbeat; pulse
 心服口服		xīn fú kǒu fú	xinfukoufu1232			~(expressão) aceitar de todo o coração; abraçar; ser conquistado	(idiom) to accept wholeheartedly; to embrace; to be won over
@@ -48200,7 +48214,7 @@
 秽语	穢語	huì yǔ	huiyu43			~linguagem obscena	obscene language
 空防		kōng fáng	kongfang12			~força aérea; defesa aérea	air force; air defense
 筛查	篩查	shāi chá	shaicha12	7	v	triagem	to screen (for disease etc)
-古风	古風	gǔ fēng	gufeng31			~estilo antigo; velho costume	old style; old custom; a pre-Tang Dynasty genre of poetry aka 古体诗
+古风	古風	gǔ fēng	gufeng31			estilo antigo (roupas, música); costume antigo	old style; old custom; a pre-Tang Dynasty genre of poetry aka 古体诗
 糖蜜		táng mì	tangmi24			~melaço; xarope	molasses; syrup
 纸尿裤	紙尿褲	zhǐ niào kù	zhiniaoku344			~fralda descartável	disposable diaper
 号哭	號哭	háo kū	haoku21			~gritar; lamentar; chorar	to bawl; to wail; to cry
@@ -51465,7 +51479,7 @@
 浑然天成	渾然天成	hún rán tiān chéng	hunrantiancheng2212			~parecer-se com a própria natureza; da mais alta qualidade (expressão)	to resemble nature itself; of the highest quality (idiom)
 浴帘	浴簾	yù lián	yulian42			~cortina de chuveiro	shower curtain
 淘金者		táo jīn zhě	taojinzhe213			~prospector para ouro	gold panner; prospector for gold
-玄幻		xuán huàn	xuanhuan24			~	xuanhuan, a fusion of Western and Eastern fantasy (subgenre of Chinese fantasy fiction)
+玄幻		xuán huàn	xuanhuan24			xuanhuan (fantasia chinesa de mundos inventados)	xuanhuan, a fusion of Western and Eastern fantasy (subgenre of Chinese fantasy fiction)
 深谋远虑	深謀遠慮	shēn móu yuǎn lǜ	shenmouyuanlu1234			~lit. planos profundos e pensamentos distantes; planejar muito à frente (expressão)	lit. deep plans and distant thoughts; to plan far ahead (idiom)
 深锁	深鎖	shēn suǒ	shensuo13			~trancado; fechado; (da sobrancelha) franzido; franzir a testa	locked up; closed off; (of one's brow) furrowed; frowning
 玉音		yù yīn	yuyin41			~(deferencial) sua carta	(deferential) your letter
@@ -53227,7 +53241,7 @@
 同温层	同溫層	tóng wēn céng	tongwenceng212			~(meteorologia) estratosfera	(meteorology) stratosphere
 婧		jìng	jing4			~(literário) (de uma mulher) esbelta; delicado; (literário) (de uma mulher) talentoso	(literary) (of a woman) slender; delicate; (literary) (of a woman) talented
 名噪一时	名噪一時	míng zào yì shí	mingzaoyishi2442			~alcançar a fama entre os contemporâneos (expressão); celebridade temporária ou local	to achieve fame among one's contemporaries (idiom); temporary or local celebrity
-学霸	學霸	xué bà	xueba24			~(gíria) um estudante; prodígio acadêmico	(slang) straight-A student; academic prodigy
+学霸	學霸	xué bà	xueba24			(gíria) crânio, aluno nota dez	(slang) straight-A student; academic prodigy
 后继无人	後繼無人	hòu jì wú rén	houjiwuren4422			~não ter sucessores qualificados para continuar o seu compromisso	to have no qualified successors to carry on one's undertaking
 安利		ān lì	anli14			~recomendar (produto etc.); promover	to recommend (a product etc); to promote
 完璧归赵	完璧歸趙	wán bì guī Zhào	wanbiguizhao2414			~lit. devolver o anel de jade para Zhao (expressão); fig. devolver algo intacto ao seu legítimo dono	lit. to return the jade annulus to Zhao (idiom); fig. to return something intact to its rightful owner
@@ -53646,7 +53660,7 @@
 次方言		cì fāng yán	cifangyan412			~subdialeto	subdialect
 迎接挑战	迎接挑戰	yíng jiē tiǎo zhàn	yingjietiaozhan2134			~enfrentar um desafio	to meet a challenge
 连号	連號	lián hào	lianhao24			~números de série consecutivos; cadeia (de supermercados, hotéis etc.); hífen	consecutive serial numbers; chain (of supermarkets, hotels etc); hyphen
-追剧	追劇	zhuī jù	zhuiju14			~assistir a uma série de TV, etc. regularmente	to watch a TV series etc regularly; to binge-watch
+追剧	追劇	zhuī jù	zhuiju14			acompanhar uma série, maratonar	to watch a TV series etc regularly; to binge-watch
 退烧药	退燒藥	tuì shāo yào	tuishaoyao414			~antipirético (droga para reduzir a febre, como a sulfanilamida)	antipyretic (drug to reduce fever, such as sulfanilamide)
 逆火		nì huǒ	nihuo43			~(de um motor) para sair pela culatra	(of an engine) to backfire
 逦	邐	lǐ	li3			~enrolamento	winding
@@ -57032,7 +57046,7 @@
 关联公司	關聯公司	guān lián gōng sī	guanliangongsi1211			~empresa relacionada; afiliado	related company; affiliate
 解铃还须系铃人	解鈴還須繫鈴人	jiě líng hái xū xì líng rén	jielinghaixuxilingren3221422			~lit. quem pendurou a sino no pescoço do tigre deve desamarrá-lo (expressão); fig. quem começou o problema deve ter fim	lit. whoever hung the bell on the tiger's neck must untie it (idiom); fig. whoever started the trouble should end it
 触景伤情	觸景傷情	chù jǐng shāng qíng	chujingshangqing4312			~circunstâncias que evocam sentimentos mistos (expressão)	circumstances that evoke mixed feelings (idiom)
-言情		yán qíng	yanqing22			~(de um filme, romance, etc.) retratando um caso de amor; romântico; sentimental	(of a movie, novel etc) portraying a love affair; romantic; sentimental
+言情		yán qíng	yanqing22			(livro, série) de romance	(of a movie, novel etc) portraying a love affair; romantic; sentimental
 言行一致		yán xíng yí zhì	yanxingyizhi2224			~(expressão) as ações de uma pessoa estão de acordo com o que se diz	(idiom) one's actions are in keeping with what one says
 内酯	內酯	nèi zhǐ	neizhi43			~	lactone
 誧		pǔ	pu3			~enorme; admoestar	huge; to admonish
@@ -59336,7 +59350,7 @@
 冤仇		yuān chóu	yuanchou12			~rancor; inimizade; ódio resultante de queixas	rancor; enmity; hatred resulting from grievances
 琴棋书画	琴棋書畫	qín qí shū huà	qinqishuhua2214	7		as quatro artes (música, go, caligrafia e pintura)	(idiom) the four arts of the Chinese scholar (guqin, Go, calligraphy and painting); (by extension) the accomplishments of a well-educated person
 冰棺		bīng guān	bingguan11			~freezer em forma de caixão usado para armazenar um cadáver	coffin-shaped freezer used to store a corpse
-冰糖葫芦	冰糖葫蘆	bīng táng hú lu	bingtanghulu1220			~espinheiro chinês revestido de açúcar ou outras frutas em um espeto de bambu	sugar-coated Chinese hawthorn or other fruit on a bamboo skewer; tanghulu
+冰糖葫芦	冰糖葫蘆	bīng táng hú lu	bingtanghulu1220			tanghulu: espetinho de frutas caramelizadas	sugar-coated Chinese hawthorn or other fruit on a bamboo skewer; tanghulu
 冷清清		lěng qīng qīng	lengqingqing311			~deserto; desolado; não frequentado; frio e alegre; solitário; em isolamento silencioso	deserted; desolate; unfrequented; cold and cheerless; lonely; in quiet isolation
 甚嚣尘上	甚囂塵上	shèn xiāo chén shàng	shenxiaochenshang4124			~O clamor levanta a poeira (expressão); um tremendo clamor; levantar um fedor tremendo	clamor raises the dust (idiom); a tremendous clamor; to raise a tremendous stink
 净利	淨利	jìng lì	jingli44			~lucro líquido	net profit

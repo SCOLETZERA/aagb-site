@@ -7,7 +7,7 @@ import { definir, useEstado } from "./store.js";
 import { escutar, temMicrofone } from "./tts.js";
 import { LinhaVerbete } from "./Verbete.jsx";
 import Desenho from "./Desenho.jsx";
-import { Abas, Carregando, ComZh, Hz, Icone, Py, Tela, Vazio } from "./pecas.jsx";
+import { Abas, CampoBusca, Carregando, ComZh, Hz, Icone, Py, Tela, Vazio } from "./pecas.jsx";
 import Cartoes from "./Cartoes.jsx";
 
 function Grupos({ q }) {
@@ -108,11 +108,7 @@ function Busca() {
   const recentes = pronto ? s.buscas.slice(0, 8).map((h) => verbete(h)).filter(Boolean) : [];
   return (
     <div>
-      <div className="busca">
-        <span aria-hidden="true"><Icone nome="dicionario" t={20} /></span>
-        <input type="search" enterKeyHint="search" autoCapitalize="off" autoCorrect="off" autoComplete="off" spellCheck="false" aria-label="Buscar no dicionário" placeholder="中文, pinyin ou português" value={campo} onChange={(e) => setCampo(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter") { setQ(campo); e.target.blur(); } }} />
-        {campo && <button type="button" className="btn-i" aria-label="Limpar a busca" onClick={() => { setCampo(""); setQ(""); }}><Icone nome="fechar" t={20} /></button>}
-      </div>
+      <CampoBusca valor={campo} aoMudar={(x) => { setCampo(x); if (!x) setQ(""); }} enterKeyHint="search" aria-label="Buscar no dicionário" placeholder="中文, pinyin ou português" onKeyDown={(e) => { if (e.key === "Enter") { setQ(campo); e.target.blur(); } }} />
       <div className="modos">
         <button type="button" className="chip" onClick={() => setModo("desenho")}><Icone nome="desenho" t={18} /> Desenhar</button>
         <button type="button" className="chip" onClick={() => setModo("radical")}><Icone nome="radical" t={18} /> Radical</button>

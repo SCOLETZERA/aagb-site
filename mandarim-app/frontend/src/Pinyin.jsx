@@ -78,6 +78,8 @@ function Tabela({ d, sel, setSel }) {
   const rol = useRef(null);
   const ir = (f) => { const c = rol.current, th = c.querySelector(`[data-f="${f}"]`); c.scrollTo({ left: th.offsetLeft - c.querySelector("th").offsetWidth, behavior: "smooth" }); };
   const linhas = useMemo(() => INICIAIS.map((i) => [i, FINAIS.map((f) => [f, silaba(i, f, d.s)])]), [d]);
+  // O painel com os quatro tons encolhe a tabela: mantém a sílaba tocada à vista.
+  useEffect(() => { rol.current?.querySelector("td button.on")?.scrollIntoView({ block: "nearest", inline: "nearest" }); }, [sel]);
   return (
     <>
       {!sel && <p className="mini">Cada sílaba do chinês é uma consoante (à esquerda) mais uma final (no alto). Toque para ouvir os quatro tons e ver como se pronuncia.</p>}
@@ -121,7 +123,7 @@ function Tons({ d }) {
       <div className="lista">
         {[1, 2, 3, 4, 0].map((t) => (
           <button type="button" key={t} className="linha tom-l" onClick={() => falar(ma[t], { pinyin: marcar("ma", t) })}>
-            <Curva tom={t} /><span className="baralho-t"><b>{ORDINAL[t]}: {d.t[t][0].toLowerCase()}</b><small>{d.t[t][1]}</small></span><span className="tom-ex"><b className={"t" + t} lang="zh">{ma[t]}</b><small>{marcar("ma", t)}<br />{nomes[t]}</small></span>
+            <Curva tom={t} /><span className="baralho-t"><b>{ORDINAL[t]}{t ? ": " + d.t[t][0].toLowerCase() : ""}</b><small>{d.t[t][1]}</small></span><span className="tom-ex"><b className={"t" + t} lang="zh">{ma[t]}</b><small>{marcar("ma", t)}<br />{nomes[t]}</small></span>
           </button>
         ))}
       </div>
@@ -208,7 +210,7 @@ function Rodada({ modo, d, aoSair }) {
       <div className="barra-n"><div className="barra"><div style={{ width: (i / qs.length) * 100 + "%" }} /></div><span className="mini">{i + 1}/{qs.length}</span></div>
       <button type="button" className="som-g" aria-label="Ouvir de novo" onClick={() => falar(q.texto, { pinyin: q.pinyin })}><Icone nome="som" t={44} /></button>
       <button type="button" className="btn-c centro-b" onClick={() => falar(q.texto, { pinyin: q.pinyin, lento: true })}><Icone nome="lento" t={18} /><span>Devagar</span></button>
-      <div className={"treino-ops n" + q.opcoes.length}>
+      <div className={"treino-ops q" + q.opcoes.length}>
         {q.opcoes.map((o) => <button type="button" key={o} disabled={!!r} className={"opcao" + (r && o === q.certa ? " certa" : "") + (r === o && o !== q.certa ? " errada" : "")} onClick={() => responder(o)}><Opcao modo={modo} o={o} /></button>)}
       </div>
       <div className="treino-r" role="status" aria-live="polite">

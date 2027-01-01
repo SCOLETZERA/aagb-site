@@ -8,7 +8,7 @@ import { cumprir, definir, ganharXP, ler } from "./store.js";
 import { falar } from "./tts.js";
 import Quadro from "./Quadro.jsx";
 import { LinhaVerbete } from "./Verbete.jsx";
-import { Hz, Icone, Ouvir, Py, Selo, Tela } from "./pecas.jsx";
+import { CampoBusca, Hz, Icone, Ouvir, Py, Selo, Tela } from "./pecas.jsx";
 
 const REGRAS = [
   ["De cima para baixo", "三: o traço do alto, o do meio, o de baixo."],
@@ -44,7 +44,7 @@ export function Escrita({ h, p = "" }) {
   const outras = useMemo(() => (pronto && c ? palavrasCom(c, 9).filter((x) => x.h !== h).slice(0, 6) : []), [pronto, c, h]);
 
   useEffect(() => { setI(0); }, [h]);
-  useEffect(() => { setModo("ver"); setPasso(0); setMsg("Veja a ordem dos traços e depois desenhe com o dedo."); }, [c, h]);
+  useEffect(() => { setModo("ver"); setPasso(0); setMsg("Veja a ordem dos traços e desenhe."); }, [c, h]);
   if (!c) return <p className="mini">Esta palavra não tem caracteres chineses para escrever.</p>;
 
   const depois = (f) => { setModo("ver"); setTimeout(f, 40); };
@@ -106,11 +106,7 @@ export default function Escrever({ aprendidas }) {
   return (
     <div>
       <h1 className="titulo-pg">Escrever</h1>
-      <div className="busca">
-        <span aria-hidden="true"><Icone nome="dicionario" t={20} /></span>
-        <input type="search" autoCapitalize="off" autoCorrect="off" autoComplete="off" spellCheck="false" aria-label="Escolher o que escrever" placeholder="O que você quer escrever?" value={campo} onChange={(e) => setCampo(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter" && digitado) escolher(digitado); }} />
-        {campo && <button type="button" className="btn-i" aria-label="Limpar" onClick={() => setCampo("")}><Icone nome="fechar" t={20} /></button>}
-      </div>
+      <CampoBusca valor={campo} aoMudar={setCampo} aria-label="Escolher o que escrever" placeholder="O que você quer escrever?" onKeyDown={(e) => { if (e.key === "Enter" && digitado) escolher(digitado); }} />
       {campo.trim() ? (
         <div className="lista">
           {digitado.length > 1 && pronto && !verbetes(digitado).length && <button type="button" className="linha" onClick={() => escolher(digitado, separar(digitado).map((x) => verbete(x)?.p || "").join(" "))}><span className="linha-abre"><span className="linha-hz" lang="zh">{digitado}</span><span className="linha-pt">Escrever exatamente isto</span></span></button>}

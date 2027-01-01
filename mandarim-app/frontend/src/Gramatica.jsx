@@ -6,7 +6,7 @@ import { falar } from "./tts.js";
 import { exerciciosDeGramatica } from "./exercicios.js";
 import { BotaoCartao } from "./Verbete.jsx";
 import { Frases, PainelPalavra, useLeitor } from "./Leitor.jsx";
-import { Carregando, Estrelas, Icone, Misto, Ouvir, Tela } from "./pecas.jsx";
+import { CampoBusca, Carregando, Estrelas, Icone, Misto, Ouvir, Tela } from "./pecas.jsx";
 
 export function PontoGramatica({ id, aoVoltar, exercitar, trocar }) {
   const d = useDados("gramatica.json"), s = useEstado();
@@ -47,7 +47,7 @@ export default function Gramatica({ abrir }) {
   return (
     <div>
       <p className="mini">{d.length} pontos explicados em português, do básico ao avançado. {feitos > 0 && `Você já praticou ${feitos}.`}</p>
-      <div className="busca"><span aria-hidden="true"><Icone nome="dicionario" t={20} /></span><input type="search" aria-label="Buscar na gramática" placeholder="了, comparação, passado…" value={q} onChange={(e) => setQ(e.target.value)} /></div>
+      <CampoBusca valor={q} aoMudar={setQ} aria-label="Buscar na gramática" placeholder="了, comparação, passado…" />
       {!alvo && <div className="rolagem" role="group" aria-label="Nível">{[1, 2, 3, 4, 5, 6, 7].map((n) => <button type="button" key={n} className={"chip" + (nivel === n ? " on" : "")} aria-pressed={nivel === n} onClick={() => setNivel(n)}>HSK {n === 7 ? "7–9" : n}</button>)}</div>}
       <div className="lista">
         {lista.map((g) => (

@@ -122,7 +122,7 @@ export const TONS = [
 // Provérbios clássicos (domínio público) usados como incentivo diário
 export const PROVERBIOS = [
   { h: "千里之行，始于足下。", p: "qiān lǐ zhī xíng, shǐ yú zú xià.", t: "A jornada de mil milhas começa com um passo." },
-  { h: "学而时习之，不亦说乎？", p: "xué ér shí xí zhī, bú yì yuè hū?", t: "Aprender e praticar com frequência — não é uma alegria?" },
+  { h: "学而时习之，不亦说乎？", p: "xué ér shí xí zhī, bú yì yuè hū?", t: "Aprender e praticar com frequência: não é uma alegria?" },
   { h: "有志者，事竟成。", p: "yǒu zhì zhě, shì jìng chéng.", t: "Quem tem vontade, no fim consegue." },
   { h: "活到老，学到老。", p: "huó dào lǎo, xué dào lǎo.", t: "Viva até envelhecer, aprenda até envelhecer." },
   { h: "不怕慢，只怕站。", p: "bú pà màn, zhǐ pà zhàn.", t: "Não tema ir devagar, tema parar." },
@@ -130,6 +130,6 @@ export const PROVERBIOS = [
   { h: "知之者不如好之者。", p: "zhī zhī zhě bù rú hào zhī zhě.", t: "Quem ama aprender supera quem apenas sabe." },
   { h: "冰冻三尺，非一日之寒。", p: "bīng dòng sān chǐ, fēi yí rì zhī hán.", t: "Gelo grosso não se forma em um dia." },
   { h: "书山有路勤为径。", p: "shū shān yǒu lù qín wéi jìng.", t: "Na montanha dos livros, a diligência é o caminho." },
-  { h: "志同道合。", p: "zhì tóng dào hé.", t: "Mesmos ideais, mesmo caminho — andar junto." },
+  { h: "志同道合。", p: "zhì tóng dào hé.", t: "Mesmos ideais, mesmo caminho: andar junto." },
 ];
 export const ELOGIOS = [["太棒了！", "Tài bàng le!", "Incrível!"], ["加油！", "Jiā yóu!", "Força!"], ["很好！", "Hěn hǎo!", "Muito bem!"], ["继续！", "Jì xù!", "Continue assim!"], ["真厉害！", "Zhēn lì hai!", "Você é demais!"]];

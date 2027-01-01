@@ -33,7 +33,7 @@ Na negação, 很 sai e entra 不: 不忙, "não estou ocupado".
 ## 1.04 | 吗 · 吧 | Perguntar sem mudar a ordem | frase + 吗？
 Para perguntar, escreva a frase normal e coloque 吗 (ma) no fim. Nada muda de lugar, igual ao português falado.
 Troque por 吧 (ba) quando você já imagina a resposta ("né?") ou quer sugerir algo ("vamos?").
-Não há "sim" único: responda repetindo o verbo. 你喝茶吗？— 喝。/ 不喝。
+Não há "sim" único: responda repetindo o verbo. 你喝茶吗？喝。/ 不喝。
 ! Não use 吗 se a frase já tem palavra de pergunta (什么, 谁, 哪儿).
 = 你 是 学生 吗 ？ | Você é estudante?
 = 你 喝 咖啡 吗 ？ | Você toma café?
@@ -137,9 +137,9 @@ Vai do maior para o menor: ano, mês, dia, parte do dia, hora. 明天早上七�
 ? 你 ___ 回家 ？ | 几 点* / 几 / 多少 点 | A que horas você volta para casa?
 ## 1.14 | 会 · 能 · 可以 | Saber, conseguir, poder | 会/能/可以 + verbo
 Em português tudo vira "poder" ou "saber"; aqui há três palavras:
-会 (huì) — habilidade aprendida (nadar, dirigir, falar chinês) e também "vai acontecer".
-能 (néng) — ter condições agora: 我今天不能去, "hoje não consigo ir".
-可以 (kěyǐ) — ter permissão: 可以坐这儿吗？, "posso sentar aqui?"
+会 (huì): habilidade aprendida (nadar, dirigir, falar chinês) e também "vai acontecer".
+能 (néng): ter condições agora, como em 我今天不能去, "hoje não consigo ir".
+可以 (kěyǐ): ter permissão, como em 可以坐这儿吗？, "posso sentar aqui?"
 = 我 会 说 一点儿 中文 。 | Eu sei falar um pouco de chinês.
 = 你 明天 能 来 吗 ？ | Você pode vir amanhã?
 = 这儿 可以 坐 吗 ？ | Posso me sentar aqui?

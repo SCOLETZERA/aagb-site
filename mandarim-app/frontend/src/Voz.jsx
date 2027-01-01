@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import { preferir, useEstado } from "./store.js";
 import { abrirAjustesDeVoz, conferirVoz, falar, instalarVoz, useVoz } from "./tts.js";
-import { Icone } from "./pecas.jsx";
+import { Deslizador, Icone } from "./pecas.jsx";
 
 const TEXTOS = {
   verificando: ["Conferindo a voz do Android…", ""],
@@ -43,7 +43,7 @@ export function BotoesInstalar() {
 function Controle({ rotulo, min, max, valor, aoMudar, de, ate }) {
   return (
     <label className="controle"><span>{rotulo}</span>
-      <input type="range" min={min} max={max} step="0.05" value={valor} onChange={(e) => aoMudar(Number(e.target.value))} />
+      <Deslizador min={min} max={max} step="0.05" value={valor} onChange={(e) => aoMudar(Number(e.target.value))} />
       <small><span>{de}</span><span>{ate}</span></small>
     </label>
   );

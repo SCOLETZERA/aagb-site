@@ -4,7 +4,7 @@ import { palavrasAprendidas } from "./progresso.js";
 import { useEstado } from "./store.js";
 import { semTom } from "./pinyin.js";
 import { abrirVerbete } from "./abertos.js";
-import { Hz, Ouvir, Py, Tela, Vazio } from "./pecas.jsx";
+import { CampoBusca, Hz, Ouvir, Py, Tela, Vazio } from "./pecas.jsx";
 
 const plano = (x) => semTom(x).normalize("NFD").replace(/[\u0300-\u036f\s]/g, "");
 
@@ -20,7 +20,7 @@ export default function Palavras({ aoVoltar, treinar }) {
       {ap.length < 5 ? <Vazio zh="词">Complete a primeira lição da trilha: as palavras que você aprender aparecem aqui.</Vazio> : (
         <>
           <section className="cartao cta"><div><span className="mini">{ap.length} palavras aprendidas</span><h3>Treinar as mais fracas</h3></div><button type="button" className="btn pequeno" onClick={() => treinar(fracas)}>Treinar</button></section>
-          <input className="input" type="search" aria-label="Buscar nas minhas palavras" placeholder="Chinês, pinyin ou português" value={q} onChange={(e) => setQ(e.target.value)} />
+          <CampoBusca valor={q} aoMudar={setQ} aria-label="Buscar nas minhas palavras" placeholder="Chinês, pinyin ou português" />
           <div className="lista">
             {todas.slice(0, lim).map((w) => (
               <div key={w.h} className="linha">

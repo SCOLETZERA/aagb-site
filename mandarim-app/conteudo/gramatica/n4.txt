@@ -55,9 +55,9 @@ Depois do verbo vem 成, 作 ou 为, e então o novo estado.
 ? 请 把 美元 换 ___ 人民币 。 | 成* / 到 / 着 | Troque dólares por yuans, por favor.
 ? 他 把 这 本 小说 拍 ___ 了 电影 。 | 成* / 完 在 / 过 | Ele transformou este romance em filme.
 ## 4.07 | 下去 · 出来 | Sentidos figurados da direção | verbo + 下去/出来/过来
-下去 (xiàqu) — continuar daqui para a frente: 说下去, "continue falando".
-出来 (chūlái) — descobrir ou revelar: 我看出来了, "percebi"; 听不出来, "não dá para notar ouvindo".
-过来 (guòlái) — voltar ao normal: 醒过来, "acordar"; 改过来, "corrigir".
+下去 (xiàqu): continuar daqui para a frente, como em 说下去, "continue falando".
+出来 (chūlái): descobrir ou revelar, como em 我看出来了, "percebi"; 听不出来, "não dá para notar ouvindo".
+过来 (guòlái): voltar ao normal, como em 醒过来, "acordar"; 改过来, "corrigir".
 = 虽然 很 难 ， 但是 我 要 学 下去 。 | É difícil, mas vou continuar estudando.
 = 我 听 出来 了 ， 是 你 的 声音 。 | Reconheci: é a sua voz.
 = 他 终于 醒 过来 了 。 | Ele finalmente acordou.
