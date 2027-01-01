@@ -1,7 +1,7 @@
 # 1 | 们 | Nós, vocês, eles | Pronomes no plural e tratamento
 我们=nós|你们=vocês|他们=eles|她们=elas|它们=eles, elas (animais e coisas)|您=o senhor, a senhora (formal)|女士=senhora|男=homem; masculino|女=mulher; feminino|国=país
 # 1 | 友 | Gente ao redor | Família, colegas e namoro
-家人=familiares|同学=colega de classe|小朋友=criança; criançada|男朋友=namorado|女朋友=namorada|小学生=aluno(a) do ensino fundamental|中学生=aluno(a) do ensino médio|大学生=universitário(a)|口=boca; (classificador de pessoas da família)|说话=falar; conversar
+家人=familiares|同学=colega de classe|小朋友=criança; criançada|男朋友=namorado|女朋友=namorada|小学生=aluno(a) do primário (fundamental I)|中学生=aluno(a) do secundário (fundamental II ou médio)|大学生=universitário(a)|口=boca; (classificador de pessoas da família)|说话=falar; conversar
 # 1 | 课 | Vida de estudante | Da escola à universidade
 学习=estudar; aprender|上学=ir à escola|上课=ter aula; começar a aula|下课=sair da aula; acabar a aula|小学=escola primária|中学=escola secundária|大学=universidade|读书=ler; estudar|中文=chinês (a língua)|汉字=caractere chinês
 # 1 | 这 | Aqui e ali | Apontar coisas e lugares

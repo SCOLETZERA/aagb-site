@@ -65,7 +65,7 @@ export function Sobre({ aoVoltar }) {
   return (
     <Tela titulo="Sobre e créditos" aoVoltar={aoVoltar}>
       <section className="cartao creditos">
-        <p>Mandarim 2.1. Funciona sem internet, sem anúncios e sem conta: tudo o que você faz fica só neste celular.</p>
+        <p>Mandarim 2.2. Funciona sem internet, sem anúncios e sem conta: tudo o que você faz fica só neste celular.</p>
         <h3>Conteúdo</h3>
         <ul>
           <li><b>Níveis:</b> lista oficial de palavras do HSK 3.0 (programa de 2025), organizada a partir do projeto hsk31 (licença MIT). Os níveis 7 a 9 formam uma lista única.</li>

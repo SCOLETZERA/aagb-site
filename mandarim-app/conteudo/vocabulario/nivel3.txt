@@ -5,9 +5,9 @@
 # 3 | 叔 | Família e vizinhança | Tios, casal, vizinhos
 阿姨=tia; senhora (trato gentil)|叔叔=tio (irmão mais novo do pai); senhor|爱人=esposo ou esposa|夫妻=marido e mulher; casal|姐妹=irmãs|大人=adulto|老人=pessoa idosa|邻居=vizinho(a)|客人=visita; cliente|司机=motorista
 # 3 | 员 | Quem faz o quê | Profissões e papéis
-男人=homem|男生=rapaz; aluno|女生=moça; aluna|名人=pessoa famosa|校长=diretor(a) de escola|经理=gerente|画家=pintor(a)|运动员=atleta|留学生=estudante no exterior|同事=colega de trabalho
+男人=homem|男生=rapaz; aluno|女生=moça; aluna|名人=pessoa famosa|校长=diretor(a) de escola|经理=gerente|画家=pintor(a)|运动员=atleta|留学生=estudante estrangeiro; quem estuda fora do país|同事=colega de trabalho
 # 3 | 怕 | O que sinto | Medo, raiva, pressa
-害怕=ter medo|怕=temer; ter medo de|生气=ficar com raiva|着急=ficar aflito; preocupar-se|急=com pressa; urgente|哭=chorar|放心=ficar tranquilo|关心=importar-se com; cuidar|满意=satisfeito|感到=sentir
+害怕=ter medo|怕=temer; ter medo de|生气=ficar com raiva|着急=ficar aflito; preocupar-se|急=com pressa; urgente|哭=chorar|放心=ficar tranquilo|关心=importar-se com; cuidar|满意=ficar satisfeito (com)|感到=sentir
 # 3 | 聪 | Jeito de ser | Inteligente, gentil, cuidadoso
 聪明=inteligente|热情=caloroso; entusiasmado|认真=sério; dedicado|可爱=fofo; adorável|奇怪=estranho|安静=quieto; silencioso|小心=tomar cuidado; cuidadoso|清楚=claro; saber bem|明白=entender; claro|懂得=entender; saber
 # 3 | 饿 | Fome e sede | No restaurante e em casa
@@ -17,7 +17,7 @@
 # 3 | 饮 | Bebidas e mercado | Gelo, cerveja, arroz
 饮料=bebida|啤酒=cerveja|酒=bebida alcoólica|矿泉水=água mineral|冰=gelo|方便面=macarrão instantâneo|米=arroz cru; metro|牛=boi; vaca|羊=ovelha; cabra|斤=jin (meio quilo)
 # 3 | 裙 | Roupas | O que vestir hoje
-衬衫=camisa|上衣=parte de cima (da roupa)|大衣=casaco; sobretudo|短裤=short; bermuda|裙子=saia; vestido|鞋=sapato|雨衣=capa de chuva|伞=guarda-chuva|箱子=mala; caixa|双=par de (sapatos, hashis)
+衬衫=camisa|上衣=roupa da parte de cima (blusa, camisa, casaco)|大衣=casaco; sobretudo|短裤=short; bermuda|裙子=saia; vestido|鞋=sapato|雨衣=capa de chuva|伞=guarda-chuva|箱子=mala; caixa|双=par de (sapatos, hashis)
 # 3 | 屋 | Dentro de casa | Cômodos e aparelhos
 房子=casa; imóvel|屋子=quarto; cômodo|卫生间=banheiro|楼梯=escada|电梯=elevador|沙发=sofá|灯=lâmpada; luz|冰箱=geladeira|空调=ar-condicionado|洗衣机=máquina de lavar
 # 3 | 扫 | Arrumar a casa | Limpar, mudar, trocar
@@ -43,7 +43,7 @@
 # 3 | 练 | Hora de estudar | Livro, dicionário, exercício
 课本=livro didático|课文=texto da lição|词典=dicionário (de palavras)|字典=dicionário (de caracteres)|铅笔=lápis|笔记=anotações|笔记本=caderno; notebook|练习=praticar; exercício|复习=revisar a matéria|数学=matemática
 # 3 | 语 | Língua e cultura | Frases, vozes e histórias
-语言=língua; idioma|外语=língua estrangeira|句子=frase|句=(classificador de frases)|对话=diálogo; dialogar|声音=som; voz|声=som; voz; tom|页=página|文化=cultura|历史=história (matéria)|讲=falar; explicar; contar
+语言=língua; idioma|外语=língua estrangeira|句子=frase|句=(classificador de frases)|对话=diálogo; dialogar|声音=som; voz|声=som; voz; tom|页=página|文化=cultura|历史=história (o passado; a matéria)|讲=falar; explicar; contar
 # 3 | 旅 | Morar e viajar fora | Estudar no exterior, bagagem
 留学=estudar no exterior|外地=outra cidade; outra região|世界=mundo|国家=país; Estado|游客=turista|行李=bagagem|出发=partir; sair|离开=ir embora de; deixar|来自=vir de (origem)|经过=passar por; depois de
 # 3 | 办 | No trabalho | Reuniões, tarefas, soluções
@@ -91,4 +91,4 @@
 # 3 | 咱 | Conversa | Ouvi dizer, por exemplo, juntos
 心里=no coração; por dentro|听说=ouvir dizer|比如=por exemplo|一块儿=juntos|咱们=nós (incluindo você)|到处=por toda parte|最后=por último; no fim|练=treinar; praticar|加=somar; adicionar|查=consultar; procurar; verificar
 # 3 | 蓝 | Mais um pouco | Cores, papel e outros
-蓝=azul|黄色=cor amarela; amarelo|纸=papel|差=ruim; faltar; diferença|身高=altura (de pessoa)|长(zhǎng)=crescer; chefe de|地(dì)=chão; terra|中(zhōng)=no meio; centro; China|不久=pouco tempo depois; logo|以外=além de; fora de|受到=receber; sofrer (efeito)
+蓝=azul|黄色=cor amarela; amarelo|纸=papel|差=ruim; faltar; ficar abaixo de|身高=altura (de pessoa)|长(zhǎng)=crescer; chefe de|地(dì)=chão; terra|中(zhōng)=no meio; centro; China|不久=pouco tempo depois; logo|以外=além de; fora de|受到=receber; sofrer (efeito)

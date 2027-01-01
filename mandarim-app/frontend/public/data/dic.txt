@@ -336,7 +336,7 @@
 种	種	zhòng	zhong4	4	v	plantar	to plant; to grow; to cultivate
 五		wǔ	wu3	1		cinco	five; 5
 看看		kàn kan	kankan40			dar uma olhada	to take a look at; to examine; to survey; (coll.) pretty soon
-历史	歷史	lì shǐ	lishi43	3	s	história (matéria)	history	门,段
+历史	歷史	lì shǐ	lishi43	3	s	história (o passado; a matéria)	history	门,段
 今天		jīn tiān	jintian11	1		hoje	today; the present time; now
 地方		dì fang	difang40	3	s	lugar	area; place; space; room; territory	处,个,块
 地方		dì fāng	difang41	6	s	local; regional	region; regional (away from the central administration); local
@@ -431,7 +431,7 @@
 子		zǐ	zi3			filho, criança; semente, ovo; 1º ramo terrestre (rato)	son; child; seed; egg; small thing; 1st earthly branch: 11 p.m.–1 a.m., midnight, 11th solar month (7th December to 5th January), year of the rat; viscount, fourth of five orders of nobility 五等爵位
 妈	媽	mā	ma1			mãe	ma; mom; mother
 设计	設計	shè jì	sheji44	5	v/s	projetar; design	to design; to plan; design; plan
-大家		dà jiā	dajia41	1		todos vocês	everyone; influential family; great expert
+大家		dà jiā	dajia41	1		todo mundo	everyone; influential family; great expert
 米		mǐ	mi3	3	cl	arroz cru; metro	uncooked rice; meter (unit of length); (slang) Chinese yuan; surname Mi
 意思		yì si	yisi40	2		significado	idea; opinion; meaning; wish; desire; interest; fun; token of appreciation, affection etc; to give as a small token; to do sth as a gesture of goodwill etc	个
 有人		yǒu rén	youren32			alguém; há quem	someone; people; anyone; there is someone there; occupied (as in restroom)
@@ -500,7 +500,7 @@
 喝		hē	he1	1		beber	to drink; variant of 嗬
 喝		hè	he4			gritar (em 喝彩, aplaudir aos gritos)	to shout
 学生	學生	xué shēng	xuesheng21	1		aluno(a)	student; schoolchild
-指		zhǐ	zhi3	4	v	apontar; indicar; dedo	finger; to point at or to; to indicate or refer to; to depend on; to count on; (of hair) to stand on end
+指		zhǐ	zhi3	4	v	apontar; indicar; referir-se a	finger; to point at or to; to indicate or refer to; to depend on; to count on; (of hair) to stand on end
 出去		chū qù	chuqu14	2	v	sair (para lá)	to go out
 情况	情況	qíng kuàng	qingkuang24	4	s	situação; condição	circumstances; state of affairs; situation	个,种
 是不是		shì bu shì	shibushi404			é ou não é?; será que…?	is or isn't; yes or no; whether or not
@@ -863,7 +863,7 @@
 现代	現代	xiàn dài	xiandai44	5	s/adj	moderno; era contemporânea	modern times; modern age; modern era; Hyundai, South Korean company
 委员会	委員會	wěi yuán huì	weiyuanhui324	7	s	comitê; comissão	committee; commission
 来自	來自	lái zì	laizi24	3	v	vir de (origem)	to come from (a place); From: (in email header)
-麻烦	麻煩	má fan	mafan20	4	adj/v/s	incômodo; trabalhoso; incomodar	trouble; inconvenience; inconvenient; troublesome; annoying; to bother sb; to put sb to trouble
+麻烦	麻煩	má fan	mafan20	4	adj/v/s	trabalhoso; incômodo; incomodar	trouble; inconvenience; inconvenient; troublesome; annoying; to bother sb; to put sb to trouble
 雷		léi	lei2	6	s	trovão; mina	thunder; (bound form) (military) mine, as in 地雷 land mine; (coll.) to shock; to stun; to astound; (Tw) (coll.) spoiler; (Tw) (coll.) to reveal plot details to (sb); surname Lei
 达到	達到	dá dào	dadao24	4	v	alcançar; atingir	to reach; to achieve; to attain
 夫		fū	fu1			marido; homem; trabalhador braçal	husband; man; manual worker; conscripted laborer (old)
@@ -1452,7 +1452,7 @@
 谢	謝	xiè	xie4			agradecer; murchar (flor); sobrenome Xie	to thank; (bound form) to apologize; (bound form) to decline; to refuse; (bound form) (of flowers, leaves etc) to wither; surname Xie
 赵	趙	zhào	zhao4			sobrenome Zhao; reino de Zhao	to surpass (old); surname Zhao; one of the seven states during the Warring States period (476–220 BC); the Former Zhao 前赵 (304–329) and Later Zhao 后赵 (319–350), states of the Sixteen Kingdoms
 面	麪/麵	miàn	mian4	2	suf/v/s/cl	face; macarrão; (classificador de coisas planas)	face; side; surface; aspect; top; classifier for objects with flat surfaces such as drums, mirrors, flags etc; variant of 面; flour; noodles; (of food) soft (not crunchy); (slang) (of a person) ineffectual; spineless
-小说	小說	xiǎo shuō	xiaoshuo31	4	s	romance (livro)	novel; fiction	本,部
+小说	小說	xiǎo shuō	xiaoshuo31	4	s	romance; conto; ficção	novel; fiction	本,部
 未来	未來	wèi lái	weilai42	5	adj/s	futuro	future; tomorrow; approaching; coming; pending	个
 实现	實現	shí xiàn	shixian24	5	v	realizar; concretizar	to achieve; to implement; to realize; to bring about
 报告	報告	bào gào	baogao44	5	v/s	relatório; relatar	to inform; to report; to make known; report; speech; talk; lecture	篇,份,个
@@ -1555,7 +1555,7 @@
 依		yī	yi1	7	v/prep	depender; de acordo com	to depend on; to comply with or listen to sb; according to; in the light of
 身边	身邊	shēn biān	shenbian11	3	s	ao lado de alguém; consigo	at one's side; on hand
 架		jià	jia4	5	s/v/cl	suporte; (classificador de aviões e máquinas)	to support; frame; rack; framework; classifier for planes, large vehicles, radios etc
-博士		bó shì	boshi24	4	s	doutor (título)	doctor (as an academic degree); (old) person specialized in a skill or trade; (old) court academician
+博士		bó shì	boshi24	4	s	doutorado; doutor (título)	doctor (as an academic degree); (old) person specialized in a skill or trade; (old) court academician
 瓦		wǎ	wa3	7	s	telha; watt	roof tile; abbr. for 瓦特
 此时	此時	cǐ shí	cishi32	5	s	neste momento	now; this moment
 家庭		jiā tíng	jiating12	4	s	família; lar	family; household	户,个
@@ -1580,7 +1580,7 @@
 力量		lì liàng	liliang44	5	s	força; poder	power; force; strength
 物质	物質	wù zhì	wuzhi44	5	s	matéria; material	matter; substance; material; materialistic	个
 双	雙	shuāng	shuang1	3	cl	par de (sapatos, hashis)	variant of 双; two; double; pair; both; even (number); surname Shuang
-痛苦		tòng kǔ	tongku43	5	adj	sofrimento; doloroso	pain; suffering; painful	个
+痛苦		tòng kǔ	tongku43	5	adj	doloroso, sofrido; sofrimento	pain; suffering; painful	个
 消失		xiāo shī	xiaoshi11	5	v	desaparecer	to disappear; to fade away
 意		yì	yi4			ideia, significado; intenção; Itália (abrev.)	idea; meaning; thought; to think; wish; desire; intention; to expect; to anticipate; Italy; Italian (abbr. for 意大利)
 阶段	階段	jiē duàn	jieduan14	5	s	fase; etapa	stage; section; phase; period	个
@@ -1849,7 +1849,7 @@
 有效		yǒu xiào	youxiao34	4	v	eficaz; válido	effective; in effect; valid
 恨		hèn	hen4	6	v	odiar; ódio	to hate; to regret
 超		chāo	chao1	5	v	ultrapassar; super	to exceed; to overtake; to surpass; to transcend; to pass; to cross; ultra-; super-
-假	叚	jiǎ	jia3	4	adj	falso; férias, folga (jià)	fake; false; artificial; to borrow; if; suppose; variant of 假
+假	叚	jiǎ	jia3	4	adj	falso; de mentira	fake; false; artificial; to borrow; if; suppose; variant of 假
 假		jià	jia4			férias, folga, licença	vacation
 假		gēi	gei1			usado em 假掰	used in 假掰
 最佳		zuì jiā	zuijia41	5	adj	o melhor	optimum; optimal; peak; best (athlete, movie etc)
@@ -1926,7 +1926,7 @@
 因素		yīn sù	yinsu14	5	s	fator	element; factor	个
 联合	聯合	lián hé	lianhe22	5	v/adj	unir; em conjunto	to combine; to join; unite; alliance
 道歉		dào qiàn	daoqian44	4	v	pedir desculpas	to apologize
-足够	足夠	zú gòu	zugou24	5	v	suficiente	enough; sufficient
+足够	足夠	zú gòu	zugou24	5	v	ser suficiente; bastante	enough; sufficient
 著作		zhù zuò	zhuzuo44	6	s	obra; livro	to write; literary work; book; article; writings	部
 指挥	指揮	zhǐ huī	zhihui31	6	v/s	comandar; reger; maestro	to conduct; to command; to direct; conductor (of an orchestra)	个
 人家		rén jia	renjia20	6	pron	os outros; (falando de si: eu)	other people; sb else; he, she or they; I, me (referring to oneself as "one" or "people")
@@ -2086,7 +2086,7 @@
 连续	連續	lián xù	lianxu24	5	v	seguido; contínuo	continuous; in a row; serial; consecutive
 简体	簡體	jiǎn tǐ	jianti33			escrita simplificada	simplified form of Chinese characters, as opposed to traditional form 繁体
 民间	民間	mín jiān	minjian21	6	s	popular; do povo	among the people; popular; folk; non-governmental; involving people rather than governments
-差		chà	cha4	3	adj/v	ruim; faltar; diferença	different; wrong; mistaken; to fall short; to lack; not up to standard; inferior
+差		chà	cha4	3	adj/v	ruim; faltar; ficar abaixo de	different; wrong; mistaken; to fall short; to lack; not up to standard; inferior
 差		chā	cha1			diferença; erro	difference; discrepancy; (math.) difference (amount remaining after a subtraction); (literary) a little; somewhat; slightly
 差		chāi	chai1			enviar em missão; viagem a trabalho (em 出差)	to send (on an errand); (archaic) person sent on such an errand; job; official post
 差		cī	ci1			desigual (em 参差)	used in 参差
@@ -2127,7 +2127,7 @@
 气	氣	qì	qi4	4	s/v	ar; gás; irritar	gas; air; smell; weather; to make angry; to annoy; to get angry; vital energy; qi
 意外		yì wài	yiwai44	5	adj/s	inesperado; acidente	unexpected; accident; mishap	个
 比例		bǐ lì	bili34	5	s	proporção	proportion; scale
-冲突	衝突	chōng tū	chongtu11	6	v	conflito	conflict; to conflict; clash of opposing forces; collision (of interests); contention
+冲突	衝突	chōng tū	chongtu11	6	v	entrar em conflito; conflito	conflict; to conflict; clash of opposing forces; collision (of interests); contention
 回事		huí shì	huishi24			~(antigo) reportar-se ao mestre	(old) to report to one's master
 有所		yǒu suǒ	yousuo33			(antes do verbo) em certa medida	somewhat; to some extent
 宝	寳/寶	bǎo	bao3	5	s	tesouro	variant of 宝; jewel; gem; treasure; precious
@@ -2178,7 +2178,7 @@
 多种	多種	duō zhǒng	duozhong13			vários tipos de	many kinds of; multiple; diverse; multi-
 轻	輕	qīng	qing1	4	adj	leve; de leve	light; easy; gentle; soft; reckless; unimportant; frivolous; small in number; unstressed; neutral; to disparage
 大会	大會	dà huì	dahui44	5	s	assembleia; congresso	general assembly; general meeting; convention	个,届
-遗憾	遺憾	yí hàn	yihan24	5	s/adj	lamentar; que pena; arrependimento	regret; to regret; to be sorry that
+遗憾	遺憾	yí hàn	yihan24	5	s/adj	lamentável, que pena; arrependimento	regret; to regret; to be sorry that
 移动	移動	yí dòng	yidong24	5	v	mover; móvel	to move; movement; migration; mobile; portable
 威		wēi	wei1			poder, imponência	power; might; prestige
 数字	數字	shù zì	shuzi44	4	s	número; dígito; digital	numeral; digit; number; figure; amount; digital (electronics etc)	个
@@ -2193,11 +2193,11 @@
 躺		tǎng	tang3	4	v	deitar-se	to recline; to lie down
 模型		mó xíng	moxing22	6	s	modelo; maquete	model; mold; matrix; pattern
 快速		kuài sù	kuaisu44	4	adj	rápido; veloz	fast; high-speed; rapid
-千万	千萬	qiān wàn	qianwan14	4	adv	de jeito nenhum; por favor (ênfase)	ten million; countless; many; one must by all means
+千万	千萬	qiān wàn	qianwan14	4	adv	sem falta; (com 别/不) de jeito nenhum	ten million; countless; many; one must by all means
 合并	合並/合併	hé bìng	hebing24	6	v	fundir; juntar	variant of 合并; to merge; to annex
 占领	佔領	zhàn lǐng	zhanling43	7	v	ocupar (território)	to capture; to seize; to occupy by force
 协会	協會	xié huì	xiehui24	6	s	associação	an association; a society	个,家
-恭喜		gōng xǐ	gongxi13	5	v	parabéns	to congratulate; (interj.) congratulations!
+恭喜		gōng xǐ	gongxi13	5	v	parabenizar; parabéns!	to congratulate; (interj.) congratulations!
 乔治	喬治	Qiáo zhì	qiaozhi24			~George (nome)	George (name)
 上次		shàng cì	shangci44			da última vez	last time
 谋杀	謀殺	móu shā	mousha21			assassinar; assassinato	to murder; to assassinate; intentional homicide
@@ -2360,7 +2360,7 @@
 联	聯	lián	lian2			unir, ligar; dístico (versos em par)	(bound form) to ally oneself with; to unite; to combine; to join; (bound form) (poetry) antithetical couplet
 聊		liáo	liao2	3	v	bater papo	(coll.) to chat; (literary) temporarily; for a while; (literary) somewhat; slightly; (literary) to depend upon
 带走	帶走	dài zǒu	daizou43			levar embora	to carry; to take away
-黑暗		hēi àn	heian14	6	adj	escuridão; sombrio	dark; darkly; darkness
+黑暗		hēi àn	heian14	6	adj	escuro; sombrio; escuridão	dark; darkly; darkness
 视	眎/眡/視	shì	shi4			olhar; considerar	variant of 视; variant of 示; old variant of 视; (literary, or bound form) to look at
 国会	國會	Guó huì	guohui24			~Parlamento (Reino Unido); Congresso (EUA); Dieta (Japão); Yuan Legislativo (Taiwan)	Parliament (UK); Congress (US); Diet (Japan); Legislative Yuan (Taiwan)
 长大	長大	zhǎng dà	zhangda34			crescer (tornar-se adulto)	to grow up
@@ -2374,7 +2374,7 @@
 巴士		bā shì	bashi14			ônibus	bus (loanword); motor coach
 重点	重點	zhòng diǎn	zhongdian43	4	s/adv	ponto principal; foco	important point; main point; focus; key (project etc); to focus on; to put the emphasis on
 重点	重點	chóng diǎn	chongdian23			recontar (votos etc.)	to recount (e.g. results of election); to re-evaluate
-充满	充滿	chōng mǎn	chongman13	5	v	cheio de	full of; brimming with; very full; permeated
+充满	充滿	chōng mǎn	chongman13	5	v	estar cheio de; encher	full of; brimming with; very full; permeated
 拍摄	拍攝	pāi shè	paishe14	5	v	filmar; fotografar	to take (a picture); to shoot (a film)
 碞		yán	yan2			~penhasco	cliff
 汽车	汽車	qì chē	qiche41	3	s	carro; automóvel	car; automobile; bus	辆
@@ -2394,7 +2394,7 @@
 不满	不滿	bù mǎn	buman43	4	adj	insatisfeito	dissatisfied; discontented; resentful; (before a number) to be less than
 辛苦		xīn kǔ	xinku13	4	adj/v	cansativo; trabalhar duro; obrigado pelo esforço	exhausting; hard; tough; arduous; to work hard; to go to a lot of trouble; hardship(s)
 责任	責任	zé rèn	zeren24	4	s	responsabilidade	responsibility; blame; duty	个
-争议	爭議	zhēng yì	zhengyi14	6	v	polêmica; controvérsia	controversy; dispute; to dispute
+争议	爭議	zhēng yì	zhengyi14	6	v	debater, divergir; polêmica	controversy; dispute; to dispute
 经验	經驗	jīng yàn	jingyan14	4	s	experiência (prática)	experience; to go through; to experience
 晚餐		wǎn cān	wancan31	4	s	jantar	evening meal; dinner	份,顿,次
 一带	一帶	yí dài	yidai24	6	s	região; área em torno	region; area
@@ -2461,7 +2461,7 @@
 号码	號碼	hào mǎ	haoma43	3	s	número (telefone, documento)	number	堆,个
 嘉		jiā	jia1			excelente; elogiar; sobrenome Jia	excellent; auspicious; to praise; to commend; surname Jia
 收拾		shōu shi	shoushi10	4	v	arrumar; organizar	to put in order; to tidy up; to pack; to repair; (coll.) to sort sb out; to fix sb
-排名		pái míng	paiming22	6	v	classificação; ranking	to rank (1st, 2nd etc); ranking
+排名		pái míng	paiming22	6	v	ficar em … lugar; classificação; ranking	to rank (1st, 2nd etc); ranking
 毕业	畢業	bì yè	biye44	4	v	formar-se	graduation; to graduate; to finish school
 猪	豬	zhū	zhu1	5	s	porco	hog; pig; swine	口,头
 迁	遷	qiān	qian1	7	v	mudar-se; transferir	to move; to shift; to change (a position or location etc); to promote
@@ -2647,12 +2647,12 @@
 曲		qǔ	qu3	6	s	canção; melodia	tune; song	支
 曲	麯/麴	qū	qu1			curvo; fermento; sobrenome Qu	bent; crooked; wrong; variant of 曲; fermentation starter; leaven (molds, yeasts or bacteria used in fermenting soy products or brewing etc); surname Qu
 运输	運輸	yùn shū	yunshu41	5	v	transporte; transportar	to transport; to carry; transportation
-困难	困難	kùn nan	kunnan40	4	adj/s	dificuldade; difícil	difficult; challenging; straitened circumstances; difficult situation
+困难	困難	kùn nan	kunnan40	4	adj/s	difícil; dificuldade	difficult; challenging; straitened circumstances; difficult situation
 调整	調整	tiáo zhěng	tiaozheng23	5	v	ajustar; ajuste	to adjust; adjustment; revision	个
 状况	狀況	zhuàng kuàng	zhuangkuang44	5	s	condição; situação	condition; state; situation	个
 返回		fǎn huí	fanhui32	5	v	voltar; retornar	to return to; to come (or go) back
 信仰		xìn yǎng	xinyang43	7	v/s	fé; crença	to believe in (a religion); firm belief; conviction
-不幸		bú xìng	buxing24	5	adj/s	infortúnio; infelizmente	misfortune; adversity; unfortunate; sad; unfortunately	个
+不幸		bú xìng	buxing24	5	adj/s	infeliz; infortúnio	misfortune; adversity; unfortunate; sad; unfortunately	个
 线索	線索	xiàn suǒ	xiansuo43	6	s	pista; fio condutor	trail; clues; thread (of a story)
 源		yuán	yuan2			origem	root; source; origin
 蒋	蔣	Jiǎng	jiang3			~sobrenome Jiang; Chiang Kai-shek	surname Jiang; Chiang Kai-shek 蒋介石
@@ -2729,7 +2729,7 @@
 狼		láng	lang2	6	s	lobo	wolf	匹,只,条
 称作	稱作	chēng zuò	chengzuo14	6	v	ser chamado de	to be called; to be known as
 天使		tiān shǐ	tianshi13	7	s	anjo	angel
-恐惧	恐懼	kǒng jù	kongju34	6	adj	medo; pavor	to be frightened; fear; dread
+恐惧	恐懼	kǒng jù	kongju34	6	adj	com medo; medo; pavor	to be frightened; fear; dread
 任命		rèn mìng	renming44	7	v	nomear	to appoint; (job) appointment	纸
 周围	周圍	zhōu wéi	zhouwei12	4	s	arredores; em volta	environs; surroundings; periphery
 亨利		Hēng lì	hengli14			~Henry (nome); henry (unidade de indutância)	Henry (name); henry (unit of inductance)
@@ -2830,7 +2830,7 @@
 船长	船長	chuán zhǎng	chuanzhang23			capitão (de navio)	captain (of a boat); skipper
 以色列		Yǐ sè liè	yiselie344			~Israel	Israel
 闹	閙/鬧	nào	nao4	5	adj/v	fazer barulho; aprontar	variant of 闹; noisy; cacophonous; to make noise; to disturb; to vent (feelings); to fall ill; to have an attack (of sickness); to go in (for some activity); to joke
-恐怖		kǒng bù	kongbu34	7	adj	terror; assustador	terrible; frightful; frightening; terror; terrorist
+恐怖		kǒng bù	kongbu34	7	adj	assustador; terror	terrible; frightful; frightening; terror; terrorist
 政党	政黨	zhèng dǎng	zhengdang43	7	s	partido político	political party	个
 影片		yǐng piàn	yingpian34	5	s	filme	a copy of a film; film; motion picture; movie; (Tw) video; video clip	部
 挖		wā	wa1	6	v	cavar	to dig; to excavate; to scoop out
@@ -3251,7 +3251,7 @@
 投票		tóu piào	toupiao24	6	v	votar	to vote; vote
 虎		hǔ	hu3			tigre; corajoso	tiger	只
 澳门	澳門	Ào mén	aomen42			~Macau ou Macau, região administrativa especial (RAE) da RPC	Macao or Macau, special administrative region (SAR) of the PRC (abbr. to 澳)
-事物		shì wù	shiwu44	5	s	coisa; objeto	thing; object	个
+事物		shì wù	shiwu44	5	s	coisa; fenômeno (as coisas em geral)	thing; object	个
 别管	別管	bié guǎn	bieguan23			não se meta; não importa (quem, o que)	no matter (who, what etc)
 冯	馮	píng	ping2			~ajudar; atacar; ir despenda; ótimo; variante de 凭	to gallop; to assist; to attack; to wade; great; old variant of 凭
 冯	馮	Féng	feng2			sobrenome Feng	surname Feng
@@ -3329,7 +3329,7 @@
 保佑		bǎo yòu	baoyou34	7	v	abençoar; proteger (divindade)	to bless and protect; blessing
 末		mò	mo4	4	s	final; fim	tip; end; final stage; latter part; inessential detail; powder; dust; opera role of old man
 末		me	me0			variante de 么	variant of 么
-满意	滿意	mǎn yì	manyi34	3	v	satisfeito	satisfied; pleased; to one's satisfaction
+满意	滿意	mǎn yì	manyi34	3	v	ficar satisfeito (com)	satisfied; pleased; to one's satisfaction
 成长	成長	chéng zhǎng	chengzhang23	5	v	crescer; amadurecer	to mature; to grow; growth
 站住		zhàn zhù	zhanzhu44			parado aí!; parar; firmar-se	to stand
 外交		wài jiāo	waijiao41	6	s	diplomacia	diplomacy; diplomatic; foreign affairs	个
@@ -3568,7 +3568,7 @@
 准	準	zhǔn	zhun3	4	adj/adv	exato; permitir	to allow; to grant; in accordance with; in the light of; accurate; standard; definitely; certainly; about to become (bride, son-in-law etc); quasi-; para-
 默		mò	mo4			em silêncio; escrever de memória	silent; to write from memory
 长达	長達	cháng dá	changda22			durar até, com … de extensão	to extend as long as; to lengthen out to
-平衡		píng héng	pingheng22	5	adj/v	equilíbrio; equilibrar	balance; equilibrium
+平衡		píng héng	pingheng22	5	adj/v	equilibrado; equilíbrio; equilibrar	balance; equilibrium
 喊		hǎn	han3	4	v	gritar; chamar	to yell; to shout; to call out for (a person)
 刺激		cì jī	ciji41	5	v/s	estimular; estímulo; emocionante	to provoke; to irritate; to upset; to stimulate; to excite; irritant
 网路	網路	wǎng lù	wanglu34			(Taiwan) rede, internet	network (computer, telecom); Internet; Taiwanese term for 网络
@@ -3716,7 +3716,7 @@
 起源		qǐ yuán	qiyuan32	6	v/s	origem; originar-se	origin; to originate; to come from
 与其	與其	yǔ qí	yuqi32	6	conj	em vez de	rather than... (used in expressions of the form 与其 + {verb1} + 不如 + {verb2} "rather than {verb1}, better to {verb2}")
 误会	誤會	wù huì	wuhui44	4	v/s	mal-entendido; entender mal	to misunderstand; to mistake; misunderstanding	个
-医疗	醫療	yī liáo	yiliao12	5	v	assistência médica	medical treatment
+医疗	醫療	yī liáo	yiliao12	5	v	assistência médica; tratar (doentes)	medical treatment
 变态	變態	biàn tài	biantai44			pervertido, tarado; metamorfose; anormal	to metamorphose (biology); abnormal; perverted; hentai; (slang) pervert
 打败	打敗	dǎ bài	dabai34	4	v	derrotar	to defeat; to overpower; to beat; to be defeated
 延伸		yán shēn	yanshen21	6	v	estender-se	to extend; to spread
@@ -3917,7 +3917,7 @@
 宜		yí	yi2			apropriado; dever; sobrenome Yi	proper; should; suitable; appropriate; surname Yi
 奴隶	奴隸	nú lì	nuli24	7	s	escravo	slave
 改编	改編	gǎi biān	gaibian31	6	v	adaptar (obra); adaptação	to adapt; to rearrange; to revise
-保险	保險	bǎo xiǎn	baoxian33	5	s/adj	seguro	insurance; to insure; safe; secure; be sure; be bound to	份
+保险	保險	bǎo xiǎn	baoxian33	5	s/adj	seguro (de vida, do carro)	insurance; to insure; safe; secure; be sure; be bound to	份
 近年来	近年來	jìn nián lái	jinnianlai422	5		nos últimos anos	for the past few years
 受欢迎	受歡迎	shòu huān yíng	shouhuanying412			ser popular, querido	popular; well-received
 打架		dǎ jià	dajia34	6	v	brigar (fisicamente)	to fight; to scuffle; to come to blows	场
@@ -4018,7 +4018,7 @@
 赐	賜	cì	ci4	7	v	conceder; agraciar	(bound form) to confer; to bestow; to grant; (literary) gift; favor
 高速公路		gāo sù gōng lù	gaosugonglu1414			rodovia, autoestrada	expressway; highway; freeway
 激烈		jī liè	jilie14	5	adj	intenso; acirrado	(of competition or fighting) intense; fierce; (of pain) acute; (of an expression of opinion) impassioned; vehement; (of a course of action) drastic; extreme
-悲伤	悲傷	bēi shāng	beishang11	6	adj	tristeza; triste	sad; sorrowful
+悲伤	悲傷	bēi shāng	beishang11	6	adj	triste; tristeza	sad; sorrowful
 混乱	混亂	hùn luàn	hunluan44	6	adj	caos; confuso	confused; chaotic; disorderly
 财产	財產	cái chǎn	caichan23	6	s	bens; patrimônio	property; assets; estate	笔
 莲	蓮	lián	lian2			lótus	lotus
@@ -4250,11 +4250,11 @@
 搭档	搭檔	dā dàng	dadang14	7	v/s	parceiro; dupla	to cooperate; partner
 英军	英軍	Yīng jūn	yingjun11			~Exército britânico	British army
 降落		jiàng luò	jiangluo44	4	v	pousar; aterrissar	to descend; to land
-游行	遊行	yóu xíng	youxing22	7	v	desfile; passeata	to march; to parade; to demonstrate; procession; march; demonstration; to travel around; to roam
+游行	遊行	yóu xíng	youxing22	7	v	desfilar; fazer passeata; passeata	to march; to parade; to demonstrate; procession; march; demonstration; to travel around; to roam
 屁		pì	pi4			peido; (gíria) besteira, nada	fart; flatulence; nonsense; (usu. in the negative) what; (not) a damn thing
 辐射	輻射	fú shè	fushe24	7	v	radiação; irradiar	radiation
 起诉	起訴	qǐ sù	qisu34	7	v	processar judicialmente	to sue; to bring a lawsuit against; to prosecute
-平等		píng děng	pingdeng23	6	adj	igualdade; igual	equal; equality
+平等		píng děng	pingdeng23	6	adj	igual; igualdade	equal; equality
 彭		Péng	peng2			sobrenome Peng	surname Peng
 司马	司馬	Sī mǎ	sima13			~Ministro da Guerra (título oficial em estados chineses pré-Han); sobrenome de dois caracteres Sima	Minister of War (official title in pre-Han Chinese states); two-character surname Sima
 长得	長得	zhǎng de	zhangde30			ter aparência; crescer	to look (pretty, the same etc)
@@ -4425,7 +4425,7 @@
 瞎		xiā	xia1	7	v/adv	cego; à toa	blind; groundlessly; foolishly; to no purpose
 补	補	bǔ	bu3	6	v	remendar; repor; suplementar	to repair; to patch; to mend; to make up for; to fill (a vacancy); to supplement
 昂		áng	ang2			~levantar; levantar a cabeça; alto; alto humor; subindo	to lift; to raise; to raise one's head; high; high spirits; soaring; expensive
-运算	運算	yùn suàn	yunsuan44	7	v	operação matemática	to perform calculations; (mathematical) operation
+运算	運算	yùn suàn	yunsuan44	7	v	calcular; operação matemática	to perform calculations; (mathematical) operation
 关门	關門	guān mén	guanmen12			fechar (a porta, a loja)	to close a door; to lock a door; (of a shop etc) to close (for the night or permanently)
 通道		tōng dào	tongdao14	6	s	passagem; corredor	(communications) channel; thoroughfare; passage
 眼镜	眼鏡	yǎn jìng	yanjing34	4	s	óculos	spectacles; eyeglasses	副
@@ -4773,7 +4773,7 @@
 恶	惡	ě	e3			usado em 恶心	used in 恶心
 恶	惡	wù	wu4			~odiar; envergonhado; temer; caluniar	to hate; to loathe; ashamed; to fear; to slander
 伊拉克		Yī lā kè	yilake114			~Iraque	Iraq
-援助		yuán zhù	yuanzhu24	7	v	ajuda; auxílio	to help; to support; to aid; aid; assistance
+援助		yuán zhù	yuanzhu24	7	v	ajudar, prestar auxílio; ajuda	to help; to support; to aid; aid; assistance
 克拉		kè lā	kela41			~quilate (massa) (estrangeirismo)	carat (mass) (loanword)
 统治者	統治者	tǒng zhì zhě	tongzhizhe343			~governante	ruler
 祝贺	祝賀	zhù hè	zhuhe44	4	v	parabenizar; felicitar	to congratulate; congratulations	个
@@ -4849,11 +4849,11 @@
 认出	認出	rèn chū	renchu41			reconhecer	recognition; to recognize
 情节	情節	qíng jié	qingjie22	6	s	enredo; trama	circumstances; plot; storyline
 应当	應當	yīng dāng	yingdang11	5	v	deveria; deve	should; ought to
-沉默		chén mò	chenmo24	5	v	silêncio; calado	taciturn; uncommunicative; silent
+沉默		chén mò	chenmo24	5	v	ficar calado; silêncio	taciturn; uncommunicative; silent
 老人		lǎo rén	laoren32	3	s	pessoa idosa	old man or woman; the elderly; one's aged parents or grandparents
 牙齿	牙齒	yá chǐ	yachi23	5	s	dente	tooth; dental	颗
 数百	數百	shù bǎi	shubai43			~várias centenas	several hundred
-研发	研發	yán fā	yanfa21	5	v	pesquisa e desenvolvimento	research and development; to develop
+研发	研發	yán fā	yanfa21	5	v	pesquisar e desenvolver (P&D)	research and development; to develop
 净	凈/淨	jìng	jing4	6	adj/adv	limpo; líquido (peso); só	variant of 净; clean; completely; only; net (income, exports etc); (Chinese opera) painted face male role
 各类	各類	gè lèi	gelei44			~todas as categorias	all categories
 议题	議題	yì tí	yiti42	7	s	tema de discussão	topic of discussion; topic; subject; issue (under discussion)	项
@@ -5082,7 +5082,7 @@
 今早		jīn zǎo	jinzao13			~esta manhã	this morning
 生态	生態	shēng tài	shengtai14	6	s	ecologia; ecossistema	ecology (the study of interactions between organisms and their environment); ecological state (the condition or health of a natural environment)
 脱掉	脫掉	tuō diào	tuodiao14			~remover; decolar; despir-se; descartar; derramar; sair	to remove; to take off; to strip off; to discard; to shed; to come off; to fall off
-地震		dì zhèn	dizhen44	5	v	terremoto	earthquake
+地震		dì zhèn	dizhen44	5	v	haver terremoto; terremoto	earthquake
 保密		bǎo mì	baomi34	7	v	guardar segredo	to keep sth confidential; to maintain secrecy
 大海		dà hǎi	dahai43			~O mar; o oceano	sea; ocean
 流动	流動	liú dòng	liudong24	6	v	fluir; circular	to flow; to circulate; to go from place to place; to be mobile; (of assets) liquid
@@ -5137,7 +5137,7 @@
 情感		qíng gǎn	qinggan23	5	s	emoção; sentimento	feeling; emotion; to move (emotionally)
 误	誤	wù	wu4	6	v	erro; por engano; perder (hora)	mistake; error; to miss; to harm; to delay; to neglect; mistakenly
 少数民族	少數民族	shǎo shù mín zú	shaoshuminzu3422			~minoria étnica	ethnic minority
-绝望	絕望	jué wàng	juewang24	6	v	desespero; desesperado	to despair; to give up all hope; desperate; desperation
+绝望	絕望	jué wàng	juewang24	6	v	perder a esperança; desespero	to despair; to give up all hope; desperate; desperation
 频繁	頻繁	pín fán	pinfan22	6	adj	frequente	frequently; often
 派出		pài chū	paichu41			~enviar; despachar	to send; to dispatch
 想不到		xiǎng bu dào	xiangbudao304			~inesperado; difícil de imaginar; não me ocorreu; quem poderia ter pensado que	unexpected; hard to imagine; it had not occurred to me; who could have thought that
@@ -5145,7 +5145,7 @@
 柏林		Bó lín	bolin22			~Berlim, capital da Alemanha	Berlin, capital of Germany
 艺人	藝人	yì rén	yiren42	6	s	artista	performing artist; actor
 军人	軍人	jūn rén	junren12	6	s	militar; soldado	serviceman; soldier; military personnel
-冲击	沖擊/衝擊	chōng jī	chongji11	6	v	impacto; choque	variant of 冲击; to attack; to batter; (of waves) to pound against; shock; impact
+冲击	沖擊/衝擊	chōng jī	chongji11	6	v	impactar, abalar; impacto	variant of 冲击; to attack; to batter; (of waves) to pound against; shock; impact
 心灵	心靈	xīn líng	xinling12	6	s	alma; espírito	bright; smart; quick-witted; heart; thoughts; spirit
 山区	山區	shān qū	shanqu11	5	s	região montanhosa	mountain area	个
 迷		mí	mi2	5	v	fã; ficar fascinado; perder-se	to bewilder; crazy about; fan; enthusiast; lost; confused
@@ -5380,7 +5380,7 @@
 弟子		dì zǐ	dizi43	7	s	discípulo	disciple; follower
 澳洲		Ào zhōu	aozhou41			~Austrália	Australia (abbr. for 澳大利亚洲)
 安慰		ān wèi	anwei14	5	v/adj	consolar; consolo	to comfort; to console
-祭祀		jì sì	jisi44	7	v	ritual de oferendas	to offer sacrifices to the gods or ancestors
+祭祀		jì sì	jisi44	7	v	fazer oferendas (a deuses, antepassados)	to offer sacrifices to the gods or ancestors
 宏		hóng	hong2			~ótimo; magnífico; macro (informática); a macro	great; magnificent; macro (computing); macro-
 吞		tūn	tun1	6	v	engolir	to swallow; to take
 链	鏈	liàn	lian4			~corrente; cabo (unidade de comprimento: 100 braças, cerca de 185 m); corrente (unidade de comprimento: 66 pés, cerca de 20 m); acorrentar	chain; cable (unit of length: 100 fathoms, about 185 m); chain (unit of length: 66 feet, about 20 m); to chain; to enchain
@@ -5419,7 +5419,7 @@
 过度	過度	guò dù	guodu44	5	adj	excessivo	excessive; over-; excess; going too far; extravagant; intemperate; overdue
 软	軟/輭	ruǎn	ruan3	5	adj	macio; mole	soft; flexible; variant of 软
 跑道		pǎo dào	paodao34	5	s	pista (corrida, avião)	athletic track; track; runway (i.e. airstrip)
-烦恼	煩惱	fán nǎo	fannao23	4	adj	preocupação; aflito	to be worried; to be distressed; worries
+烦恼	煩惱	fán nǎo	fannao23	4	adj	preocupado, aflito; preocupação	to be worried; to be distressed; worries
 九龙	九龍	Jiǔ lóng	jiulong32			~distrito de Kowloon de Hong Kong	Kowloon district of Hong Kong
 传输	傳輸	chuán shū	chuanshu21	6	v	transmitir (dados)	to transmit; transmission
 坚	堅	jiān	jian1			~forte; sólido; firme; inflexível; resoluto	strong; solid; firm; unyielding; resolute
@@ -5505,7 +5505,7 @@
 哩		lǐ	li3			~quilômetro	mile
 哩		li	li0			~(partícula final modal semelhante a ou)	(modal final particle similar to 呢 or 啦)
 福州		Fú zhōu	fuzhou21			ver 福州市	see 福州市
-科研		kē yán	keyan12	5	v	pesquisa científica	(scientific) research
+科研		kē yán	keyan12	5	v	fazer pesquisa científica	(scientific) research
 布鲁斯	布魯斯	bù lǔ sī	bulusi431			~blues (música) (estrangeirismo)	blues (music) (loanword)
 获取	獲取	huò qǔ	huoqu43	4	v	obter; adquirir	to gain; to get; to acquire
 定居		dìng jū	dingju41	7	v	fixar residência	to settle (in some city, country etc); to take up residence
@@ -5744,7 +5744,7 @@
 上周		shàng zhōu	shangzhou41			~semana passada	last week
 画家	畫家	huà jiā	huajia41	3	s	pintor(a)	painter	个
 碧		bì	bi4			~jade verde; verde azulado; azul; jade	green jade; bluish green; blue; jade
-竞赛	競賽	jìng sài	jingsai44	6	v	competição; concurso	to compete; to race; contest; competition; match; race
+竞赛	競賽	jìng sài	jingsai44	6	v	competir; competição; concurso	to compete; to race; contest; competition; match; race
 连任	連任	lián rèn	lianren24	7	v	ser reeleito	to continue in (a political) office; to serve for another term of office
 喽	嘍	lóu	lou2			~(em compostos) subordinados em uma gangue de bandidos	(bound form) subordinates in a gang of bandits
 喽	嘍	lou	lou0			~(partículas finais equivalentes a); (partícula chamando a atenção para, ou levemente aviso de, uma situação)	(final particle equivalent to 了); (particle calling attention to, or mildly warning of, a situation)
@@ -5793,13 +5793,13 @@
 上映		shàng yìng	shangying44	7	v	estrear (filme)	to screen; to show (a movie)
 不动	不動	bú dòng	budong24			~imóvel	motionless
 分区	分區	fēn qū	fenqu11			~área alocada (para habitação, indústria, etc.); distrito	allocated area (for housing, industry etc); district
-卫生	衛生	wèi shēng	weisheng41	4	adj/s	higiene; limpo	hygienic; sanitary; hygiene; sanitation
+卫生	衛生	wèi shēng	weisheng41	4	adj/s	higiênico, limpo; higiene	hygienic; sanitary; hygiene; sanitation
 侠	俠	xiá	xia2			~cavaleiro-errante; corajoso e cavalheiroso; herói	knight-errant; brave and chivalrous; hero; heroic
 僵尸	殭屍	jiāng shī	jiangshi11			~vampira chinês; zumbi	gyonshi; jiang shi; Chinese vampire; zombie
 发售	發售	fā shòu	fashou14			~vender	to sell
 胃		wèi	wei4	5	s	estômago	stomach	个
 变量	變量	biàn liàng	bianliang44			~variável (matemática)	variable (math.)
-认知	認知	rèn zhī	renzhi41	6	v	cognição; percepção	cognition; cognitive; understanding; perception; awareness; to be cognizant of; to recognize; to realize
+认知	認知	rèn zhī	renzhi41	6	v	conhecer, compreender; cognição	cognition; cognitive; understanding; perception; awareness; to be cognizant of; to recognize; to realize
 每周	每週	měi zhōu	meizhou31			~todas as semanas	every week
 语音	語音	yǔ yīn	yuyin31	5	s	áudio; mensagem de voz; fonética	speech sounds; pronunciation; colloquial (rather than literary) pronunciation of a Chinese character; phonetic; audio; voice; (Internet) to voice chat; voice message
 牛仔		niú zǎi	niuzai23			~cowboy	cowboy
@@ -5865,7 +5865,7 @@
 谢天谢地	謝天謝地	xiè tiān xiè dì	xietianxiedi4144			~(expressão) graças a Deus	(idiom) thank goodness
 琼	瓊	qióng	qiong2			~jaspe; belíssimo; belo; requintado (por exemplo, vinho, comida)	jasper; fine jade; beautiful; exquisite (e.g. wine, food); abbr. for Hainan province; abbr. for Hainan Province 海南
 更改		gēng gǎi	genggai13	7	v	alterar	to alter
-标	標	biāo	biao1	7	v	marca; rótulo; licitação	mark; sign; label; to mark with a symbol, label, lettering etc; to bear (a brand name, registration number etc); prize; award; bid; target; quota; (old) the topmost branches of a tree; visible symptom; classifier for military units
+标	標	biāo	biao1	7	v	marcar; marca; licitação	mark; sign; label; to mark with a symbol, label, lettering etc; to bear (a brand name, registration number etc); prize; award; bid; target; quota; (old) the topmost branches of a tree; visible symptom; classifier for military units
 鲨鱼	鯊魚	shā yú	shayu12	6	s	tubarão	shark
 相连	相連	xiāng lián	xianglian12	6	v	estar ligado	to link; to join; link; connection
 肌肉		jī ròu	jirou14	5	s	músculo	muscle; flesh
@@ -5919,7 +5919,7 @@
 隔		gé	ge2	5	v	separar; a cada (intervalo)	to separate; to partition; to stand or lie between; at a distance from; after or at an interval of
 高层	高層	gāo céng	gaoceng12	6	s/adj	andar alto; alto escalão	high-rise; high level; high class
 听话	聽話	tīng huà	tinghua14	6	adj	obediente	to do what one is told; obedient
-个别	個別	gè bié	gebie42	5	adv/adj	alguns poucos; isolado	individually; one by one; just one or two; exceptional; rare
+个别	個別	gè bié	gebie42	5	adv/adj	alguns poucos; individual	individually; one by one; just one or two; exceptional; rare
 手套		shǒu tào	shoutao34	5	s	luva	glove; mitten	双,只
 歇		xiē	xie1	6	v	descansar	to rest; to take a break; to stop; to halt; (dialect) to sleep; a moment; a short while
 人均		rén jūn	renjun21	6	v	per capita	per capita
@@ -5951,7 +5951,7 @@
 冈	岡	gāng	gang1			morro, serra	ridge; mound
 藩		fān	fan1			~cerca; sebe; (literário) tela; barreira; estado vassalo	fence; hedge; (literary) screen; barrier; vassal state
 约定	約定	yuē dìng	yueding14	5	v	combinar; combinado	to agree on sth (after discussion); to conclude a bargain; to arrange; to promise; to stipulate; to make an appointment; stipulated (time, amount, quality etc); an arrangement; a deal; appointment; undertaking; commitment; understanding
-剩余	剩餘	shèng yú	shengyu42	6	v	restante; sobra	remainder; surplus
+剩余	剩餘	shèng yú	shengyu42	6	v	sobrar, restar; sobra	remainder; surplus
 仅供	僅供	jǐn gōng	jingong31			~apenas para	only for
 胸	胷	xiōng	xiong1	6	s	peito	variant of 胸; chest; bosom; heart; mind; thorax
 定理		dìng lǐ	dingli43			~o teorema	theorem
@@ -5974,7 +5974,7 @@
 脾气	脾氣	pí qi	piqi20	4	s	temperamento; gênio	character; temperament; disposition; bad temper	股
 省级	省級	shěng jí	shengji32			~(administrativo) nível de província	(administrative) province-level
 陆地	陸地	lù dì	ludi44	5	s	terra firme	dry land (as opposed to the sea)
-荣耀	榮耀	róng yào	rongyao24	7	adj	glória	honor; glory
+荣耀	榮耀	róng yào	rongyao24	7	adj	glorioso; glória	honor; glory
 政治局		zhèng zhì jú	zhengzhiju442			~politburo	politburo
 疾		jí	ji2			~(em compostos) doença; doença; (em compostos) rápido; (literário) odiar; abominar	(bound form) disease; ailment; (bound form) swift; (literary) to hate; to abhor
 傻子		shǎ zi	shazi30			~idiota	idiot; fool
@@ -6347,7 +6347,7 @@
 远远	遠遠	yuǎn yuǎn	yuanyuan33			~distante; de longe	distant; by far
 占地		zhàn dì	zhandi44			~ocupar espaço; ocupar (espaço)	to take up space; to occupy (space)
 从小	從小	cóng xiǎo	congxiao23	2	adv	desde pequeno	from childhood; from a young age
-欢乐	歡樂	huān lè	huanle14	6	adj	alegria; alegre	gaiety; gladness; glee; merriment; pleasure; happy; joyous; gay
+欢乐	歡樂	huān lè	huanle14	6	adj	alegre; alegria	gaiety; gladness; glee; merriment; pleasure; happy; joyous; gay
 开通	開通	kāi tōng	kaitong11	5	v	ativar; abrir (linha, serviço)	to open (a new road or railway line); to set up (a hotline); to launch (a service); to subscribe to (a members-only service)
 开通	開通	kāi tong	kaitong10			~mente aberta	open-minded
 治理		zhì lǐ	zhili43	6	v	administrar; recuperar (ambiente)	to govern; to administer; to manage; to control; governance
@@ -6397,7 +6397,7 @@
 宽恕	寬恕	kuān shù	kuanshu14	7	v	perdoar	to forgive; forgiveness
 欧美	歐美	Ōu Měi	oumei13			~Europa e América; o Ocidente	Europe and America; the West
 杯子		bēi zi	beizi10	1		copo	cup; glass	个,只
-太平		tài píng	taiping42	7	adj	paz; paz e tranquilidade	peace and security; place name
+太平		tài píng	taiping42	7	adj	pacífico, em paz; paz	peace and security; place name
 女神		nǚ shén	nushen32			~deusa; ninfa	goddess; nymph
 幻觉	幻覺	huàn jué	huanjue42	7	s	alucinação; ilusão	illusion; hallucination; figment of one's imagination
 姓名		xìng míng	xingming42	2	s	nome completo	surname and given name; full name
@@ -6464,7 +6464,7 @@
 荒唐		huāng táng	huangtang12	7	adj	disparatado	beyond belief; preposterous; absurd; intemperate; dissipated
 史称	史稱	shǐ chēng	shicheng31			~ser conhecido pela história	to be known to history as
 干预	干預	gān yù	ganyu14	7	v	intervir	to meddle; to intervene; intervention
-巧合		qiǎo hé	qiaohe32	7	adj	coincidência	coincidence; coincidental; to coincide
+巧合		qiǎo hé	qiaohe32	7	adj	coincidente; coincidência	coincidence; coincidental; to coincide
 酶		méi	mei2			~enzima; fermento	enzyme; ferment
 伴随	伴隨	bàn suí	bansui42	6	v	acompanhar; vir junto com	to accompany; to follow; to occur together with; concomitant
 弦		xián	xian2	7	s	corda (de instrumento)	bow string; string of musical instrument; watchspring; chord (segment of curve); hypotenuse	根
@@ -6595,7 +6595,7 @@
 借此	藉此	jiè cǐ	jieci43			~usando isso como pretexto; assim	using this as a pretext; thereby
 花钱	花錢	huā qián	huaqian12			~gastar dinheiro	to spend money
 发育	發育	fā yù	fayu14	6	v	desenvolver-se (corpo)	to develop; to mature; growth; development; (sexually) mature
-变动	變動	biàn dòng	biandong44	5	v	alteração; mudança	to change; to fluctuate; change; fluctuation
+变动	變動	biàn dòng	biandong44	5	v	mudar; alteração	to change; to fluctuate; change; fluctuation
 姿势	姿勢	zī shì	zishi14	5	s	postura; posição	posture; position
 消费者	消費者	xiāo fèi zhě	xiaofeizhe143	5	s	consumidor	consumer
 扮		bàn	ban4	7	v	fantasiar-se; fazer o papel de	to disguise oneself as; to dress up; to play (a role); to put on (an expression)
@@ -6702,10 +6702,10 @@
 发掘	發掘	fā jué	fajue12	7	v	escavar; descobrir (talento)	to excavate; to explore; (fig.) to unearth; to tap into
 议席	議席	yì xí	yixi42			~assento em um parlamento ou assembleia legislativa	seat in a parliament or legislative assembly
 位子		wèi zi	weizi40	7	s	lugar; assento	place; seat
-疼痛		téng tòng	tengtong24	5	adj	dor	pain; (of a body part) to be painful; to be sore; to hurt; (of a person) to be in pain
+疼痛		téng tòng	tengtong24	5	adj	dolorido; dor	pain; (of a body part) to be painful; to be sore; to hurt; (of a person) to be in pain
 左派		zuǒ pài	zuopai34			~(política) esquerda; esquerda	(political) left; left wing; leftist
 带回	帶回	dài huí	daihui42			~trazer de volta	to bring back
-过渡	過渡	guò dù	guodu44	6	v	transição	to cross over (by ferry); transition; interim; caretaker (administration)
+过渡	過渡	guò dù	guodu44	6	v	fazer a transição; transição	to cross over (by ferry); transition; interim; caretaker (administration)
 部位		bù wèi	buwei44	6	s	parte (do corpo)	part (esp. of the body, but also of a vegetable, e.g. the root, or a garment, e.g. the sleeve, etc)
 全线	全線	quán xiàn	quanxian24			~toda a frente (em uma guerra); comprimento total (de uma linha rodoviária ou ferroviária)	the whole front (in a war); the whole length (of a road or railway line)
 季节	季節	jì jié	jijie42	3	s	estação do ano	time; season; period	个
@@ -6748,7 +6748,7 @@
 驱动	驅動	qū dòng	qudong14	7	v	impulsionar; driver	to drive; to propel; drive (vehicle wheel); drive mechanism (tape or disk); device driver (computing software)
 亲人	親人	qīn rén	qinren12	5	s	parente próximo; ente querido	one's close relatives
 电池	電池	diàn chí	dianchi42	5	s	pilha; bateria	battery; electric cell	节,组
-分歧		fēn qí	fenqi12	7	adj/s	divergência	divergent; difference (of opinion, position); disagreement; (math.) bifurcation
+分歧		fēn qí	fenqi12	7	adj/s	divergente; divergência	divergent; difference (of opinion, position); disagreement; (math.) bifurcation
 许可	許可	xǔ kě	xuke33	6	v	permissão; permitir	to allow; to permit
 各级	各級	gè jí	geji42			~todos os níveis	all levels
 介		jiè	jie4			~introduzir; deitar-se entre; entre; a concha; armadura	to introduce; to lie between; between; shell; armor
@@ -6811,7 +6811,7 @@
 利润	利潤	lì rùn	lirun44	5	s	lucro	profits
 意识形态	意識形態	yì shí xíng tài	yishixingtai4224			~a ideologia	ideology
 海域		hǎi yù	haiyu34	6	s	área marítima	sea area; territorial waters; maritime space
-面试	面試	miàn shì	mianshi44	4	v	entrevista (de emprego)	to be interviewed (as a candidate); interview
+面试	面試	miàn shì	mianshi44	4	v	fazer entrevista (de emprego); entrevista	to be interviewed (as a candidate); interview
 路段		lù duàn	luduan44	7	s	trecho da via	stretch of road; section of a highway or railway
 信念		xìn niàn	xinnian44	6	s	crença; convicção	faith; belief; conviction
 准时	準時	zhǔn shí	zhunshi32	4	adj	pontual; no horário	on time; punctual; on schedule
@@ -7137,7 +7137,7 @@
 新生		xīn shēng	xinsheng11	7	adj/s	calouro; recém-nascido; vida nova	new; newborn; emerging; nascent; rebirth; regeneration; new life; new student
 街区	街區	jiē qū	jiequ11			~bloqueio; bairro	block; neighborhood
 小岛	小島	xiǎo dǎo	xiaodao33			ilhota	isle; Kojima (Japanese surname and place name)
-诉讼	訴訟	sù sòng	susong44	7	v	processo judicial	lawsuit
+诉讼	訴訟	sù sòng	susong44	7	v	mover processo; processo judicial	lawsuit
 焦点	焦點	jiāo diǎn	jiaodian13	6	s	foco; centro das atenções	(lit. and fig.) focal point; focus
 写下	寫下	xiě xià	xiexia34			escrever, anotar	to write down
 谈到	談到	tán dào	tandao24			~referir-se; falar	to refer to; to speak about; to talk about
@@ -7221,7 +7221,7 @@
 询问	詢問	xún wèn	xunwen24	5	v	perguntar; consultar	to inquire
 乱来	亂來	luàn lái	luanlai42			~agir de forma imprudente; brincar	to act recklessly; to mess around
 雕刻		diāo kè	diaoke14	7	v/s	esculpir; entalhe	to carve; to engrave; carving
-昏迷		hūn mí	hunmi12	7	v	em coma; inconsciente	to lose consciousness; to be in a coma; stupor; coma; stunned; disoriented
+昏迷		hūn mí	hunmi12	7	v	ficar em coma; perder a consciência	to lose consciousness; to be in a coma; stupor; coma; stunned; disoriented
 汽油		qì yóu	qiyou42	5	s	gasolina	gasoline
 同步		tóng bù	tongbu24	7	v	sincronizar; simultâneo	synchronous; to synchronize; to keep step with
 廊		láng	lang2			~corredor; varanda	corridor; veranda; porch
@@ -7256,7 +7256,7 @@
 犹豫	猶豫	yóu yù	youyu24	5	adj	hesitar	to hesitate
 窝	窩	wō	wo1	7	s/v/cl	ninho; toca	nest; pit or hollow on the human body; lair; den; place; to harbor or shelter; to hold in check; to bend; classifier for litters and broods
 球迷		qiú mí	qiumi22	4	s	torcedor; fã de futebol	fan (ball sports)	个
-腐败	腐敗	fǔ bài	fubai34	7	adj/v	corrupção; podre	corruption; to corrupt; to rot; rotten
+腐败	腐敗	fǔ bài	fubai34	7	adj/v	corrupto; podre; corrupção	corruption; to corrupt; to rot; rotten
 表述		biǎo shù	biaoshu34	7	v	formular; expor	to express; to articulate; to formulate
 淹死		yān sǐ	yansi13			~afogar-se	to drown
 谱	譜	pǔ	pu3	7	s/v	partitura; registro	chart; list; table; register; score (music); spectrum (physics); to set to music
@@ -7530,7 +7530,7 @@
 怪人		guài rén	guairen42			~pessoa estranha; excêntrico	strange person; eccentric
 歌唱		gē chàng	gechang14	6	v	cantar; celebrar	to sing
 考量		kǎo liáng	kaoliang32	7	v	ponderar	to consider; to give serious consideration to sth; consideration
-衰落		shuāi luò	shuailuo14	7	v	declínio	to fall; to drop; to decline; to deteriorate; to go downhill
+衰落		shuāi luò	shuailuo14	7	v	entrar em declínio; declínio	to fall; to drop; to decline; to deteriorate; to go downhill
 问候	問候	wèn hòu	wenhou44	7	v	cumprimentar; saudação	to give one's respects; to send a greeting; (fig.) (coll.) to make offensive reference to (somebody dear to the person to whom one is speaking)
 豫		yù	yu4			~feliz; despreocupado; à sua vontade; variante de 预; variante de 与	happy; carefree; at one's ease; variant of 预; old variant of 与; abbr. for Henan province 河南 in central China
 古巴		Gǔ bā	guba31			~Cuba	Cuba
@@ -7646,7 +7646,7 @@
 等同		děng tóng	dengtong32			~equiparar; igual a	to equate; equal to
 营养	營養	yíng yǎng	yingyang23	5	s	nutrição; nutrientes	nutrition; nourishment	种
 十字架		shí zì jià	shizijia244			~cruz; crucifixo; jugo, é preciso suportar	cross; crucifix; yoke one has to endure
-下游		xià yóu	xiayou42	7	s	curso inferior (rio); downstream	lower reaches (of a river); lower level; lower echelon; downstream
+下游		xià yóu	xiayou42	7	s	curso inferior (de um rio); etapa final (da cadeia produtiva)	lower reaches (of a river); lower level; lower echelon; downstream
 狡猾		jiǎo huá	jiaohua32	7	adj	astuto; malandro	crafty; cunning; sly
 路过	路過	lù guò	luguo44	4	v	passar por	to pass by or through
 仿宋		fǎng Sòng	fangsong34			~imitação Tipo de letra da dinastia da canção	imitation Song dynasty typeface; Fangsong font
@@ -7727,7 +7727,7 @@
 房租		fáng zū	fangzu21	4	s	aluguel (da casa)	rent for a room or house
 子弟		zǐ dì	zidi34	7	s	filhos; jovens da família	child; the younger generation
 瀑布		pù bù	pubu44	7	s	cachoeira	waterfall
-上游		shàng yóu	shangyou42	7	s	curso superior (rio); upstream	upper reaches (of a river); upper level; upper echelon; upstream
+上游		shàng yóu	shangyou42	7	s	curso superior (de um rio); etapa inicial (da cadeia produtiva)	upper reaches (of a river); upper level; upper echelon; upstream
 滋味		zī wèi	ziwei14	7	s	gosto; sensação	taste; flavor; feeling
 忏悔	懺悔	chàn huǐ	chanhui43			~arrepender-se; (religião) confessar	to repent; (religion) to confess
 南海		Nán Hǎi	nanhai23			~Mar da China Meridional; ver 南海区	South China Sea; see 南海区
@@ -7822,7 +7822,7 @@
 下流		xià liú	xialiu42			~curso inferior de um rio; classe baixa; média e humilde; vulgar; obsceno	lower course of a river; low-class; mean and lowly; vulgar; obscene
 漏		lòu	lou4	5	v	vazar; deixar passar	to leak; to divulge; to leave out by mistake; waterclock or hourglass (old)
 贝多芬	貝多芬	Bèi duō fēn	beiduofen411			~Ludwig van Beethoven (1770-1827), compositor alemão	Ludwig van Beethoven (1770-1827), German composer
-狂欢	狂歡	kuáng huān	kuanghuan21	7	v	folia; farra	party; carousal; hilarity; merriment; whoopee; to carouse
+狂欢	狂歡	kuáng huān	kuanghuan21	7	v	festejar com euforia; folia	party; carousal; hilarity; merriment; whoopee; to carouse
 家具		jiā jù	jiaju14	4	s	móveis	furniture	件,套
 寺院		sì yuàn	siyuan44			~claustro; templo; mosteiro	cloister; temple; monastery	座
 教室		jiào shì	jiaoshi44	2		sala de aula	classroom	间
@@ -7851,7 +7851,7 @@
 枪击	槍擊	qiāng jī	qiangji11			~disparar com uma arma; incidente de tiroteio	to shoot with a gun; shooting incident
 二八		èr bā	erba41			~dezesseis	16; sixteen
 供给	供給	gōng jǐ	gongji13	6	v	fornecer; oferta	to furnish; to provide; supply (as in supply and demand)
-恐慌		kǒng huāng	konghuang31	7	adj	pânico	panic; panicky; panic-stricken
+恐慌		kǒng huāng	konghuang31	7	adj	em pânico; pânico	panic; panicky; panic-stricken
 入选	入選	rù xuǎn	ruxuan43	6	v	ser selecionado	to be included among those selected for
 插手		chā shǒu	chashou13	7	v	meter-se em	to get involved in; to meddle; interference
 制品	製品	zhì pǐn	zhipin43	6	s	produto manufaturado	products; goods
@@ -7955,7 +7955,7 @@
 马克思主义	馬克思主義	Mǎ kè sī zhǔ yì	makesizhuyi34134			~marxismo	Marxism
 齿	齒	chǐ	chi3			~dente	tooth	颗
 优雅	優雅	yōu yǎ	youya13	7	adj	elegante	grace; graceful
-幽默		yōu mò	youmo14	4	adj	humor; engraçado	(loanword) humor; humorous
+幽默		yōu mò	youmo14	4	adj	bem-humorado; engraçado	(loanword) humor; humorous
 打猎	打獵	dǎ liè	dalie34	7	v	caçar	to go hunting
 河道		hé dào	hedao24			~curso do rio; canal do rio	river course; river channel
 老弟		lǎo dì	laodi34			~(forma afetuosa de endereço para um homem que não é muito mais jovem do que você) meu filho; velho amigo	(affectionate form of address for a male who is not very much younger than oneself) my boy; old pal
@@ -8310,13 +8310,13 @@
 谜	謎	mí	mi2	7	s	enigma	riddle
 谜	謎	mèi	mei4			~ver 谜儿; enigma	see 谜儿, riddle
 抵		dǐ	di3	7	v	chegar a; resistir; equivaler	to press against; to support; to prop up; to resist; to withstand; to be equal to; to match; to balance; to offset; to mortgage; to make up for; to compensate for; to arrive at; to reach
-痒	癢	yǎng	yang3	6	adj	coçar; coceira	variant of 痒; to itch; to tickle
+痒	癢	yǎng	yang3	6	adj	que coça; coceira	variant of 痒; to itch; to tickle
 咒	呪	zhòu	zhou4			~encantamento; feitiço mágico; maldição; insultar	variant of 咒; incantation; magic spell; curse; malediction; to revile; to put a curse on sb
 非要		fēi yào	feiyao14			~querer absolutamente; insistir (fazer alguma coisa)	to want absolutely; to insist on (doing sth)
 劫	刦/刧/刼	jié	jie2	7	v	assaltar; desgraça	variant of 劫; to rob; to plunder; to seize by force; to coerce; calamity; abbr. for kalpa 劫波
 鼻		bí	bi2			~nariz	nose
 宝贵	寶貴	bǎo guì	baogui34	5	adj	precioso	valuable; precious; to value; to treasure; to set store by
-慈善		cí shàn	cishan24	7	adj	caridade	benevolent; charitable
+慈善		cí shàn	cishan24	7	adj	caridoso; beneficente	benevolent; charitable
 介于	介於	jiè yú	jieyu42	7	v	ficar entre	between; intermediate; to lie between
 派克		Pài kè	paike44			~Pike ou Peck (nome); Parker Pen Company [em inglês]	Pike or Peck (name); Parker Pen Company
 储量	儲量	chǔ liàng	chuliang34	7	s	volume de reservas	remaining quantity; reserves (of natural resources, oil etc)
@@ -8539,7 +8539,7 @@
 蹲下		dūn xià	dunxia14			~agachar	to squat down; to crouch
 雇佣	僱傭/雇傭	gù yōng	guyong41	7	v	empregar; contratar	to employ; to hire
 远东	遠東	Yuǎn dōng	yuandong31			~Extremo Oriente (estrangeirismo)	Far East (loanword)
-饥饿	飢餓	jī è	jie14	6	adj	fome; faminto	hunger; starvation; famine
+饥饿	飢餓	jī è	jie14	6	adj	faminto; fome	hunger; starvation; famine
 行程		xíng chéng	xingcheng22	5	s	itinerário; trajeto	journey; travel route; itinerary; distance of travel; course (of history); stroke (of a piston); (Tw) (computing) process
 公投		gōng tóu	gongtou12			~referendo	referendum (abbr. for 公民投票)
 不快		bú kuài	bukuai24			~infeliz; em espíritos baixos; (de uma faca) não afiada	unhappy; in low spirits; (of a knife) not sharp
@@ -8636,7 +8636,7 @@
 合称	合稱	hé chēng	hecheng21			~termo comum; termo geral	common term; general term
 学士	學士	xué shì	xueshi24	7	s	bacharel	bachelor's degree; person holding a university degree
 容许	容許	róng xǔ	rongxu23	7	v	permitir	to permit; to allow
-羞耻	羞恥	xiū chǐ	xiuchi13	7	adj	vergonha	(a feeling of) shame
+羞耻	羞恥	xiū chǐ	xiuchi13	7	adj	envergonhado; vergonha	(a feeling of) shame
 踏		tà	ta4	7	v	pisar	to tread; to stamp; to step on; to press a pedal; to investigate on the spot
 踏		tā	ta1			ver 踏实	see 踏实
 地步		dì bù	dibu44	7	s	ponto; situação (extrema)	stage; degree (to which a situation has evolved); a (usu. bad) situation; leeway
@@ -8680,7 +8680,7 @@
 动工	動工	dòng gōng	donggong41	7	v	começar a obra	to start (a building project)
 果汁		guǒ zhī	guozhi31	4	s	suco de fruta	fruit juice
 追上		zhuī shàng	zhuishang14			~ultrapassar	to overtake
-变迁	變遷	biàn qiān	bianqian41	7	v	mudanças; transformação	changes; vicissitudes
+变迁	變遷	biàn qiān	bianqian41	7	v	mudar com o tempo; transformação	changes; vicissitudes
 叶子	葉子	yè zi	yezi40	4	s	folha	leaf (CL:片); (slang) marijuana
 难堪	難堪	nán kān	nankan21	7	v/adj	constrangedor; embaraçado	hard to take; embarrassed
 事务所	事務所	shì wù suǒ	shiwusuo443	7	s	escritório (advocacia, contabilidade)	business office; firm
@@ -8903,16 +8903,16 @@
 跑步		pǎo bù	paobu34	2		correr	to run; to jog; (military) to march at the double
 预料	預料	yù liào	yuliao44	6	v/s	prever; previsão	to forecast; to anticipate; expectation
 育有		yù yǒu	yuyou43			~ser pai de (uma criança)	to be the parent of (a child)
-丢人	丟人	diū rén	diuren12	7	v	vergonhoso	to lose face
+丢人	丟人	diū rén	diuren12	7	v	passar vergonha; vergonhoso	to lose face
 豹		bào	bao4	7	s	leopardo	leopard; panther
-贫困	貧困	pín kùn	pinkun24	6	adj	pobreza; pobre	impoverished; poverty
+贫困	貧困	pín kùn	pinkun24	6	adj	pobre; pobreza	impoverished; poverty
 咳嗽		ké sou	kesou20	4	v	tossir; tosse	to cough	阵
 适	適	shì	shi4			~encaixar-se; adequado; apenas (agora); confortável; bem	to fit; suitable; proper; just (now); comfortable; well; to go; to follow or pursue; surname Shi
 适		kuò	kuo4			ver 李适	see 李适
 下层	下層	xià céng	xiaceng42			~submarino; classe inferior; estratos inferiores; substrato	underlayer; lower class; lower strata; substrate
 业余	業餘	yè yú	yeyu42	5	adj	amador; nas horas vagas	in one's spare time; outside working hours; amateur (historian etc)
 梦见	夢見	mèng jiàn	mengjian44			sonhar com	to dream about (sth or sb); to see in a dream
-会谈	會談	huì tán	huitan42	7	v	conversações	talks; discussions	次
+会谈	會談	huì tán	huitan42	7	v	conversar oficialmente; conversações	talks; discussions	次
 千瓦		qiān wǎ	qianwa13			~quilowatt (unidade de energia elétrica)	kilowatt (unit of electric power)
 向北		xiàng běi	xiangbei43			~para o norte; voltado para o norte	northward; facing north
 向外		xiàng wài	xiangwai44			~para fora	outward
@@ -9270,7 +9270,7 @@
 综合性	綜合性	zōng hé xìng	zonghexing124			~síntese	synthesis
 忽视	忽視	hū shì	hushi14	5	v	ignorar; negligenciar	to neglect; to overlook; to disregard; to ignore
 罗马帝国	羅馬帝國	Luó mǎ Dì guó	luomadiguo2342			~Império Romano (27 aC-476 dC)	Roman Empire (27 BC-476 AD)
-航海		háng hǎi	hanghai23	7	v	navegação marítima	to sail the seas; maritime navigation; voyage
+航海		háng hǎi	hanghai23	7	v	navegar pelo mar; navegação	to sail the seas; maritime navigation; voyage
 抱抱		bào bào	baobao44			dar um abraço	to hug; to give a cuddle
 表决	表決	biǎo jué	biaojue32	7	v	votar (proposta)	to decide by vote; to vote
 辨		biàn	bian4			~distinguir; reconhecer	to distinguish; to recognize
@@ -9359,7 +9359,7 @@
 毗	毘	pí	pi2			~fazer fronteira	to adjoin; to border on; variant of 毗
 灵活	靈活	líng huó	linghuo22	5	adj	flexível; ágil	flexible; nimble; agile
 背包		bēi bāo	beibao11	4	s	mochila	knapsack; rucksack; infantry pack; field pack; blanket roll	个
-留学生	留學生	liú xué shēng	liuxuesheng221	3	s	estudante no exterior	student studying abroad; returned student; foreign student; international student
+留学生	留學生	liú xué shēng	liuxuesheng221	3	s	estudante estrangeiro; quem estuda fora do país	student studying abroad; returned student; foreign student; international student
 固执	固執	gù zhi	guzhi40	7	adj	teimoso	obstinate; stubborn; to fixate on; to cling to
 编程	編程	biān chéng	biancheng12	7	v	programar (computador)	(computing) to program; programming
 芬兰	芬蘭	Fēn lán	fenlan12			~Finlândia	Finland
@@ -9379,7 +9379,7 @@
 当着	當著	dāng zhe	dangzhe10			~na frente; na presença de	in front of; in the presence of
 欣		xīn	xin1			~feliz	happy
 看守		kān shǒu	kanshou13	7	v	vigiar; guarda	to guard; to watch over
-匿名		nì míng	niming42	7	v	anônimo	anonymous
+匿名		nì míng	niming42	7	v	ficar anônimo; anônimo	anonymous
 民生		mín shēng	minsheng21	7	s	condições de vida do povo	people's livelihood; people's welfare
 称谓	稱謂	chēng wèi	chengwei14			~título; denominação; forma de endereço	title; appellation; form of address
 邮政	郵政	yóu zhèng	youzheng24	7	s	serviço postal	postal service; postal
@@ -9393,7 +9393,7 @@
 大将	大將	dà jiàng	dajiang44			~um general ou almirante	a general or admiral
 阴道	陰道	yīn dào	yindao14			~vagina	vagina
 敌对	敵對	dí duì	didui24			~hostil; inimigo (facções); combativo	hostile; enemy (factions); combative
-同行		tóng háng	tonghang22	6	v/s	viajar junto; (tóngháng) colega de profissão	person of the same profession; of the same trade, occupation or industry
+同行		tóng háng	tonghang22	6	v/s	colega de profissão; do mesmo ramo	person of the same profession; of the same trade, occupation or industry
 同行		tóng xíng	tongxing22			~viajar juntos	to journey together
 敌方	敵方	dí fāng	difang21			~o inimigo	enemy
 无需	無需	wú xū	wuxu21			~desnecessário	needless
@@ -9603,7 +9603,7 @@
 抓狂		zhuā kuáng	zhuakuang12			~(Taiwan) (coloquial) ser louco (com frustração, estresse, raiva etc.); arrancar o cabelo; passar-se	(Tw) (coll.) to be driven crazy (with frustration, stress, anger etc); to tear one's hair out; to freak out
 疫苗		yì miáo	yimiao42	7	s	vacina	vaccine
 血管		xuè guǎn	xueguan43	6	s	vaso sanguíneo	vein; artery	根
-用心		yòng xīn	yongxin41	6	adj	com dedicação; intenção	motive; intention; to be diligent or attentive; careful
+用心		yòng xīn	yongxin41	6	adj	dedicado, com atenção; intenção	motive; intention; to be diligent or attentive; careful
 华丽	華麗	huá lì	huali24	7	adj	suntuoso; deslumbrante	gorgeous
 锦标赛	錦標賽	jǐn biāo sài	jinbiaosai314			~concurso de campeonato; campeonatos	championship contest; championships
 忽然		hū rán	huran12	4	adv	de repente	suddenly; all of a sudden
@@ -9819,7 +9819,7 @@
 公署		gōng shǔ	gongshu13			~escritório do governo	government office
 半导体	半導體	bàn dǎo tǐ	bandaoti433	7	s	semicondutor	semiconductor
 历史悠久	歷史悠久	lì shǐ yōu jiǔ	lishiyoujiu4313			~estabelecido há muito tempo; consagrado	long-established; time-honored
-变革	變革	biàn gé	biange42	7	v	transformação; reforma	to transform; to change
+变革	變革	biàn gé	biange42	7	v	transformar, reformar; reforma	to transform; to change
 备用	備用	bèi yòng	beiyong44	6	v	reserva; sobressalente	reserve; spare; alternate; backup
 台大	臺大	Tái Dà	taida24			abreviação de 台湾大学	abbr. for 台湾大学
 天然气	天然氣	tiān rán qì	tianranqi124	6	s	gás natural	natural gas
@@ -10180,7 +10180,7 @@
 丞		chéng	cheng2			~deputado	deputy
 书信	書信	shū xìn	shuxin14			~carta; epístola	letter; epistle
 外遇		wài yù	waiyu44			~caso extraconjugal	extramarital affair
-急救		jí jiù	jijiu24	6	v	primeiros socorros	to give emergency treatment; first aid
+急救		jí jiù	jijiu24	6	v	prestar primeiros socorros	to give emergency treatment; first aid
 懿		yì	yi4			~(literário) estalia; virtuoso	(literary) exemplary; virtuous
 柜子	櫃子	guì zi	guizi40	5	s	armário	cupboard; cabinet
 气球	氣球	qì qiú	qiqiu42	5	s	balão	balloon
@@ -10293,7 +10293,7 @@
 拧	擰	nǐng	ning3	7	v	girar; torcer (tampa, parafuso)	mistake; to twist
 拧	擰	níng	ning2	7	v	torcer (roupa)	to pinch; wring
 拧	擰	nìng	ning4			~teimoso	stubborn
-往返		wǎng fǎn	wangfan33	5	v	ida e volta	to go back and forth; to go to and fro; to do a round trip
+往返		wǎng fǎn	wangfan33	5	v	ir e voltar; ida e volta	to go back and forth; to go to and fro; to do a round trip
 战列舰	戰列艦	zhàn liè jiàn	zhanliejian444			~navio de guerra	battleship
 爱河	愛河	ài hé	aihe42			~o rio do amor; uma obstrução no caminho para a iluminação (budismo)	the river of love; a stumbling block on the path to enlightenment (Buddhism)
 收益		shōu yì	shouyi14	6	s	rendimento; ganho	earnings; profit
@@ -10304,7 +10304,7 @@
 女仆	女僕	nǚ pú	nupu32			~serva feminina; empregada doméstica	female servant; maid
 行列		háng liè	hanglie24	7	s	fileira; categoria	formation; array; (fig.) ranks (as in "join the ranks of ...")
 思念		sī niàn	sinian14	6	v	sentir saudade	to think of; to long for; to miss
-起伏		qǐ fú	qifu32	7	v	altos e baixos	to move up and down; to undulate; ups and downs
+起伏		qǐ fú	qifu32	7	v	subir e descer; altos e baixos	to move up and down; to undulate; ups and downs
 意大利人		Yì dà lì rén	yidaliren4442			~pessoa italiana	Italian person
 趋	趨	qū	qu1			~apressar-se; andar rápido; aproximar-se; tender; convergir	to hasten; to hurry; to walk fast; to approach; to tend towards; to converge
 报应	報應	bào yìng	baoying44			~(budismo) retribuição divina; karma	(Buddhism) divine retribution; karma
@@ -10314,7 +10314,7 @@
 陷		xiàn	xian4	7	v	afundar; cair em	pitfall; trap; to get stuck; to sink; to cave in; to frame (false charge); to capture (a city in battle); to fall (to the enemy); defect
 飞翔	飛翔	fēi xiáng	feixiang12	7	v	voar; planar	to circle in the air; to soar
 晋升	晉升	jìn shēng	jinsheng41	7	v	ser promovido	to promote to a higher position
-喜悦	喜悅	xǐ yuè	xiyue34	7	adj	alegria	happy; joyous
+喜悦	喜悅	xǐ yuè	xiyue34	7	adj	alegre; alegria	happy; joyous
 垮		kuǎ	kua3	7	v	desabar; ruir	to collapse (lit. or fig.)
 构想	構想	gòu xiǎng	gouxiang43	7	v/s	ideia; projetar	to conceive; concept
 法则	法則	fǎ zé	faze32	7	s	lei; regra	law; rule; code
@@ -10351,7 +10351,7 @@
 脚趾	腳趾	jiǎo zhǐ	jiaozhi33			~dedo dol dedo do para o dedo do lado de São	toe
 随身	隨身	suí shēn	suishen21	7	adj	consigo; portátil	to (carry) on one's person; to (take) with one
 任天堂		Rèn tiān táng	rentiantang412			~a Nintendo	Nintendo
-下水		xià shuǐ	xiashui43			~downstream; entrar na água; colocar na água; lançar (um navio); fig. cair em maus caminhos; desviar	downstream; to go into the water; to put into water; to launch (a ship); fig. to fall into bad ways; to lead astray; to go to pot
+下水		xià shuǐ	xiashui43			~a jusante; entrar na água; colocar na água; lançar (um navio); fig. cair em maus caminhos; desviar	downstream; to go into the water; to put into water; to launch (a ship); fig. to fall into bad ways; to lead astray; to go to pot
 下水		xià shui	xiashui40			~miudezas; vísceras; tripe	offal; viscera; tripe
 境界		jìng jiè	jingjie44	7	s	patamar; nível (espiritual, artístico)	boundary; state; realm
 定名		dìng míng	dingming42			~nomear (alguma coisa)	to name (sth)
@@ -10836,17 +10836,17 @@
 九州		Jiǔ zhōu	jiuzhou31			~divisão da China durante as primeiras dinastias; fig. china antiga; Ky'sh, mais ao sul das quatro principais ilhas do Japão	division of China during earliest dynasties; fig. ancient China; Kyūshū, southernmost of Japan's four major islands
 难题	難題	nán tí	nanti22	3	s	problema difícil	difficult problem
 倡导	倡導	chàng dǎo	changdao43	7	v	defender; promover	to advocate; to initiate; to propose; to be a proponent of (an idea or school of thought)
-上衣		shàng yī	shangyi41	3	s	parte de cima (da roupa)	jacket; upper outer garment	件
+上衣		shàng yī	shangyi41	3	s	roupa da parte de cima (blusa, camisa, casaco)	jacket; upper outer garment	件
 健身		jiàn shēn	jianshen41	4	v	malhar; manter a forma	to exercise; to keep fit; to work out; physical exercise
 奉行		fèng xíng	fengxing42			~seguir (um curso, uma política)	to pursue (a course, a policy)
 感想		gǎn xiǎng	ganxiang33	6	s	impressões; reflexão	impressions; reflections; thoughts	通,个
 抬头	抬頭	tái tóu	taitou22	4	v	levantar a cabeça	to raise one's head; to look up; (fig.) to begin to emerge; to show signs of growth; (commerce) account name, or space for writing the name on checks, bills etc
 影集		yǐng jí	yingji32			~álbum de fotos (CL:); (Taiwan) Série de TV	photo album (CL:本); (Tw) TV series
-埋伏		mái fú	maifu22	7	v	emboscada	to ambush; to lie in wait for; to lie low; ambush
+埋伏		mái fú	maifu22	7	v	armar emboscada; emboscada	to ambush; to lie in wait for; to lie low; ambush
 徙		xǐ	xi3			~(literário) mudar de residência	(literary) to change one's residence
 弗吉尼亚	弗吉尼亞	Fú jí ní yà	fujiniya2224			~variante de 弗吉尼亚州; Virgínia, estado dos EUA	variant of 弗吉尼亚州; Virginia, US state
 收视率	收視率	shōu shì lǜ	shoushilu144	7	s	audiência (TV)	ratings (of a TV show)
-演习	演習	yǎn xí	yanxi32	7	v	manobra; exercício simulado	(military, firefighting etc) (verb and noun) drill; exercise; maneuver
+演习	演習	yǎn xí	yanxi32	7	v	fazer exercício simulado; manobra militar	(military, firefighting etc) (verb and noun) drill; exercise; maneuver
 江户	江戶	Jiāng hù	jianghu14			~Edo (velho nome de Tóquio)	Edo (old name of Tokyo)
 派兵		pài bīng	paibing41			~despachar tropas	to dispatch troops
 送走		sòng zǒu	songzou43			~ver fora; mandar	to see off; to send off
@@ -11040,7 +11040,7 @@
 追寻	追尋	zhuī xún	zhuixun12			~prosseguir; localizar; procurar	to pursue; to track down; to search
 传道	傳道	chuán dào	chuandao24			~dar palestras sobre a doutrina; expor a sabedoria dos antigos sábios; pregar; um sermão	to lecture on doctrine; to expound the wisdom of ancient sages; to preach; a sermon
 借助		jiè zhù	jiezhu44	6	v	com a ajuda de	to draw support from; with the help of
-抉择	抉擇	jué zé	jueze22	7	v	escolha difícil	to choose (literary)
+抉择	抉擇	jué zé	jueze22	7	v	escolher (algo difícil); escolha	to choose (literary)
 全民		quán mín	quanmin22			~população inteira (de um país)	entire population (of a country)
 加大		jiā dà	jiada14			~aumentar (por exemplo, o esforço de alguém)	to increase (e.g. one's effort)
 树枝	樹枝	shù zhī	shuzhi41			~ramo; galho	branch; twig
@@ -11054,7 +11054,7 @@
 小提琴		xiǎo tí qín	xiaotiqin322	7	s	violino	fiddle; violin
 奇特		qí tè	qite24	7	adj	peculiar	peculiar; unusual; queer
 幽默感		yōu mò gǎn	youmogan143			~senso de humor	sense of humor
-悲痛		bēi tòng	beitong14	7	adj	dor profunda; luto	grieved; sorrowful
+悲痛		bēi tòng	beitong14	7	adj	de luto, muito triste; dor profunda	grieved; sorrowful
 檐	簷	yán	yan2			~beirais; borda ou borda	eaves; ledge or brim; variant of 檐
 情愿	情願	qíng yuàn	qingyuan24	7	v/adv	preferir; de boa vontade	willingness; would rather (agree to X than Y)
 推销	推銷	tuī xiāo	tuixiao11	6	v	vender; oferecer produto	to market; to sell
@@ -11107,7 +11107,7 @@
 记号	記號	jì hao	jihao40	7	s	marca; sinal	mark; symbol; notation; seal
 请愿	請願	qǐng yuàn	qingyuan34			~petição (para ações a serem tomadas)	petition (for action to be taken)
 访客	訪客	fǎng kè	fangke34			~visitante; chamador	visitor; caller
-骨折		gǔ zhé	guzhe32	7	v	fratura	to suffer a fracture; (of a bone) to break; fracture
+骨折		gǔ zhé	guzhe32	7	v	fraturar (osso); fratura	to suffer a fracture; (of a bone) to break; fracture
 闽南语	閩南語	Mǐn nán yǔ	minnanyu323			~Southern Min, uma língua sinítica falada no sul de Fujian e áreas circundantes; Hokkien, a variedade mais falada de Southern Min	Southern Min, a Sinitic language spoken in southern Fujian and surrounding areas; Hokkien, the most widely spoken variety of Southern Min
 驻守	駐守	zhù shǒu	zhushou43			~(homem um post e) defender	(man a post and) defend
 侦察	偵察	zhēn chá	zhencha12			~investigar um crime; detecção; um olheiro	to investigate a crime; to scout; to reconnoiter; reconnaissance; detection; a scout
@@ -11228,7 +11228,7 @@
 曲目		qǔ mù	qumu34			~repertório; programa; canção; peça de música	repertoire; program; song; piece of music
 法医	法醫	fǎ yī	fayi31			~patologista forense; médico forense; médico legista	forensic pathologist; forensic doctor; medical examiner
 栖息	棲息	qī xī	qixi11			~(de um pássaro) para poleiro; (de criaturas em geral) para habitar; habitar	(of a bird) to perch; (of creatures in general) to inhabit; to dwell
-自卫	自衛	zì wèi	ziwei44	7	v	autodefesa	to defend oneself; self-defense
+自卫	自衛	zì wèi	ziwei44	7	v	defender-se; autodefesa	to defend oneself; self-defense
 浸		jìn	jin4			~mergulhar; gradualmente	to immerse; to soak; to steep; gradually
 滕		Téng	teng2			~estado vassalo de Zhou em Shandong; Condado de Teng em Shandong; sobrenome Teng	vassal state of Zhou in Shandong; Teng County in Shandong; surname Teng
 芮		ruì	rui4			~pequeno; sobrenome Rui	small; surname Rui
@@ -11280,7 +11280,7 @@
 国度	國度	guó dù	guodu24			~país; nação	country; nation
 外边	外邊	wài bian	waibian40	1	s	lado de fora; fora	outside; outer surface; abroad; place other than one's home
 高考		gāo kǎo	gaokao13	4	s	vestibular chinês (gaokao)	college entrance exam (especially as abbr. for 普通高等学校招生全国统一考试); (Tw) entrance exam for senior government service posts (abbr. for 公务人员高等考试)
-导航	導航	dǎo háng	daohang32	7	v	navegação; GPS	(lit. and fig.) to navigate
+导航	導航	dǎo háng	daohang32	7	v	orientar a rota; navegação; GPS	(lit. and fig.) to navigate
 交配		jiāo pèi	jiaopei14			~acasalamento; cópula (especialmente de animais)	mating; copulation (esp. of animals)
 棉花		mián huā	mianhua21	7	s	algodão	cotton
 作风	作風	zuò fēng	zuofeng41	7	s	estilo; conduta	style; style of work; way
@@ -11592,7 +11592,7 @@
 剧团	劇團	jù tuán	jutuan42			~trupe teatral	theatrical troupe
 豆腐		dòu fu	doufu40	5	s	tofu	tofu; bean curd
 历程	歷程	lì chéng	licheng42	7	s	trajetória; percurso	course; process
-迷信		mí xìn	mixin24	7	v	superstição	superstition; to have a superstitious belief (in sth)
+迷信		mí xìn	mixin24	7	v	ter superstição; crer cegamente	superstition; to have a superstitious belief (in sth)
 参赛者	參賽者	cān sài zhě	cansaizhe143			~concorrente	competitor	名
 发电机	發電機	fā diàn jī	fadianji141			~gerador de eletricidade; dínamo	electricity generator; dynamo
 重回		chóng huí	chonghui22			~voltar	to return
@@ -11742,7 +11742,7 @@
 参谋长	參謀長	cān móu zhǎng	canmouzhang123			chefe do Estado-Maior	chief of staff
 激励	激勵	jī lì	jili14	6	v	motivar; incentivar	to encourage; to urge; motivation; incentive
 狂野		kuáng yě	kuangye23			~grosseiro e selvagem	coarse and wild
-肿	腫	zhǒng	zhong3	6	v	inchado	to swell; swelling; swollen
+肿	腫	zhǒng	zhong3	6	v	inchar; inchado	to swell; swelling; swollen
 少有		shǎo yǒu	shaoyou33			~raro; infrequente	rare; infrequent
 形容词	形容詞	xíng róng cí	xingrongci222			~adjetivo	adjective
 命中注定	命中註定	mìng zhōng zhù dìng	mingzhongzhuding4144			~decretado pelo destino (expressão); destinado; predestinado	decreed by fate (idiom); destined; fated
@@ -12307,7 +12307,7 @@
 班次		bān cì	banci14			~grau de grau; número da classe (na escola); número de voo ou de execução; voo ou corrida (visível como item); turno (período de trabalho)	grade; class number (in school); flight or run number; flight or run (seen as an item); shift (work period)
 监测	監測	jiān cè	jiance14	6	v	monitorar	to monitor
 选项	選項	xuǎn xiàng	xuanxiang34	7	s	opção	option; alternative; choice; to choose a project
-零售		líng shòu	lingshou24	7	v	varejo	to retail; to sell individually or in small quantities
+零售		líng shòu	lingshou24	7	v	vender no varejo; varejo	to retail; to sell individually or in small quantities
 犯规	犯規	fàn guī	fangui41	7	v	cometer falta	to break the rules; an illegality; a foul
 世界语	世界語	Shì jiè yǔ	shijieyu443			~Esperanto	Esperanto
 私奔		sī bēn	siben11			~fugir	to elope
@@ -12494,7 +12494,7 @@
 泰山		Tài Shān	taishan41			~Monte Tai em Shandong, montanha oriental das Cinco Montanhas Sagradas; Tarzan (personagem fictícia criada por macacos na selva); município de Taishan em New Taipei City, Taiwan	Mt Tai in Shandong, eastern mountain of the Five Sacred Mountains 五岳; Tarzan (fictional character reared by apes in the jungle); Taishan township in New Taipei City 新北市, Taiwan
 怕死		pà sǐ	pasi43			~ter medo de morrer	to be scared of dying
 恰好		qià hǎo	qiahao43	6	adv	justamente; na medida	as it turns out; by lucky coincidence; (of number, time, size etc) just right
-照明		zhào míng	zhaoming42	6	v	iluminação	lighting; illumination; to light up; to illuminate
+照明		zhào míng	zhaoming42	6	v	iluminar; iluminação	lighting; illumination; to light up; to illuminate
 朋		péng	peng2			~amigo	friend
 竞	競	jìng	jing4			~competir; lutar	to compete; to contend; to struggle
 满满	滿滿	mǎn mǎn	manman33			~cheio; embalado de perto	full; closely packed
@@ -12559,7 +12559,7 @@
 凿	鑿	záo	zao2	7	v	cinzel; perfurar	(bound form) chisel; to bore a hole; to chisel; to dig; (literary) certain; authentic; irrefutable
 初级	初級	chū jí	chuji12	5	adj	nível básico	junior; primary
 小妹妹		xiǎo mèi mei	xiaomeimei340			~irmã mais nova; menina; (coloquial) vulva	little sister; little girl; (coll.) vulva
-消防		xiāo fáng	xiaofang12	6	v	combate a incêndio	firefighting; fire control
+消防		xiāo fáng	xiaofang12	6	v	combate a incêndios; combater o fogo	firefighting; fire control
 吋		cùn	cun4			polegada	inch (English)
 地层	地層	dì céng	diceng42			~estrato (geologia)	stratum (geology)
 白费	白費	bái fèi	baifei24			~desperdiçar (a energia de um, etc.)	to waste (one's energy etc)
@@ -12661,7 +12661,7 @@
 伴奏		bàn zòu	banzou44	7	v	acompanhar (música); acompanhamento	to accompany (musically)
 背心		bèi xīn	beixin41	6	s	regata; colete	sleeveless garment (vest, waistcoat, singlet, tank top etc)	件
 佛经	佛經	fó jīng	fojing21			~Textos budistas; escritura budista	Buddhist texts; Buddhist scripture
-免疫		miǎn yì	mianyi34	6	v	imunidade	immunity (to disease)
+免疫		miǎn yì	mianyi34	6	v	ser imune; imunidade	immunity (to disease)
 酒保		jiǔ bǎo	jiubao33			~barman	barman; bartender
 高中生		gāo zhōng shēng	gaozhongsheng111			~estudante do ensino médio	senior high school student
 列举	列舉	liè jǔ	lieju43	7	v	enumerar	a list; to list; to enumerate
@@ -12822,7 +12822,7 @@
 缓	緩	huǎn	huan3	7	v	lento; adiar; recuperar o fôlego	slow; unhurried; sluggish; gradual; not tense; relaxed; to postpone; to defer; to stall; to stave off; to revive; to recuperate
 战利品	戰利品	zhàn lì pǐn	zhanlipin443			~despojos de guerra	spoils of war
 拉拉		lā lā	lala11			~lésbica (gíria da internet); Lala, Filipinas	lesbian (Internet slang); Labrador retriever; Lala, Philippines
-航天		háng tiān	hangtian21	7	v	voo espacial	space flight
+航天		háng tiān	hangtian21	7	v	viajar pelo espaço; voo espacial	space flight
 腻	膩	nì	ni4			~gorduroso; macio; untuoso; íntimo; cansado de	greasy; soft; unctuous; intimate; tired of
 面部		miàn bù	mianbu44	6	s	rosto; face	face (body part)
 诞	誕	dàn	dan4			~nascimento; aniversário; gabar-se; gabar; aumentar	birth; birthday; brag; boast; to increase
@@ -12963,7 +12963,7 @@
 绘图	繪圖	huì tú	huitu42			~traçar; esboçar; redigir; tramar	to chart; to sketch; to draft; to plot
 公关	公關	gōng guān	gongguan11	7	s	relações públicas	public relations
 自闭症	自閉症	zì bì zhèng	zibizheng444			~autismo	autism
-奖赏	獎賞	jiǎng shǎng	jiangshang33	7	v	recompensa	reward; prize; award
+奖赏	獎賞	jiǎng shǎng	jiangshang33	7	v	recompensar; recompensa	reward; prize; award
 选拔	選拔	xuǎn bá	xuanba32	6	v	selecionar (talentos)	to select the best
 招牌		zhāo pai	zhaopai10	7	s	letreiro; marca registrada	signboard; shop sign; reputation of a business
 放出		fàng chū	fangchu41			~deixar sair; sair	to let off; to give out
@@ -13165,7 +13165,7 @@
 扭转	扭轉	niǔ zhuǎn	niuzhuan33	7	v	reverter; virar	to reverse; to turn around (an undesirable situation); (mechanics) torsion
 湿透	濕透	shī tòu	shitou14			~encharcado; molhado através	drenched; wet through
 点头	點頭	diǎn tóu	diantou32	4	v	acenar que sim com a cabeça	to nod
-煎熬		jiān áo	jianao12	7	v	tormento	to suffer; to torture; to torment; ordeal; suffering; torture; torment
+煎熬		jiān áo	jianao12	7	v	sofrer, ser atormentado; tormento	to suffer; to torture; to torment; ordeal; suffering; torture; torment
 根基		gēn jī	genji11	7	s	base; alicerce	foundation
 猫头鹰	貓頭鷹	māo tóu yīng	maotouying121			~coruja	owl
 棉		mián	mian2	6	s	algodão	generic term for cotton or kapok; cotton; padded or quilted with cotton
@@ -13282,7 +13282,7 @@
 芭蕾		bā lěi	balei13	7	s	balé	ballet (loanword)
 渝		Yú	yu2			~nome curto para Chongqing; nome antigo do rio Jialing em Sichuan	short name for Chongqing 重庆; old name of Jialing River 嘉陵江 in Sichuan
 觉醒	覺醒	jué xǐng	juexing23	7	v	despertar; tomar consciência	to awaken; to come to realize; awakened to the truth; the truth dawns upon one; scales fall from the eyes; to become aware
-化验	化驗	huà yàn	huayan44	7	v	exame laboratorial	chemical examination; to do a lab test
+化验	化驗	huà yàn	huayan44	7	v	fazer exame laboratorial	chemical examination; to do a lab test
 后备	後備	hòu bèi	houbei44	7	adj/s	reserva	reserve; backup
 王公		wáng gōng	wanggong21			~príncipes e duques; aristocrata	princes and dukes; aristocrat
 理事长	理事長	lǐ shì zhǎng	lishizhang343			~diretor-geral	director general
@@ -13455,7 +13455,7 @@
 上传	上傳	shàng chuán	shangchuan42	5	v	fazer upload; enviar	to upload
 纳米	納米	nà mǐ	nami43			~nanômetro	nanometer
 胤		yìn	yin4			~descendente; herdeiro; descendência; posteridade; herdar	descendant; heir; offspring; posterity; to inherit
-倒计时	倒計時	dào jì shí	daojishi442	7	v	contagem regressiva	to count down; countdown
+倒计时	倒計時	dào jì shí	daojishi442	7	v	fazer contagem regressiva	to count down; countdown
 女主人		nǚ zhǔ rén	nuzhuren332			~anfitriã; amante	hostess; mistress
 好歹		hǎo dǎi	haodai33	7	s/adv	bem ou mal; de algum jeito	good and bad; most unfortunate occurrence; in any case; whatever
 议和	議和	yì hé	yihe42			~negociar a paz	to negotiate peace
@@ -14030,7 +14030,7 @@
 共振		gòng zhèn	gongzhen44			~ressonância (física)	resonance (physics)
 受限		shòu xiàn	shouxian44			~ser limitado; ser restrito; ser constrangido	to be limited; to be restricted; to be constrained
 雪橇		xuě qiāo	xueqiao31			~treu; trenó; bobsled	sled; sledge; sleigh; bobsled
-骚乱	騷亂	sāo luàn	saoluan14	7	v	tumulto	disturbance; riot; to create a disturbance
+骚乱	騷亂	sāo luàn	saoluan14	7	v	causar tumulto; tumulto	disturbance; riot; to create a disturbance
 吉祥		jí xiáng	jixiang22	6	adj	de bom agouro; sorte	lucky; auspicious; propitious
 下课	下課	xià kè	xiake44	1	v	sair da aula; acabar a aula	to finish class; to get out of class; (fig.) (esp. of a sports coach) to be dismissed; to be fired
 嘉定		Jiā dìng	jiading14			~distrito de Jiading, no noroeste de Xangai; nome final do reinado 1208-1224 do imperador do Song do Sul Ningzong	Jiading district of northwest Shanghai; final reign name 1208-1224 of South Song emperor Ningzong 宁宗
@@ -14119,7 +14119,7 @@
 打伤	打傷	dǎ shāng	dashang31			~ferir	to injure; to wound; to damage
 铂	鉑	bó	bo2			~platina (química)	platinum (chemistry)
 饱受	飽受	bǎo shòu	baoshou34			~suportar; sofrer; ser submetido	to endure; to suffer; to be subjected to
-消遣		xiāo qiǎn	xiaoqian13	7	v	passatempo	to while the time away; amusement; pastime; recreation; to make sport of
+消遣		xiāo qiǎn	xiaoqian13	7	v	passar o tempo; passatempo	to while the time away; amusement; pastime; recreation; to make sport of
 老百姓		lǎo bǎi xìng	laobaixing334	5	s	o povo; gente comum	ordinary people; the "person in the street"	个
 行刑		xíng xíng	xingxing22			~realizar uma sentença (de morte); execução	to carry out a (death) sentence; execution
 临时政府	臨時政府	lín shí zhèng fǔ	linshizhengfu2243			~governo provisório	provisional government
@@ -14415,7 +14415,7 @@
 出头	出頭	chū tóu	chutou12	7	v	destacar-se; um pouco mais de	to get out of a predicament; to stick out; to take the initiative; remaining odd fraction after a division; a little more than
 诛杀	誅殺	zhū shā	zhusha11			~matar	to kill; to murder
 远古	遠古	yuǎn gǔ	yuangu33			~antiguidade; tempos antigos	antiquity; ancient times
-青睐	青睞	qīng lài	qinglai14	7	v	preferência; simpatia	(literary) (lit.) to fix one's gaze on; (fig.) to show interest in; (favorable) attention; favor
+青睐	青睞	qīng lài	qinglai14	7	v	ver com bons olhos; preferência	(literary) (lit.) to fix one's gaze on; (fig.) to show interest in; (favorable) attention; favor
 大头	大頭	dà tóu	datou42			~cabeça grande; máscara na forma de uma cabeça grande; o fim maior de algo; a parte principal; a parte do leão; enganador	big head; mask in the shape of a big head; the larger end of sth; the main part; the lion's share; dupe; sucker; (old) silver coin with a bust of Yuan Shikai 袁世凯 on the obverse side
 饱和	飽和	bǎo hé	baohe32	7	v	saturado	saturated; filled to capacity
 龚	龔	Gōng	gong1			sobrenome Gong	surname Gong
@@ -14662,7 +14662,7 @@
 停职	停職	tíng zhí	tingzhi22			~suspender (alguém) de funções	to suspend (sb) from duties
 变暖	變暖	biàn nuǎn	biannuan43			~aquecer-se	to become warm
 永安		Yǒng ān	yongan31			~ver 永安市; Yong'an, o nome de vários outros lugares	see 永安市; Yong'an, the name of numerous other places
-没落	沒落	mò luò	moluo44	7	v	declínio; decadência	to decline; to wane
+没落	沒落	mò luò	moluo44	7	v	entrar em decadência; decadência	to decline; to wane
 国安局	國安局	Guó ān jú	guoanju212			abreviação de 国家安全局	abbr. for 国家安全局
 濒临	瀕臨	bīn lín	binlin12	7	v	estar à beira de	on the edge of; (fig.) on the verge of; close to
 对策	對策	duì cè	duice44	7	s	contramedida	countermeasure for dealing with a situation
@@ -14684,7 +14684,7 @@
 心头	心頭	xīn tóu	xintou12			~o coração de alguém; a mente de alguém	one's heart; one's mind
 马英九	馬英九	Mǎ Yīng jiǔ	mayingjiu313			~Ma Ying-jeou (1950-), político taiwanês do Kuomintang, prefeito de Taipei 1998-2006, presidente da República da China 2008-2016	Ma Ying-jeou (1950-), Taiwanese Kuomintang politician, Mayor of Taipei 1998-2006, president of Republic of China 2008-2016
 心扉		xīn fēi	xinfei11			~coração interior; alma	inner heart; soul
-愉悦	愉悅	yú yuè	yuyue24	7	adj	prazer; contente	joyful; cheerful; delighted; joy; delight
+愉悦	愉悅	yú yuè	yuyue24	7	adj	contente; prazer	joyful; cheerful; delighted; joy; delight
 白银	白銀	bái yín	baiyin22			~prata; ver 白银区; ver 白银市	silver; see 白银区; see 白银市
 收容所		shōu róng suǒ	shourongsuo123			~abrigo temporário; hospício; refúgio (por exemplo, para animais); centro de detenção	temporary shelter; hospice; refuge (e.g. for animals); detention center
 有何贵干	有何貴幹	yǒu hé guì gàn	youheguigan3244			~O que (nenhum recado) te traz aqui?; Posso ajudá-lo?; O que posso fazer por você?	What (noble errand) brings you here?; May I help you?; What can I do for you?
@@ -14797,7 +14797,7 @@
 北约	北約	Běi yuē	beiyue31			~OTAN (Organização do Tratado do Atlântico Norte)	NATO (North Atlantic Treaty Organization) (abbr. for 北大西洋公约组织)
 预告	預告	yù gào	yugao44	7	v/s	anúncio prévio; trailer	to forecast; to predict; advance notice
 发兵	發兵	fā bīng	fabing11			~despachar um exército; enviar tropas	to dispatch an army; to send troops
-口吃		kǒu chī	kouchi31	7	v	gagueira	to stammer; to stutter
+口吃		kǒu chī	kouchi31	7	v	gaguejar; gagueira	to stammer; to stutter
 执着	執著	zhí zhuó	zhizhuo22	7	adj	persistente; determinado	to be strongly attached to; to be dedicated; to cling to; (Buddhism) attachment
 台语	台語	Tái yǔ	taiyu23			~Taiwanese Hokkien (aka Taiwanese Minnan, ou simplesmente Taiwanese)	Taiwanese Hokkien (aka Taiwanese Minnan, or simply Taiwanese)
 四条	四條	sì tiáo	sitiao42			~quatro de um tipo	four of a kind; quads (poker)
@@ -15147,8 +15147,8 @@
 朴正熙		Piáo Zhèng xī	piaozhengxi241			~Park Chung-Hee (1917-1979), militar sul-coreano e ditador, presidente 1963-1979, influente no desenvolvimento da indústria coreana, assassinado por sua guarda-costas	Park Chung-Hee (1917-1979), South Korean military man and dictator, president 1963-1979, influential in developing Korean industry, murdered by his bodyguard
 污	汙/汚	wū	wu1			~sujo; corrupto; difamar	variant of 污; dirty; filthy; foul; corrupt; to smear; to defile; dirt; filth
 僵	殭	jiāng	jiang1	7	adj	rígido; travado	rigid; deadlock; stiff (corpse); variant of 僵
-海运	海運	hǎi yùn	haiyun34	7	v	transporte marítimo	shipping by sea
-委屈		wěi qu	weiqu30	6	adj/v	injustiçado; mágoa	to feel wronged; to cause sb to feel wronged; grievance
+海运	海運	hǎi yùn	haiyun34	7	v	transportar por mar; transporte marítimo	shipping by sea
+委屈		wěi qu	weiqu30	6	adj/v	injustiçado, magoado; mágoa	to feel wronged; to cause sb to feel wronged; grievance
 微博		wēi bó	weibo12			~microblog	microblogging; microblog; Weibo (Chinese social media platform)
 渡河		dù hé	duhe42			~atravessar um rio	to cross a river
 敌意	敵意	dí yì	diyi24			~inimizade; hostilidade	enmity; hostility
@@ -15191,7 +15191,7 @@
 一打		yì dá	yida42			~dúzia	dozen
 下棋		xià qí	xiaqi42			~jogar xadrez	to play chess
 复杂性	複雜性	fù zá xìng	fuzaxing424			~complexidade	complexity
-共鸣	共鳴	gòng míng	gongming42	7	v	ressonância; identificação	(physics) to resonate; resonance; sympathetic response
+共鸣	共鳴	gòng míng	gongming42	7	v	ressoar; identificar-se; ressonância	(physics) to resonate; resonance; sympathetic response
 审核	審核	shěn hé	shenhe32	7	v	verificar; auditar	to audit; to investigate thoroughly
 好坏	好壞	hǎo huài	haohuai34			~bom ou ruim; bom e ruim; padrão; qualidade; (coloquial) muito ruim	good or bad; good and bad; standard; quality; (coll.) very bad
 座椅		zuò yǐ	zuoyi43			~assento	seat
@@ -15722,7 +15722,7 @@
 嬷嬷	嬤嬤	mó mo	momo20			~(dialeto) senhora idosa; enfermeira molhada; freira católica	(dialect) elderly lady; wet nurse; Catholic nun
 关键字	關鍵字	guān jiàn zì	guanjianzi144			~palavra-chave	keyword
 刃		rèn	ren4			~borda da lâmina	edge of blade
-得手		dé shǒu	deshou23	7	adj	conseguir o que queria	to go smoothly; to come off; to succeed
+得手		dé shǒu	deshou23	7	adj	bem-sucedido; conseguir o que queria	to go smoothly; to come off; to succeed
 恐怖主义	恐怖主義	kǒng bù zhǔ yì	kongbuzhuyi3434			~o terrorismo	terrorism
 托付		tuō fù	tuofu14	7	v	confiar aos cuidados de	to entrust
 商业中心	商業中心	shāng yè zhōng xīn	shangyezhongxin1411			~centro de negócios; centro de comércio	business center; commerce center
@@ -15760,7 +15760,7 @@
 相伴		xiāng bàn	xiangban14	7	v	acompanhar um ao outro	to accompany sb; to accompany each other
 洋行		yáng háng	yanghang22			~(antigo) empresa estrangeira	(old) foreign firm
 跳出		tiào chū	tiaochu41			~saltar para fora; fig. aparecer de repente	to jump out; fig. to appear suddenly
-遥控	遙控	yáo kòng	yaokong24	7	v	controle remoto	to direct operations from a remote location; to remotely control
+遥控	遙控	yáo kòng	yaokong24	7	v	controlar a distância; controle remoto	to direct operations from a remote location; to remotely control
 阿姆斯特朗		Ā mǔ sī tè lǎng	amusitelang13143			sobrenome Armstrong	surname Armstrong
 熔点	熔點	róng diǎn	rongdian23			~ponto de fusão	melting point
 骚动	騷動	sāo dòng	saodong14			~perturbação; alvoroço; ficar inquieto	disturbance; uproar; to become restless	阵
@@ -15775,7 +15775,7 @@
 抗生素		kàng shēng sù	kangshengsu414	7	s	antibiótico	antibiotic
 莱茵河	萊茵河	Lái yīn Hé	laiyinhe212			~Rio Reno	Rhine River
 斯文		sī wén	siwen12			~refinado; educar; culto; intelectual; educado; gentil	refined; educate; cultured; intellectual; polite; gentle
-访谈	訪談	fǎng tán	fangtan32	6	v	entrevista; conversa	to visit and discuss; to interview
+访谈	訪談	fǎng tán	fangtan32	6	v	entrevistar; entrevista; conversa	to visit and discuss; to interview
 赏识	賞識	shǎng shí	shangshi32	7	v	reconhecer o valor de	to appreciate; to recognize the worth of sth; appreciation
 无谓	無謂	wú wèi	wuwei24			~sem sentido; desnecessariamente	pointless; meaningless; unnecessarily
 橄榄	橄欖	gǎn lǎn	ganlan33			~azeitona chinesa; azeitona	Chinese olive; olive
@@ -15906,7 +15906,7 @@
 牵涉	牽涉	qiān shè	qianshe14	7	v	envolver; implicar	to involve; implicated
 聚焦		jù jiāo	jujiao41	7	v	focar	to focus
 献出	獻出	xiàn chū	xianchu41			~oferecer; dar (como tributo); dedicar (a vida de um); sacrificar-se (eu mesmo)	to offer; to give (as tribute); to devote (one's life); to sacrifice (oneself)
-疏忽		shū hu	shuhu10	7	v	descuido	to neglect; to overlook; negligence; carelessness
+疏忽		shū hu	shuhu10	7	v	descuidar-se; descuido	to neglect; to overlook; negligence; carelessness
 蒸汽机	蒸汽機	zhēng qì jī	zhengqiji141			~motor a vapor	steam engine
 盛宴		shèng yàn	shengyan44	7	s	banquete	feast
 蕴	蘊	yùn	yun4			~acumular; manter-se reservado; conter; reunir-se; recolher; profundidade	to accumulate; to hold in store; to contain; to gather together; to collect; depth; inner strength; profundity
@@ -15941,7 +15941,7 @@
 胊		qú	qu2			~o jugo	yoke
 致电	致電	zhì diàn	zhidian44			~telefonar	to phone; to telegram
 听取	聽取	tīng qǔ	tingqu13	6	v	ouvir (opinião, relatório)	to hear (news); to listen to
-超速		chāo sù	chaosu14	5	v	excesso de velocidade	to exceed the speed limit; to speed; high-speed
+超速		chāo sù	chaosu14	5	v	exceder a velocidade permitida	to exceed the speed limit; to speed; high-speed
 基座		jī zuò	jizuo14			~fundação; pedestal	underlay; foundation; pedestal
 铲除	剷除	chǎn chú	chanchu32			~erradicar; varrer; abolir	to root out; to eradicate; to sweep away; to abolish
 天神		tiān shén	tianshen12			~deus; a divindade	god; deity
@@ -15968,7 +15968,7 @@
 港币	港幣	Gǎng bì	gangbi34			~Moeda de Hong Kong; Dólar de Hong Kong	Hong Kong currency; Hong Kong dollar
 炮火		pào huǒ	paohuo43			~barragem de artilharia; tiro	artillery barrage; gunfire
 纯净	純淨	chún jìng	chunjing24			~puro; limpo; não misturado	pure; clean; unmixed
-美容		měi róng	meirong32	7	v	tratamento de beleza	to improve one's appearance (using cosmetics or cosmetic surgery); to make oneself more attractive; to beautify
+美容		měi róng	meirong32	7	v	fazer tratamento de beleza	to improve one's appearance (using cosmetics or cosmetic surgery); to make oneself more attractive; to beautify
 硫酸		liú suān	liusuan21			~sulfato	sulfuric acid H2SO4; sulfate
 稻米		dào mǐ	daomi43			~arroz (corte)	rice (crop)
 贪心	貪心	tān xīn	tanxin11			~ganancioso	greedy
@@ -15997,7 +15997,7 @@
 浆	漿	jiàng	jiang4			variante de 糨	variant of 糨
 不料		bú liào	buliao24	6	conj	inesperadamente	unexpectedly; to one's surprise
 专政	專政	zhuān zhèng	zhuanzheng14			~ditadura	dictatorship
-挫折		cuò zhé	cuozhe42	6	v	revés; frustração	setback; reverse; check; defeat; frustration; disappointment; to frustrate; to discourage; to set sb back; to blunt; to subdue
+挫折		cuò zhé	cuozhe42	6	v	sofrer um revés; revés; frustração	setback; reverse; check; defeat; frustration; disappointment; to frustrate; to discourage; to set sb back; to blunt; to subdue
 九江		Jiǔ jiāng	jiujiang31			ver 九江市	see 九江市
 互补	互補	hù bǔ	hubu43	7	v	complementares	complementary; to complement each other
 互通		hù tōng	hutong41			~intercomunicar; interoperar	to intercommunicate; to interoperate
@@ -16041,7 +16041,7 @@
 叮当	叮噹	dīng dāng	dingdang11			(som) tilintar, dim-dom	(onom.) ding dong; jingling of bells; clanking sound
 违	違	wéi	wei2			~desobedecer; violar; separar-se; ir contra	to disobey; to violate; to separate; to go against
 同感		tóng gǎn	tonggan23	7	s	mesma opinião; sentir o mesmo	(have the) same feeling; similar impression; common feeling
-奢侈		shē chǐ	shechi13	7	adj	luxo; esbanjador	luxurious; extravagant
+奢侈		shē chǐ	shechi13	7	adj	luxuoso; esbanjador	luxurious; extravagant
 陪同		péi tóng	peitong22	6	v	acompanhar	to accompany
 颇具	頗具	pō jù	poju14			~ao contrário; muito bem; ter muito	rather; quite; to have much
 任一		rèn yī	renyi41			~qualquer um	any; either
@@ -16116,7 +16116,7 @@
 分级	分級	fēn jí	fenji12	6	v	classificar por nível	to rank; to grade; to classify; rank; grade; classification
 约书亚	約書亞	Yuē shū yà	yueshuya114			~Josué (nome)	Joshua (name)
 刘表	劉表	Liú Biǎo	liubiao23			~Liu Biao (142-208), senhor da guerra	Liu Biao (142-208), warlord
-赛跑	賽跑	sài pǎo	saipao43	7	v	corrida a pé	race (running); to race (running)
+赛跑	賽跑	sài pǎo	saipao43	7	v	disputar corrida; corrida a pé	race (running); to race (running)
 到目前为止	到目前為止	dào mù qián wéi zhǐ	daomuqianweizhi44223			~até agora	until now; so far
 隐秘	隱秘	yǐn mì	yinmi34			~segredo; escondido	secret; hidden
 加法		jiā fǎ	jiafa13			~aditamento	addition
@@ -16345,7 +16345,7 @@
 床垫	床墊	chuáng diàn	chuangdian24			~colchão	mattress	张
 心动	心動	xīn dòng	xindong14			~batimento cardíaco; frequência cardíaca; (fig.) emocionalmente afetado; excitado (de desejo, emoção, interesse etc.)	heartbeat; heart rate; (fig.) emotionally affected; aroused (of desire, emotion, interest etc)
 市辖区	市轄區	shì xiá qū	shixiaqu421			~distrito da cidade (uma unidade administrativa de nível de condado sob cidades de nível de prefeitura, ou sub-prefeiçoa sob cidades sub-provinciais)	city district (a county-level administrative unit under prefecture-level cities, or sub-prefecture-level under sub-provincial cities)
-忧虑	憂慮	yōu lǜ	youlu14	7	v	preocupação	to worry; anxiety (about)
+忧虑	憂慮	yōu lǜ	youlu14	7	v	preocupar-se; preocupação	to worry; anxiety (about)
 平稳	平穩	píng wěn	pingwen23	7	adj	estável	smooth; steady
 延误	延誤	yán wù	yanwu24	7	v	atrasar	to postpone (with unfortunate consequences); to take too long (to do sth); to miss (a deadline or window of opportunity)
 排挤	排擠	pái jǐ	paiji23			~aglomerar-se; afastar-se; suplantar	to crowd out; to push aside; to supplant
@@ -16393,7 +16393,7 @@
 冰岛	冰島	Bīng dǎo	bingdao13			~Islândia	Iceland
 酸性		suān xìng	suanxing14			~acidez	acidity
 匠		jiàng	jiang4			~artesão	craftsman
-采矿	採礦	cǎi kuàng	caikuang34	7	v	mineração	mining
+采矿	採礦	cǎi kuàng	caikuang34	7	v	extrair minério; mineração	mining
 铍	鈹	pí	pi2			~berílio (química)	beryllium (chemistry)
 咖啡厅	咖啡廳	kā fēi tīng	kafeiting111			~cafeteria	coffee shop
 院落		yuàn luò	yuanluo44			~pátio	courtyard
@@ -16524,7 +16524,7 @@
 无色	無色	wú sè	wuse24			~incolor	colorless
 茵		yīn	yin1			~colchão	mattress
 要害		yào hài	yaohai44	7	s	ponto vital	vital part; (fig.) key point; crucial
-杂交	雜交	zá jiāo	zajiao21	7	v	híbrido; cruzamento	to hybridize; to crossbreed; promiscuity
+杂交	雜交	zá jiāo	zajiao21	7	v	cruzar (espécies); híbrido	to hybridize; to crossbreed; promiscuity
 走投无路	走投無路	zǒu tóu wú lù	zoutouwulu3224	7		sem saída	to be at an impasse (idiom); in a tight spot; at the end of one's rope; desperate
 李鹏	李鵬	Lǐ Péng	lipeng32			~Li Peng (1928-2019), principal político da RPC, primeiro-ministro 1987-1998, supostamente líder da facção conservadora defendendo a repressão de junho de 1989	Li Peng (1928-2019), leading PRC politician, prime minister 1987-1998, reportedly leader of the conservative faction advocating the June 1989 Tiananmen clampdown
 沛		pèi	pei4			~copiosos; abundante	copious; abundant
@@ -16683,11 +16683,11 @@
 残疾	殘疾	cán jí	canji22	6	s	deficiência; com deficiência	disabled; handicapped; deformity on a person or animal
 曾荫权	曾蔭權	Zēng Yīn quán	zengyinquan112			~Sir Donald Tsang, também conhecido como Tsang Yam-Kuen (1944-), o segundo Chefe do Executivo de Hong Kong (2005-2012)	Sir Donald Tsang, aka Tsang Yam-Kuen (1944–), the second Chief Executive of Hong Kong (2005–2012)
 民间传说	民間傳說	mín jiān chuán shuō	minjianchuanshuo2121			~tradição popular; lenda popular	popular tradition; folk legend
-污秽	污穢	wū huì	wuhui14	7	adj/s	sujeira; imundo	(literary) dirty; filthy; (literary) dirt; filth
+污秽	污穢	wū huì	wuhui14	7	adj/s	imundo; sujeira	(literary) dirty; filthy; (literary) dirt; filth
 泥沙		ní shā	nisha21			~silo	silt
 漏掉		lòu diào	loudiao44			~perder; deixar de fora; omitir; ser omitido; estar desaparecido; escorregar	to miss; to leave out; to omit; to be omitted; to be missing; to slip through; to leak out; to seep away
 温差	溫差	wēn chà	wencha14	7	s	diferença de temperatura	difference in temperature
-疲劳	疲勞	pí láo	pilao22	6	adj	cansaço; fadiga	fatigue; wearily; weariness; weary
+疲劳	疲勞	pí láo	pilao22	6	adj	cansado; cansaço, fadiga	fatigue; wearily; weariness; weary
 游人	遊人	yóu rén	youren22	6	s	turista; visitante	a tourist
 碘		diǎn	dian3			~iodo (química)	iodine (chemistry)
 磨蹭		mó ceng	moceng20			~esfregar levemente; mover-se lentamente; alagar	to rub lightly; to move slowly; to dawdle; to dillydally; to pester; to nag
@@ -17094,7 +17094,7 @@
 天安门	天安門	Tiān ān mén	tiananmen112			~Portão de Tiananmen, entrada da Cidade Imperial em Pequim	Tiananmen Gate, entrance of the Imperial City in Beijing
 第一眼		dì yī yǎn	diyiyan413			~à primeira vista	at first glance; at first sight
 股市		gǔ shì	gushi34	6	s	mercado de ações	stock market
-艰辛	艱辛	jiān xīn	jianxin11	6	adj	sofrimento; árduo	hardships; arduous; difficult
+艰辛	艱辛	jiān xīn	jianxin11	6	adj	árduo; sofrimento	hardships; arduous; difficult
 建康		Jiàn kāng	jiankang41			~nome antigo para Nanjing, especialmente durante as dinastias do sul	old name for Nanjing 南京, esp. during Southern dynasties
 成形		chéng xíng	chengxing22			~tomar forma; moldagem; formando	to take shape; shaping; forming
 诡	詭	guǐ	gui3			~astuto; (literário) estranho; bizarro; (literário) contraditório; inconsistente	(bound form) sly; crafty; (literary) weird; bizarre; (literary) contradictory; inconsistent
@@ -17270,7 +17270,7 @@
 攒	攢	zǎn	zan3	7	v	juntar; economizar	to collect; to hoard; to accumulate; to save
 攒	攢	cuán	cuan2			~reunir	to bring together
 定型		dìng xíng	dingxing42			~finalizar (um design etc.); estereótipo; onda permanente ou perm (cabelo de cabeamento)	to finalize (a design etc); stereotype; permanent wave or perm (hairdressing)
-审计	審計	shěn jì	shenji34	7	v	auditoria	to audit; to examine finances
+审计	審計	shěn jì	shenji34	7	v	fazer auditoria; auditoria	to audit; to examine finances
 歌星		gē xīng	gexing11			~estrela cantando; cantor famoso	singing star; famous singer
 导引	導引	dǎo yǐn	daoyin33			~o mesmo que 引导	same as 引导; Dao Yin, Daoist exercises involving breathing, stretching and self-massage
 幼稚园	幼稚園	yòu zhì yuán	youzhiyuan442			~jardim de infância (Taiwan)	kindergarten (Tw)
@@ -17352,7 +17352,7 @@
 引人注目		yǐn rén zhù mù	yinrenzhumu3244	7		que chama a atenção	to attract attention; eye-catching; conspicuous
 报到	報到	bào dào	baodao44	5	v	apresentar-se; registrar a chegada	to report for duty; to check in; to register
 未婚		wèi hūn	weihun41			~solteiros	unmarried
-小学生	小學生	xiǎo xué shēng	xiaoxuesheng321	1	s	aluno(a) do ensino fundamental	primary school student; schoolchild; (fig.) beginner	个,名
+小学生	小學生	xiǎo xué shēng	xiaoxuesheng321	1	s	aluno(a) do primário (fundamental I)	primary school student; schoolchild; (fig.) beginner	个,名
 巴登		Bā dēng	badeng11			~Baden (região na Alemanha)	Baden (region in Germany)
 核实	核實	hé shí	heshi22	7	v	verificar; confirmar	to verify; to check
 烈酒		liè jiǔ	liejiu43			~bebida alcoólica forte	strong alcoholic drink
@@ -17473,7 +17473,7 @@
 联姻	聯姻	lián yīn	lianyin21			~relacionado pelo casamento; conectar-se por casamento (famílias, unidades de trabalho)	related by marriage; to connect by marriage (families, work units)
 老外		lǎo wài	laowai34			~(coloquial) estrangeiro (especialmente não asiático); leigo; amador	(coll.) foreigner (esp. non Asian person); layman; amateur
 药水	藥水	yào shuǐ	yaoshui43			~medicina em forma líquida; medicamento engarrafado; loção	medicine in liquid form; bottled medicine; lotion; Yaksu in North Korea, near the border with Liaoning and Jiling province
-补习	補習	bǔ xí	buxi32	6	v	aula de reforço; cursinho	to take extra lessons in a cram school or with a private tutor
+补习	補習	bǔ xí	buxi32	6	v	ter aula de reforço; fazer cursinho	to take extra lessons in a cram school or with a private tutor
 谒	謁	yè	ye4			~visitar (um superior)	to visit (a superior)
 贴近	貼近	tiē jìn	tiejin14	6	v/adj	chegar perto; próximo	to press close to; to snuggle close; intimate
 赌徒	賭徒	dǔ tú	dutu32			~jogador	gambler
@@ -17755,7 +17755,7 @@
 生路		shēng lù	shenglu14			~uma maneira de ganhar a vida; um caminho para sobreviver; uma maneira de sair de uma situação difícil	a way to make a living; a way to survive; a way out of a predicament
 邯郸	邯鄲	Hán dān	handan21			ver 邯郸市	see 邯郸市
 空闲	空閒	kòng xián	kongxian42	6	adj/s	tempo livre; desocupado	leisure; spare time; (of a person) free; unoccupied; (of equipment, rooms etc) unused; idle; vacant
-中学生	中學生	zhōng xué shēng	zhongxuesheng121	1	s	aluno(a) do ensino médio	middle-school student; high school student
+中学生	中學生	zhōng xué shēng	zhongxuesheng121	1	s	aluno(a) do secundário (fundamental II ou médio)	middle-school student; high school student
 中线	中線	zhōng xiàn	zhongxian14			~linha de meio caminho; linha mediana	half-way line; median line
 色狼		sè láng	selang42			~pervertido; lobo	lecher; pervert; wolf
 艹		cǎo	cao3			~grama radical	grass radical 草字头儿
@@ -17763,7 +17763,7 @@
 虱子	蝨子	shī zi	shizi10			piolho	louse (Pediculus humanus)
 侧重	側重	cè zhòng	cezhong44	7	v	dar ênfase a	to place particular emphasis on
 警报器	警報器	jǐng bào qì	jingbaoqi344			~sirene	siren
-保健		bǎo jiàn	baojian34	6	v	cuidados com a saúde	health protection; health care; to maintain in good health
+保健		bǎo jiàn	baojian34	6	v	cuidar da saúde; cuidados com a saúde	health protection; health care; to maintain in good health
 入关	入關	rù guān	ruguan41			~entrar num passe; passar pela alfândega	to enter a pass; to go through customs
 冥	㝠	míng	ming2			~escuro; profundo; estúpido; o submundo	old variant of 冥; dark; deep; stupid; the underworld
 卦		guà	gua4			~diagrama divinatório; um dos oito trigramas divinatórios do Livro das Mutações; um dos sessenta e quatro hexagramas divinatórios do Livro das Mutações	divinatory diagram; one of the eight divinatory trigrams of the Book of Changes 易经; one of the sixty-four divinatory hexagrams of the Book of Changes 易经
@@ -17811,7 +17811,7 @@
 外勤		wài qín	waiqin42			~trabalho realizado no campo (em vez de no escritório ou na sede); trabalho de campo; pessoal de campo; trabalhador de campo	work done in the field (rather than in the office or at the headquarters); fieldwork; field personnel; fieldworker
 皇马	皇馬	Huáng Mǎ	huangma23			~Seleção de futebol do Real Madrid; abreviação de 皇家马德里	Real Madrid soccer team; abbr. for 皇家马德里
 安危		ān wēi	anwei11			~segurança e perigo; segurança	safety and danger; safety
-科普		kē pǔ	kepu13	6	v	divulgação científica	popularization of science (abbr. for 科学普及); (attributive) popular science; (coll.) to explain in layperson's terms
+科普		kē pǔ	kepu13	6	v	divulgar a ciência; divulgação científica	popularization of science (abbr. for 科学普及); (attributive) popular science; (coll.) to explain in layperson's terms
 弹琴	彈琴	tán qín	tanqin22			~tocar ou dedilhar um alaúde ou outro instrumento de cordas	to play or strum a lute or other stringed instrument
 捐献	捐獻	juān xiàn	juanxian14	7	v	doar (órgãos, bens)	to donate; to contribute
 端口		duān kǒu	duankou13			~interface; porta	interface; port
@@ -18830,7 +18830,7 @@
 一经	一經	yì jīng	yijing41	7	adv	assim que	as soon as; once (an action has been completed)
 掀		xiān	xian1	7	v	levantar; descobrir	to lift (a lid); to rock; to convulse
 撕掉		sī diào	sidiao14			~arrancar (e jogar fora); arrancar	to tear out (and throw away); to rip away
-专卖	專賣	zhuān mài	zhuanmai14	7	v	venda exclusiva	monopoly; exclusive right to trade
+专卖	專賣	zhuān mài	zhuanmai14	7	v	vender com exclusividade	monopoly; exclusive right to trade
 昂山		Áng Shān	angshan21			~Aung San (1915-1947), general e político birmanês, herói do movimento de independência de Mianmar e pai de Aung San Su Kyi	Aung San (1915-1947), Burmese general and politician, hero of Myanmar independence movement and father of Aung San Su Kyi 昂山素季
 佩戴		pèi dài	peidai44	7	v	usar (crachá, medalha)	to wear (as an accessory: jewelry, pedometer, ID card etc)
 修读	修讀	xiū dú	xiudu12			~estudar (em um programa acadêmico); prosseguir (um grau)	to study (in an academic program); to pursue (a degree)
@@ -18952,7 +18952,7 @@
 操场	操場	cāo chǎng	caochang13	4	s	pátio; campo de esportes	playground; sports field; drill ground	个
 接种	接種	jiē zhòng	jiezhong14			~ser vacinado; ser inoculado	to be vaccinated; to be inoculated
 故宫博物院	故宮博物院	Gù gōng Bó wù yuàn	gugongbowuyuan41244			~Museu do Palácio, na Cidade Proibida, Pequim; Museu do Palácio Nacional, Taipei	Palace Museum, in the Forbidden City, Beijing; National Palace Museum, Taipei
-救灾	救災	jiù zāi	jiuzai41	6	v	socorro a desastres	to relieve disaster; to help disaster victims
+救灾	救災	jiù zāi	jiuzai41	6	v	socorrer vítimas de desastre	to relieve disaster; to help disaster victims
 每时每刻	每時每刻	měi shí měi kè	meishimeike3234			~em todos os momentos; a cada momento	at all times; at every moment
 沦落	淪落	lún luò	lunluo24			~degenerar; empobrecido; cair (em pobreza); ser reduzido (para mendicância)	to degenerate; impoverished; to fall (into poverty); to be reduced (to begging)
 新华社	新華社	Xīn huá shè	xinhuashe124			~Agência de Notícias Xinhua, agência de imprensa oficial da República Popular da China, fundada em 1931	Xinhua News Agency, official press agency of the People's Republic of China, founded in 1931
@@ -18982,7 +18982,7 @@
 业绩	業績	yè jì	yeji44	7	s	desempenho; resultados	achievement; accomplishment; (in more recent usage) performance (of a business, employee etc); results
 溥		pǔ	pu3			~extenso; permeando; sobrenome Pu	extensive; pervading; surname Pu
 偷渡		tōu dù	toudu14			~imigração ilegal; roubar através da fronteira internacional	illegal immigration; to stowaway (on a ship); to steal across the international border; to run a blockade
-冲刺	衝刺	chōng cì	chongci14	7	v	arrancada final; sprint	(sports) to sprint; to spurt; to dash; to put in a big effort to achieve a goal as the deadline approaches
+冲刺	衝刺	chōng cì	chongci14	7	v	dar a arrancada final; sprint	(sports) to sprint; to spurt; to dash; to put in a big effort to achieve a goal as the deadline approaches
 卡梅伦	卡梅倫	Kǎ méi lún	kameilun322			~Cameron (nome)	Cameron (name)
 电吉他	電吉他	diàn jí tā	dianjita421			~guitarra elétrica	electric guitar
 印第安纳	印第安納	Yìn dì ān nà	yindianna4414			~Indiana, estado dos EUA	Indiana, US state
@@ -19128,7 +19128,7 @@
 归队	歸隊	guī duì	guidui14			~voltar para a unidade; voltar para a sua posição na vida	to return to one's unit; to go back to one's station in life
 转生	轉生	zhuǎn shēng	zhuansheng31			~reencarnação (budismo)	reincarnation (Buddhism)
 推倒		tuī dǎo	tuidao13			~empurrar; derrubar	to push over; to overthrow
-搜救		sōu jiù	soujiu14	7	v	busca e resgate	search and rescue
+搜救		sōu jiù	soujiu14	7	v	buscar e resgatar	search and rescue
 遵照		zūn zhào	zunzhao14	7	v	de acordo com; seguindo	in accordance with; to follow (the rules)
 搞乱	搞亂	gǎo luàn	gaoluan34			~estragar tudo; fazer mau-entese; estragar; confundir; confundir-se	to mess up; to mismanage; to bungle; to confuse; to muddle
 未成年人		wèi chéng nián rén	weichengnianren4222	6	s	menor de idade	minor (i.e. person under 18)
@@ -19411,7 +19411,7 @@
 盗版	盜版	dào bǎn	daoban43	7	v/s	pirata; cópia ilegal	pirated; illegal; see also 正版
 一言		yì yán	yiyan42			~uma frase; breve observação	one sentence; brief remark
 租赁	租賃	zū lìn	zulin14	7	v	alugar; locação	to rent; to lease; to hire
-体检	體檢	tǐ jiǎn	tijian33	4	v	exame médico; check-up	abbr. for 体格检查
+体检	體檢	tǐ jiǎn	tijian33	4	v	fazer exame médico; check-up	abbr. for 体格检查
 签发	簽發	qiān fā	qianfa11			~emitir (um documento); assinar e emitir oficialmente	to issue (a document); to sign and issue officially
 傻帽		shǎ mào	shamao34			~tolo; idiota; estúpido	fool; idiot; foolish; stupid
 养老院	養老院	yǎng lǎo yuàn	yanglaoyuan334	6	s	lar de idosos	nursing home
@@ -19439,7 +19439,7 @@
 斧子		fǔ zi	fuzi30	7	s	machado	axe; hatchet	把
 转录	轉錄	zhuǎn lù	zhuanlu34			~transcrição; fazer uma cópia de uma gravação	transcription; to make a copy of a recording
 栏杆	欄杆	lán gān	langan21	7	s	corrimão; grade	railing; banister
-比方		bǐ fang	bifang30	6	v	exemplo; comparação	analogy; instance; for instance
+比方		bǐ fang	bifang30	6	v	dar como exemplo; comparação	analogy; instance; for instance
 针灸	針灸	zhēn jiǔ	zhenjiu13	7	s	acupuntura	acupuncture and moxibustion; to give or have acupuncture and moxibustion
 音乐厅	音樂廳	yīn yuè tīng	yinyueting141			~sala de concertos; auditório	concert hall; auditorium
 火化		huǒ huà	huohua34			~cremar; incinerar	to cremate; to incinerate
@@ -19609,7 +19609,7 @@
 括		kuò	kuo4			~(em compostos) amarrar; apertar; (em compostos) incluir; compreender; colocar (texto) entre parênteses	(bound form) to tie up; to tighten up; (bound form) to include; to comprise; to put (text) in brackets
 提督		tí dū	tidu21			~o comandante local; governador provincial (em tempos de Qing e Ming)	the local commander; provincial governor (in Qing and Ming times)
 忽悠		hū you	huyou10	7	v	enrolar; enganar na conversa	to rock; to sway; to flicker (e.g. of lights reflected on water); to flutter (e.g. of a flag); to trick sb into doing sth; to dupe; to con
-悔恨		huǐ hèn	huihen34	7	v	remorso	remorse; repentance
+悔恨		huǐ hèn	huihen34	7	v	arrepender-se amargamente; remorso	remorse; repentance
 新英格兰	新英格蘭	Xīn Yīng gé lán	xinyinggelan1122			~Nova Inglaterra	New England
 惹恼	惹惱	rě nǎo	renao33			~ofender	to offend
 旅顺	旅順	Lǚ shùn	lushun34			~L'shun (tratos); distrito de L?shunkou da cidade de Dalian, Liaoning; chamado Port Arthur durante a ocupação russa e a guerra russo-japonesa de 1905	Lüshun; Lüshunkou district of Dalian city 大连市, Liaoning; called Port Arthur during Russian occupation and Russian-Japanese war of 1905
@@ -19998,7 +19998,7 @@
 定于	定於	dìng yú	dingyu42			~definido em; previsto em	set at; scheduled at
 童话故事	童話故事	tóng huà gù shì	tonghuagushi2444			~conto de fadas	fairy tale
 实际应用	實際應用	shí jì yìng yòng	shijiyingyong2444			~aplicação prática	practical application
-审美	審美	shěn měi	shenmei33	6	v	senso estético	esthetics; appreciating the arts; taste
+审美	審美	shěn měi	shenmei33	6	v	apreciar o belo; senso estético	esthetics; appreciating the arts; taste
 寓言		yù yán	yuyan42	7	s	fábula	fable; allegory; parable	则
 节哀顺变	節哀順變	jié āi shùn biàn	jieaishunbian2144			~restringir sua dor, aceitar o destino (frase de condolências)	restrain your grief, accept fate (condolence phrase)
 山头	山頭	shān tóu	shantou12			~topo da montanha	mountain top
@@ -20321,7 +20321,7 @@
 哈瓦那		Hā wǎ nà	hawana134			~Havana, capital de Cuba	Havana, capital of Cuba
 喂养	餵養	wèi yǎng	weiyang43	7	v	alimentar; criar	to feed (a child, domestic animal etc); to keep; to raise (an animal)
 四库全书	四庫全書	Sì kù Quán shū	sikuquanshu4421			~Siku Quanshu (coleção de livros compilados durante a dinastia Qing)	Siku Quanshu (collection of books compiled during Qing dynasty)
-安检	安檢	ān jiǎn	anjian13	4	v	inspeção de segurança	security check (abbr. for 安全检查); to do a security check
+安检	安檢	ān jiǎn	anjian13	4	v	passar pela inspeção de segurança; inspeção	security check (abbr. for 安全检查); to do a security check
 基本原则	基本原則	jī běn yuán zé	jibenyuanze1322			~doutrina fundamental; princípio orientador	fundamental doctrine; guiding principle; raison d'être
 大修		dà xiū	daxiu41			~revisão	overhaul
 太师	太師	tài shī	taishi41			~tutor imperial	imperial tutor
@@ -21357,7 +21357,7 @@
 无时无刻	無時無刻	wú shí wú kè	wushiwuke2224			~(expressão) (quando seguido) em nenhum momento; nunca (Nota: portanto significa "no momento não ...", ou seja, "em todos os tempos".); (quando não seguido) em todos os momentos; sempre	(idiom) (when followed by 不) at no time; never (Note: 无时无刻不 therefore means "at no time not ...", i.e. "at all times".); (when not followed by 不) at all times; always
 枪击案	槍擊案	qiāng jī àn	qiangjian114			~um tiroteio	a shooting
 中国工程院	中國工程院	Zhōng guó Gōng chéng yuàn	zhongguogongchengyuan12124			~Academia Chinesa de Engenharia	Chinese Academy of Engineering
-丰收	豐收	fēng shōu	fengshou11	6	v	colheita farta	to reap a bumper harvest
+丰收	豐收	fēng shōu	fengshou11	6	v	ter boa colheita; colheita farta	to reap a bumper harvest
 潜逃	潛逃	qián táo	qiantao22			~fugir	to abscond; to slink off
 介乎		jiè hū	jiehu41			~deitar-se entre	to lie between
 父女		fù nǚ	funu43	4	s	pai e filha	father and daughter
@@ -21564,7 +21564,7 @@
 最远	最遠	zuì yuǎn	zuiyuan43			~mais distante; a distância máxima	furthest; most distant; at maximum distance
 花店		huā diàn	huadian14			~loja de flores	flower shop
 虎鲸	虎鯨	hǔ jīng	hujing31			~orca; baleia assassina (Orcinus orca)	orca; killer whale (Orcinus orca)
-诚信	誠信	chéng xìn	chengxin24	6	adj	honestidade; integridade	honesty; trustworthiness; good faith
+诚信	誠信	chéng xìn	chengxin24	6	adj	honesto, íntegro; honestidade	honesty; trustworthiness; good faith
 木卫三	木衛三	Mù wèi Sān	muweisan441			~Ganimedes (lua de Júpiter), também conhecido como Júpiter III	Ganymede (moon of Jupiter), aka Jupiter III
 樵		qiáo	qiao2			~lenha; recolher madeira	firewood; gather wood
 防弹衣	防彈衣	fáng dàn yī	fangdanyi241			~colete à prova de balas	bulletproof vest
@@ -22100,7 +22100,7 @@
 南港		Nán gǎng	nangang23			ver 南港区	see 南港区
 反之亦然		fǎn zhī yì rán	fanzhiyiran3142			~vice-versa	vice versa
 赖特	賴特	Lài tè	laite44			~Wright (nome)	Wright (name)
-输血	輸血	shū xuè	shuxue14	7	v	transfusão de sangue	to transfuse blood; to give aid and support
+输血	輸血	shū xuè	shuxue14	7	v	fazer transfusão de sangue	to transfuse blood; to give aid and support
 取景		qǔ jǐng	qujing33			~selecionar uma cena (para filmar, esboçar etc.)	to select a scene (for filming, sketching etc)
 变形金刚	變形金剛	Biàn xíng jīn gāng	bianxingjingang4211			~Transformers (franqueada)	Transformers (franchise)
 陛		bì	bi4			~os passos para o trono	the steps to the throne
@@ -22188,7 +22188,7 @@
 随时随地	隨時隨地	suí shí suí dì	suishisuidi2224	7		a qualquer hora e lugar	anytime and anywhere
 筑城	築城	zhù chéng	zhucheng42			~a fortificação	fortification
 素养	素養	sù yǎng	suyang43	7	s	formação; cultura pessoal	(personal) accomplishment; attainment in self-cultivation
-默契		mò qì	moqi44	7	adj/s	sintonia; entendimento tácito	tacit understanding; mutual understanding; rapport; connected at a deep level with each other; (of team members) well coordinated; tight
+默契		mò qì	moqi44	7	adj/s	em sintonia; entendimento sem palavras	tacit understanding; mutual understanding; rapport; connected at a deep level with each other; (of team members) well coordinated; tight
 紧邻	緊鄰	jǐn lín	jinlin32			~estar bem ao lado; próximo vizinho	to be right next to; close neighbor
 不为人知	不為人知	bù wéi rén zhī	buweirenzhi4221			~não é conhecido por ninguém; secreto; desconhecido	not known to anyone; secret; unknown
 纷	紛	fēn	fen1			~numerosos; confuso; desordenado	numerous; confused; disorderly
@@ -22339,7 +22339,7 @@
 翰林		Hàn lín	hanlin42			~refere-se aos acadêmicos empregados como secretários imperiais a partir do Tang em diante, formando a Academia Imperial Hanlin	refers to academics employed as imperial secretaries from the Tang onwards, forming the Hanlin Imperial Academy 翰林院
 耐用		nài yòng	naiyong44	7	adj	durável	durable
 胁迫	脅迫	xié pò	xiepo24			~obrigar; forçar	to coerce; to compel; to force
-衰竭		shuāi jié	shuaijie12	7	v	falência (de órgão)	organ failure; exhaustion; prostration (medicine)
+衰竭		shuāi jié	shuaijie12	7	v	falhar (órgão); falência de órgão	organ failure; exhaustion; prostration (medicine)
 西语	西語	xī yǔ	xiyu13			~língua ocidental; Espanhol (língua)	western language; Spanish (language)
 臧		zāng	zang1			~bom; direito certo; sobrenome Zang	good; right; surname Zang
 臧		zàng	zang4			variante de 藏; variante de 脏	old variant of 藏; old variant of 脏
@@ -22572,7 +22572,7 @@
 彩蛋		cǎi dàn	caidan34			~casca de ovos pintada; Ovo de Páscoa; (mídia) Ovo de Páscoa (recurso escondido em software ou filme, etc.); cena pós-créditos	painted eggshell; Easter egg; (media) Easter egg (hidden feature in software or a movie etc); post-credits scene
 报废	報廢	bào fèi	baofei44	7	v	virar sucata; ser descartado	to scrap; to dispose of (sth worn-out or damaged)
 忌妒		jì du	jidu40	7	v	inveja; ter inveja	to be jealous of; to envy
-忧愁	憂愁	yōu chóu	youchou12	7	adj	tristeza; preocupação	to be worried
+忧愁	憂愁	yōu chóu	youchou12	7	adj	triste, preocupado; tristeza	to be worried
 振幅		zhèn fú	zhenfu42			~amplitude	amplitude
 思索		sī suǒ	sisuo13	7	v	ponderar	to think deeply; to ponder
 排版		pái bǎn	paiban23			~tipografia	typesetting
@@ -23097,7 +23097,7 @@
 闻名于世	聞名於世	wén míng yú shì	wenmingyushi2224			~mundialmente famoso	world-famous
 玙	璵	yú	yu2			~jade ornamental	ornamental jade
 疗伤	療傷	liáo shāng	liaoshang21			~cura; curar-se; tornar saudável novamente	healing; to heal; to make healthy again
-痛心		tòng xīn	tongxin41	7	adj	de partir o coração	grieved; pained
+痛心		tòng xīn	tongxin41	7	adj	de coração partido; doído	grieved; pained
 面世		miàn shì	mianshi44			~ser publicado (de arte, obras literárias etc.); sair; tomar forma; ver a luz do dia	to be published (of art, literary works etc); to come out; to take shape; to see the light of day
 瞎编	瞎編	xiā biān	xiabian11			~fabricar (uma história)	to fabricate (a story)
 预报	預報	yù bào	yubao44	5	v/s	previsão (do tempo); prever	forecast
@@ -23192,7 +23192,7 @@
 桦	樺	huà	hua4			~(botânica) bétula (gênero Betula)	(botany) birch (genus Betula)
 槐		huái	huai2			~árvore de estudioso chinês (Sophora japonica)	Chinese scholar tree (Sophora japonica); Japanese pagoda tree
 殖		zhí	zhi2			~crescer; reproduzir-se	to grow; to reproduce
-促销	促銷	cù xiāo	cuxiao41	5	v	promoção (de vendas)	to promote sales
+促销	促銷	cù xiāo	cuxiao41	5	v	fazer promoção (de vendas)	to promote sales
 俄亥俄		É hài é	ehaie242			~Ohio	Ohio
 氐		dǐ	di3			~fundação; em geral	foundation; on the whole
 氐		Dī	di1			~nome de uma tribo antiga	name of an ancient tribe
@@ -23428,7 +23428,7 @@
 靖宇		Jìng yǔ	jingyu43			ver 靖宇县	see 靖宇县
 预估	預估	yù gū	yugu41			~estimar; prever; previsão; projeção	to estimate; to forecast; prediction; projection
 生物学家	生物學家	shēng wù xué jiā	shengwuxuejia1421			~o biólogo	biologist
-预警	預警	yù jǐng	yujing43	7	v	alerta antecipado	warning; early warning
+预警	預警	yù jǐng	yujing43	7	v	dar alerta antecipado	warning; early warning
 领有	領有	lǐng yǒu	lingyou33			~possuir	to possess; to own
 风行	風行	fēng xíng	fengxing12			~ficar na moda; pegar; ser popular	to become fashionable; to catch on; to be popular
 看门人	看門人	kān mén rén	kanmenren122			~zelador; vigia	janitor; watchman
@@ -23866,7 +23866,7 @@
 带电	帶電	dài diàn	daidian44			~ser eletrificado; ser acusado; ser vivo	to be electrified; to be charged; to be live
 吐露		tǔ lù	tulu34			~contar; divulgar; revelar	to tell; to disclose; to reveal
 常绿	常綠	cháng lǜ	changlu24			~perene	evergreen
-并购	併購	bìng gòu	binggou44	7	v	fusão e aquisição	merger and acquisition (M and A); acquisition; to take over
+并购	併購	bìng gòu	binggou44	7	v	fundir e adquirir (empresas)	merger and acquisition (M and A); acquisition; to take over
 如愿以偿	如願以償	rú yuàn yǐ cháng	ruyuanyichang2432	7		realizar o desejo	to have one's wish fulfilled
 娘家		niáng jiā	niangjia21			~família da esposa (antes do casamento)	wife's family (before marriage)
 建德		Jiàn dé	jiande42			ver 建德市	see 建德市
@@ -24045,7 +24045,7 @@
 成渝		Chéng Yú	chengyu22			~Chengdu e Chongqing	Chengdu 成都 and Chongqing 重庆
 身家		shēn jiā	shenjia11			~e sua família; antecedentes familiares; pedigree; propriedade de alguém; os ativos totais	oneself and one's family; family background; pedigree; one's property; one's total assets
 过得去	過得去	guò dé qù	guodequ424			~lit. pode passar (uma abertura); fig. pode passar (na vida); toleravelmente bem; não tão mal; Como você está passando?; Como é a vida?	lit. can pass through (an opening); fig. can get by (in life); tolerably well; not too bad; How are you getting by?; How's life?
-郊游	郊遊	jiāo yóu	jiaoyou12	7	v	passeio no campo	to go for an outing; to go on an excursion
+郊游	郊遊	jiāo yóu	jiaoyou12	7	v	passear no campo	to go for an outing; to go on an excursion
 教民		jiào mín	jiaomin42			~aderente a uma religião; converter	adherent to a religion; convert
 新派		xīn pài	xinpai14			~nova facção	new faction
 钚	鈈	bù	bu4			~plutônio (química)	plutonium (chemistry)
@@ -24131,7 +24131,7 @@
 舒曼		Shū màn	shuman14			~Schumann (nome); Robert Schumann (1810-1856), compositor romântico	Schumann (name); Robert Schumann (1810-1856), romantic composer
 越国	越國	Yuè guó	yueguo42			~Estado de Yue; termo genérico para estados no sul da China ou sudeste da Ásia em diferentes períodos históricos	Yue state; generic term for states in south China or southeast Asia at different historical periods
 荒地		huāng dì	huangdi14			~terra devastada; terra não cultivada	wasteland; uncultivated land
-转折	轉折	zhuǎn zhé	zhuanzhe32	7	v	reviravolta	shift in the trend of events; turnaround; plot shift in a book; turn in the conversation
+转折	轉折	zhuǎn zhé	zhuanzhe32	7	v	dar uma virada; reviravolta	shift in the trend of events; turnaround; plot shift in a book; turn in the conversation
 葡萄园	葡萄園	pú táo yuán	putaoyuan222			~vinha	vineyard
 避暑		bì shǔ	bishu43	7	v	fugir do calor	to be away for the summer holidays; to spend a holiday at a summer resort; to prevent sunstroke
 贞洁	貞潔	zhēn jié	zhenjie12			~a castidade	chastity
@@ -24328,7 +24328,7 @@
 东兴	東興	Dōng xīng	dongxing11			ver 东兴区; ver 东兴市	see 东兴区; see 东兴市
 火堆		huǒ duī	huodui31			~fogueira; abrir fogo	bonfire; to open fire
 一空		yì kōng	yikong41			~não deixar à esquerda; (vendido, etc.)	leaving none left; (sold etc) out
-痴呆	痴獃	chī dāi	chidai11	7	adj	demência	stupid; dull; (medicine) dementia; variant of 痴呆
+痴呆	痴獃	chī dāi	chidai11	7	adj	com demência; abobalhado	stupid; dull; (medicine) dementia; variant of 痴呆
 三自		Sān zì	sanzi14			~abreviação de 三自爱国教会; Movimento Patriótico de Três Automadas	abbr. for 三自爱国教会, Three-Self Patriotic Movement
 盲点	盲點	máng diǎn	mangdian23			~ponto cego	blind spot
 不致		bú zhì	buzhi24			~não de tal forma a; não é provável que	not in such a way as to; not likely to
@@ -24624,7 +24624,7 @@
 矗立		chù lì	chuli44	7	v	erguer-se imponente	to tower; standing tall and upright (of large building)
 矿床	礦床	kuàng chuáng	kuangchuang42			~(mineral) depósito	(mineral) deposit
 定金		dìng jīn	dingjin41	7	s	sinal; entrada	down payment; advance payment
-磨损	磨損	mó sǔn	mosun23	7	v	desgaste	to suffer wear and tear; to deteriorate through use; to wear out
+磨损	磨損	mó sǔn	mosun23	7	v	desgastar-se; desgaste	to suffer wear and tear; to deteriorate through use; to wear out
 礼法	禮法	lǐ fǎ	lifa33			~etiqueta; ritos cerimoniais	etiquette; ceremonial rites
 小事一桩	小事一樁	xiǎo shì yì zhuāng	xiaoshiyizhuang3441			~matéria trivial; um pedaço de bolo	trivial matter; a piece of cake
 祗		zhī	zhi1			~respeitoso (ly)	respectful (ly)
@@ -24669,7 +24669,7 @@
 降温	降溫	jiàng wēn	jiangwen41	4	v	esfriar; baixar a temperatura	to become cooler; to lower the temperature; cooling; (of interest, activity etc) to decline
 非人		fēi rén	feiren12			~desumano; (literário) uma pessoa indigna (para nomear, casar etc.)	inhuman; (literary) an unworthy person (to appoint, to marry etc)
 签收	簽收	qiān shōu	qianshou11			~assinar para acusar o recebimento de algo (por exemplo, uma entrega ou documento)	to sign to acknowledge receipt of sth (e.g. a delivery or document)
-紊乱	紊亂	wěn luàn	wenluan34	7	adj	desordem; distúrbio	disorder; chaos
+紊乱	紊亂	wěn luàn	wenluan34	7	adj	desordenado; desordem; distúrbio	disorder; chaos
 非零		fēi líng	feiling12			~não zero	nonzero
 索普		Suǒ pǔ	suopu33			~Thorpe (nome)	Thorpe (name)
 美容院		měi róng yuàn	meirongyuan324			~salão de beleza	beauty salon; beauty parlor
@@ -25431,7 +25431,7 @@
 战马	戰馬	zhàn mǎ	zhanma43			~cavalo de guerra	warhorse
 大闹	大鬧	dà nào	danao44			~causar estragos; correr descontrolado	to cause havoc; to run amok
 太空梭		tài kōng suō	taikongsuo411			~ônibus espacial	space shuttle
-批发	批發	pī fā	pifa11	7	v	atacado	wholesale; bulk trade; distribution
+批发	批發	pī fā	pifa11	7	v	vender no atacado; atacado	wholesale; bulk trade; distribution
 折返		zhé fǎn	zhefan23			~voltar atrás	to turn back
 头条新闻	頭條新聞	tóu tiáo xīn wén	toutiaoxinwen2212			~notícia de topo	top news story
 审判长	審判長	shěn pàn zhǎng	shenpanzhang343			~juiz presidente	presiding judge
@@ -25638,7 +25638,7 @@
 探寻	探尋	tàn xún	tanxun42			~procurar; explorar	to search; to seek; to explore
 扩增	擴增	kuò zēng	kuozeng41			~aumentar; amplificar; estender-se; expandir-se	to augment; to amplify; to extend; to expand
 抄写	抄寫	chāo xiě	chaoxie13			~copiar; transcrever	to copy; to transcribe
-抽样	抽樣	chōu yàng	chouyang14	7	v	amostragem	sample; sampling
+抽样	抽樣	chōu yàng	chouyang14	7	v	tirar amostra; amostragem	sample; sampling
 晃悠		huàng you	huangyou40			~balançar; oscilar; ficar por aí; pairar ao redor	to swing; to sway; to wobble; to hang around; to hover around
 拱门	拱門	gǒng mén	gongmen32			~porta arqueada	arched door
 朱古力		zhū gǔ lì	zhuguli134			~chocolate (estrangeirismo)	chocolate (loanword)	块
@@ -26148,7 +26148,7 @@
 信号灯	信號燈	xìn hào dēng	xinhaodeng441			~luz de sinal; indicador do carro	signal light; car indicator
 大开眼界	大開眼界	dà kāi yǎn jiè	dakaiyanjie4134			abrir os horizontes, ver algo incrível	(idiom) to broaden one's horizons greatly
 停机坪	停機坪	tíng jī píng	tingjiping212			~terra de estacionamento de aeronaves; avental; asfalto (no aeroporto)	aircraft parking ground; apron; tarmac (at airport)
-免税	免稅	miǎn shuì	mianshui34	6	v	isento de impostos	not liable to taxation (of monastery, imperial family etc); tax free; duty free (shop)
+免税	免稅	miǎn shuì	mianshui34	6	v	isentar de impostos; livre de impostos	not liable to taxation (of monastery, imperial family etc); tax free; duty free (shop)
 奸细	奸細	jiān xi	jianxi10			~um espião; uma pessoa astuta	a spy; a crafty person
 内湖	內湖	Nèi hú	neihu42			~Neihu Distrito de Taipei City, Taiwan	Neihu District of Taipei City 台北市, Taiwan
 急救箱		jí jiù xiāng	jijiuxiang241			~kit de primeiros socorros	first-aid kit
@@ -26289,7 +26289,7 @@
 喃喃		nán nán	nannan22			~(onomatopeia) murmurar; murmurar	(onom.) to mutter; to mumble; to murmur
 外行		wài háng	waihang42	7	adj/s	leigo	layman; amateur
 脍炙人口	膾炙人口	kuài zhì rén kǒu	kuaizhirenkou4423			~apelando para as massas; universalmente apreciado (expressão)	appealing to the masses; universally appreciated (idiom)
-腹泻	腹瀉	fù xiè	fuxie44	7	v	diarreia	diarrhea; to have the runs
+腹泻	腹瀉	fù xiè	fuxie44	7	v	ter diarreia	diarrhea; to have the runs
 失态	失態	shī tài	shitai14	7	v	perder a compostura	to forget one's manners; to forget oneself; to lose self-control (in a situation)
 苞		bāo	bao1			~broto; luxuriante; profusa	bud; flower calyx; luxuriant; profuse
 若瑟		Ruò sè	ruose44			~Joseph (nome bíblico)	Joseph (biblical name)
@@ -27208,7 +27208,7 @@
 维京人	維京人	Wéi jīng rén	weijingren212			~Viking	Viking
 皮草		pí cǎo	picao23			~roupa de pele	fur clothing
 翰林院		Hàn lín yuàn	hanlinyuan424			~Academia Imperial Hanlin, com duração da dinastia Tang até 1911	Imperial Hanlin Academy, lasting from Tang dynasty until 1911
-自律		zì lǜ	zilu44	6	v	autodisciplina	self-discipline; self-regulation; autonomy (ethics); autonomic (physiology)
+自律		zì lǜ	zilu44	6	v	ter autodisciplina	self-discipline; self-regulation; autonomy (ethics); autonomic (physiology)
 砯		pīng	ping1			~(antigo) (onomatopeia) som de água contra rochas	(old) (onom.) sound of water against rocks
 艺术馆	藝術館	yì shù guǎn	yishuguan443			~galeria de arte; museu de arte	art gallery; museum of art
 签到	簽到	qiān dào	qiandao14			~registrar-se; entrar	to register; to sign in
@@ -27524,7 +27524,7 @@
 隔开	隔開	gé kāi	gekai21			~separar-se	to separate
 寒舍		hán shè	hanshe24			~minha humilde casa	my humble home
 骤	驟	zhòu	zhou4			~súbito; inesperado; abrupto; de repente	sudden; unexpected; abrupt; suddenly
-接力		jiē lì	jieli14	7	v	revezamento	relay
+接力		jiē lì	jieli14	7	v	revezar-se; revezamento	relay
 默许	默許	mò xǔ	moxu43			~aceitar tacitamente; a aquiescência	to accept tacitly; acquiescence
 斗牛士	鬥牛士	dòu niú shì	douniushi424			~matador; toureiro	matador; toreador; bullfighter
 乐山	樂山	Lè shān	leshan41			ver 乐山市	see 乐山市
@@ -28000,7 +28000,7 @@
 边缘化	邊緣化	biān yuán huà	bianyuanhua124			~marginalizar; a marginalização	to marginalize; marginalization
 卑躬屈膝		bēi gōng qū xī	beigongquxi1111			~curvar-se e dobrar o joelho (expressão); bajulador; dobrar e raspar para favor do curry	to bow and bend the knee (idiom); fawning; bending and scraping to curry favor
 辽金	遼金	Liáo Jīn	liaojin21			~Dinastias de Liao e Jin, a saber: Liao ou dinastia Khitan (907-1125) e dinastia Jurchen Jin (1115-1234)	Liao and Jin dynasties, namely: Liao or Khitan dynasty (907-1125) and Jurchen Jin dynasty (1115-1234)
-近视	近視	jìn shì	jinshi44	6	adj	miopia; míope	shortsighted; nearsighted; myopia
+近视	近視	jìn shì	jinshi44	6	adj	míope; miopia	shortsighted; nearsighted; myopia
 远超过	遠超過	yuǎn chāo guò	yuanchaoguo314			~exceder de longe; superar	to exceed by far; to outclass
 史黛西		Shǐ dài xī	shidaixi341			~a Stacy (nome)	Stacy (name)
 后盾	後盾	hòu dùn	houdun44	7	s	apoio; retaguarda	support; backing
@@ -28234,7 +28234,7 @@
 购得	購得	gòu dé	goude42			~comprar; adquirir	to purchase; to acquire
 咄咄逼人		duō duō bī rén	duoduobiren1112			~arrogantes; vigoroso; agressivo; ameaçador; imperioso	overbearing; forceful; aggressive; menacing; imperious
 赫兹	赫茲	hè zī	hezi41			~hertz (Hz), unidade de frequência; Hertz (nome)	hertz (Hz), unit of frequency; Hertz (name); Heinrich Hertz (1857-1894), German physicist and meteorologist, pioneer of electromagnetic radiation
-喧哗	喧嘩	xuān huá	xuanhua12	7	adj/v	algazarra	hubbub; clamor; to make a racket
+喧哗	喧嘩	xuān huá	xuanhua12	7	adj/v	barulhento; algazarra	hubbub; clamor; to make a racket
 嘲		cháo	chao2			~ridicularizar; zombar	to ridicule; to mock
 嘲		zhāo	zhao1			usado em 嘲哳	used in 嘲哳
 路基		lù jī	luji41			~(engenharia civil)	(civil engineering) roadbed
@@ -28677,7 +28677,7 @@
 洁白	潔白	jié bái	jiebai22	7	adj	branco puro	spotlessly white; pure white
 肿块	腫塊	zhǒng kuài	zhongkuai34			~inchaço; crescimento; tumor; nódulo	swelling; growth; tumor; lump
 流于	流於	liú yú	liuyu22			~mudar (para pior)	to change (for the worse)
-腥		xīng	xing1	7	adj	cheiro de peixe cru	fishy (smell)
+腥		xīng	xing1	7	adj	com cheiro de peixe ou carne crua	fishy (smell)
 蛇头	蛇頭	shé tóu	shetou22			~cabeça de uma cobra; contrabandista humano	head of a snake; human smuggler
 淇		qí	qi2			~nome de um rio	name of a river
 蛋卷		dàn juǎn	danjuan43			~rolo de ovo	egg roll
@@ -32748,7 +32748,7 @@
 浮夸	浮誇	fú kuā	fukua21			~exagerar; ser arrogante; pomposo; grandioso	to exaggerate; to be boastful; pompous; grandiose
 消化系统	消化系統	xiāo huà xì tǒng	xiaohuaxitong1443			~sistema digestivo; trato gastrointestinal	digestive system; gastrointestinal tract
 液化		yè huà	yehua44			~liquefazer	to liquefy
-会诊	會診	huì zhěn	huizhen43	7	v	junta médica	consultation (medical); to meet for diagnosis; (by extension) consultation of different specialists
+会诊	會診	huì zhěn	huizhen43	7	v	consultar em junta médica	consultation (medical); to meet for diagnosis; (by extension) consultation of different specialists
 伤患	傷患	shāng huàn	shanghuan14			~pessoa ferida	injured person
 伧	傖	cāng	cang1			~sujeito baixo; rústico; rude; áspero	low fellow; rustic; rude; rough
 光景		guāng jǐng	guangjing13			~circunstâncias; cena; sobre; provavelmente	circumstances; scene; about; probably
@@ -33471,7 +33471,7 @@
 闭门	閉門	bì mén	bimen42			~fechar uma porta	to close a door
 苹	蘋	píng	ping2			~veado de pato; usado em 苹果	(artemisia); duckweed; used in 苹果
 草纸	草紙	cǎo zhǐ	caozhi33			~papel áspero do palha; papel higiênico; papel marrom	rough straw paper; toilet paper; brown paper
-防疫		fáng yì	fangyi24	7	v	prevenção de epidemias	to prevent epidemics
+防疫		fáng yì	fangyi24	7	v	prevenir epidemias	to prevent epidemics
 蛀牙		zhù yá	zhuya42	7	s	cárie	tooth decay; dental caries; decayed tooth; rotten tooth
 装点	裝點	zhuāng diǎn	zhuangdian13			~decorar; vestir-se	to decorate; to dress up; to deck
 记忆犹新	記憶猶新	jì yì yóu xīn	jiyiyouxin4421	7		ainda fresco na memória	to remain fresh in one's memory (idiom)
@@ -34666,7 +34666,7 @@
 前院		qián yuàn	qianyuan24			~pátio dianteiro; jardim da frente	front courtyard; front yard
 对垒	對壘	duì lěi	duilei43			~enfrentar o adversário (militar, esportes, etc.)	to face off against one's adversary (military, sports etc)
 小量		xiǎo liàng	xiaoliang34			~uma quantidade pequena	a small quantity
-占线	佔線	zhàn xiàn	zhanxian44	5	v	linha ocupada	busy (telephone line)
+占线	佔線	zhàn xiàn	zhanxian44	5	v	estar ocupada (a linha telefônica)	busy (telephone line)
 少数族裔	少數族裔	shǎo shù zú yì	shaoshuzuyi3424			~minoria étnica	ethnic minority
 危机四伏	危機四伏	wēi jī sì fú	weijisifu1142			~o perigo se esconde de todos os lados (expressão)	danger lurks on every side (idiom)
 屡遭	屢遭	lǚ zāo	luzao31			~sofrer repetidamente	to suffer repeatedly
@@ -36648,7 +36648,7 @@
 洋枪	洋槍	yáng qiāng	yangqiang21			~armas de estilo ocidental (em tempos antigos)	western style guns (in former times)
 争气	爭氣	zhēng qì	zhengqi14	7	v	esforçar-se para não decepcionar	to work hard for sth; to resolve on improvement; determined not to fall short
 交心		jiāo xīn	jiaoxin11			~abrir o coração; ter uma conversa de coração para coração	to open one's heart; to have a heart-to-heart conversation
-浮力		fú lì	fuli24	7	s	flutuabilidade	buoyancy
+浮力		fú lì	fuli24	7	s	empuxo (força que faz flutuar)	buoyancy
 人世间	人世間	rén shì jiān	renshijian241			~o mundo secular	the secular world
 代孕		dài yùn	daiyun44			~servir como mãe substituta; sub-recuperação	to serve as a surrogate mother; surrogacy
 仪队	儀隊	yí duì	yidui24			~guarda de honra; esquadrão de desfile	honor guard; parade squad
@@ -36691,7 +36691,7 @@
 禁绝	禁絕	jìn jué	jinjue42			~proibir totalmente; acabar	to totally prohibit; to put an end to
 稔		rěn	ren3			~(literário) grãos maduros; maduro; colheita; ano; (literário) muito familiarizado com; bem familiarizado com	(literary) ripe grain; ripe; harvest; year; (literary) very familiar with; well acquainted with
 夜深人静	夜深人靜	yè shēn rén jìng	yeshenrenjing4124			~na calada da noite (expressão)	in the dead of night (idiom)
-笔试	筆試	bǐ shì	bishi34	4	v	prova escrita	written examination; paper test (for an applicant)
+笔试	筆試	bǐ shì	bishi34	4	v	fazer prova escrita; prova escrita	written examination; paper test (for an applicant)
 太阳眼镜	太陽眼鏡	tài yáng yǎn jìng	taiyangyanjing4234			~óculos de sol	sunglasses
 线性方程	線性方程	xiàn xìng fāng chéng	xianxingfangcheng4412			~equação linear (matemática)	linear equation (math.)
 终战	終戰	zhōng zhàn	zhongzhan14			~fim da guerra	end of the war
@@ -36888,7 +36888,7 @@
 剃头	剃頭	tì tóu	titou42			~ter a cabeça raspada	to have one's head shaved
 受虐狂		shòu nüè kuáng	shounuekuang442			~masoquismo; masoquista	masochism; masochist
 可喜可贺	可喜可賀	kě xǐ kě hè	kexikehe3334			~digno de celebração; gratificante; Parabéns!	worthy of celebration; gratifying; Congratulations!
-剧变	劇變	jù biàn	jubian44	7	v	mudança drástica	to change dramatically; radical change
+剧变	劇變	jù biàn	jubian44	7	v	mudar drasticamente; mudança drástica	to change dramatically; radical change
 合租		hé zū	hezu21			~alugar em conjunto com outras pessoas; co-aluguer	to rent jointly with other people; co-renting
 同桌		tóng zhuō	tongzhuo21			~companheiro de mesa; companheiro de assento	desk-mate; seat-mate
 呢喃		ní nán	ninan22			~sussurrando; murmurando	(onom.) twittering of birds; whispering; murmuring
@@ -38403,7 +38403,7 @@
 广度	廣度	guǎng dù	guangdu34			~largura	breadth
 看相		kàn xiàng	kanxiang44			~contar a fortuna lendo as características faciais do sujeito	to tell fortune by reading the subject's facial features
 碎肉		suì ròu	suirou44			~carne moída; carne picada	ground meat; mincemeat
-座谈	座談	zuò tán	zuotan42	7	v	mesa-redonda; conversa informal	to have an informal discussion	次,个
+座谈	座談	zuò tán	zuotan42	7	v	conversar em mesa-redonda	to have an informal discussion	次,个
 延年		yán nián	yannian22			~prolongar a vida	to prolong life
 禁卫军	禁衛軍	jìn wèi jūn	jinweijun441			~guarda imperial	imperial guard
 开放源码	開放源碼	kāi fàng yuán mǎ	kaifangyuanma1423			~(informática) código aberto	(computing) open-source
@@ -39978,7 +39978,7 @@
 捺		nà	na4			~pressionar com firmeza; suprimir; acidente vascular cerebral em caracteres chineses (por exemplo, o último golpe de)	to press down firmly; to suppress; right-falling stroke in Chinese characters (e.g. the last stroke of 大)
 转念	轉念	zhuǎn niàn	zhuannian34			~ter dúvidas sobre algo; pensar melhor	to have second thoughts about sth; to think better of
 辗转反侧	輾轉反側	zhǎn zhuǎn fǎn cè	zhanzhuanfance3334			~	to toss and turn restlessly (in the bed)
-辛酸		xīn suān	xinsuan11	7	adj	amargura	pungent (taste); bitter; fig. sad; miserable
+辛酸		xīn suān	xinsuan11	7	adj	doloroso, amargo; amargura	pungent (taste); bitter; fig. sad; miserable
 插花		chā huā	chahua11			~arranjo de flores	flower arranging; ikebana
 辣妈	辣媽	là mā	lama41			~(coloquial) mãe gostosa	(coll.) hot mom
 摹		mó	mo2			~(em compostos) imitar; copiar	(bound form) to imitate; to copy
@@ -40375,7 +40375,7 @@
 开花结果	開花結果	kāi huā jiē guǒ	kaihuajieguo1113			~lit. florescer e dar frutos (expressão); fig. concretizar-se; produzir resultados favoráveis	lit. to blossom and bear fruit (idiom); fig. to come to fruition; to yield favorable results
 德尔塔	德爾塔	dé ěr tǎ	deerta233			~delta (Carta grega , ?)	delta (Greek letter Δ, δ)
 心酸		xīn suān	xinsuan11	7	adj	de dar dó; aperto no coração	to feel sad
-忙乱	忙亂	máng luàn	mangluan24	7	adj	correria; afobado	rushed and muddled
+忙乱	忙亂	máng luàn	mangluan24	7	adj	atarefado, afobado; correria	rushed and muddled
 思量		sī liang	siliang10			~contar; considerar; virar-se na mente	to reckon; to consider; to turn over in one's mind
 恍然大悟		huǎng rán dà wù	huangrandawu3244	7		cair a ficha	(idiom) to suddenly realize; to suddenly see the light
 十二支		shí èr zhī	shierzhi241			~os 12 ramos terrestres,,,,,,,, (usados ciclicamente no calendário e como número ordinal)	the 12 earthly branches 子, 丑, 寅, 卯, 辰, 巳, 午, 未, 申, 酉, 戌, 亥 (used cyclically in the calendar and as ordinal number)
@@ -40809,7 +40809,7 @@
 贴图	貼圖	tiē tú	tietu12			~adesivo (mensagens sociais) (Taiwan)	sticker (social messaging) (Tw)
 美中不足		měi zhōng bù zú	meizhongbuzu3142	7		único defeito	everything is fine except for one small defect (idiom); the fly in the ointment
 老酒		lǎo jiǔ	laojiu33			~	wine, esp. Shaoxing wine
-联欢	聯歡	lián huān	lianhuan21	7	v	confraternização	to have a get-together; celebration; party
+联欢	聯歡	lián huān	lianhuan21	7	v	confraternizar; confraternização	to have a get-together; celebration; party
 联络官	聯絡官	lián luò guān	lianluoguan241			~oficial de ligação	liaison officer
 肺腑之言		fèi fǔ zhī yán	feifuzhiyan4312			~palavras do fundo do coração	words from the bottom of one's heart
 胃癌		wèi ái	weiai42			~câncer de estômago	stomach cancer
@@ -41248,7 +41248,7 @@
 炳文		bǐng wén	bingwen32			~estilo luminoso	luminous style
 卖春	賣春	mài chūn	maichun41			~envolver-se em prostituição	to engage in prostitution
 热中子	熱中子	rè zhōng zǐ	rezhongzi413			~nêutrons térmicos	thermal neutron
-热议	熱議	rè yì	reyi44	6	v	debate acalorado	to discuss passionately; heated debate
+热议	熱議	rè yì	reyi44	6	v	debater com entusiasmo; debate acalorado	to discuss passionately; heated debate
 焜		kūn	kun1			~brilhante	brilliant
 危险品	危險品	wēi xiǎn pǐn	weixianpin133			~materiais perigosos	hazardous materials
 参半	參半	cān bàn	canban14			~metade; metade e metade; ambos ... e; tanto ... quanto; igualmente	half; half and half; both ... and ...; just as much ... as ...; equally
@@ -41851,7 +41851,7 @@
 水合物		shuǐ hé wù	shuihewu324			~hidratar; composto hidratado	hydrate; hydrated compound
 水污染		shuǐ wū rǎn	shuiwuran313			~poluição da água	water pollution
 领衔主演	領銜主演	lǐng xián zhǔ yǎn	lingxianzhuyan3233			~atores principais (em um show); estrelando	leading actors (in a show); starring
-颈椎	頸椎	jǐng zhuī	jingzhui31	6	s	vértebras cervicais	cervical vertebra; the seven cervical vertebrae in the neck of humans and most mammals
+颈椎	頸椎	jǐng zhuī	jingzhui31	6	s	coluna cervical; vértebras do pescoço	cervical vertebra; the seven cervical vertebrae in the neck of humans and most mammals
 颠茄	顛茄	diān qié	dianqie12			~	deadly nightshade (Atropa belladonna)
 污名		wū míng	wuming12			~má reputação; estigma	bad reputation; stigma
 鬲		gé	ge2			~panela de barro; caldeirão de ferro; sobrenome Ge	earthen pot; iron cauldron; surname Ge
@@ -43839,7 +43839,7 @@
 物态	物態	wù tài	wutai44			~(física) estado de matéria	(physics) state of matter
 跑鞋		pǎo xié	paoxie32			~sapatos de corrida	running shoes
 牵引力	牽引力	qiān yǐn lì	qianyinli134			~força motriz; tração	motive force; traction
-跳高		tiào gāo	tiaogao41	5	v	salto em altura	(athletics) high jump
+跳高		tiào gāo	tiaogao41	5	v	salto em altura (atletismo)	(athletics) high jump
 特赦令		tè shè lìng	tesheling444			~decreto para conceder um perdão especial	decree to grant a special pardon
 踉跄	踉蹌	liàng qiàng	liangqiang44			~cambalear	to stagger; to walk falteringly
 犛		lí	li2			~iaque	black ox; yak
@@ -43991,7 +43991,7 @@
 如火如荼		rú huǒ rú tú	ruhuorutu2322			~como fogo (expressão); imparável	like wildfire (idiom); unstoppable
 赴会	赴會	fù huì	fuhui44			~ir a uma reunião	to go to a meeting
 姗姗来迟	姍姍來遲	shān shān lái chí	shanshanlaichi1122			~chegar atrasado; chegar devagar; ser lento na vinda	to be late; to arrive slowly; to be slow in the coming
-娇气	嬌氣	jiāo qì	jiaoqi14	7	adj	fresco; delicado demais	delicate; squeamish; finicky
+娇气	嬌氣	jiāo qì	jiaoqi14	7	adj	cheio de frescura; delicado demais	delicate; squeamish; finicky
 娱乐中心	娛樂中心	yú lè zhōng xīn	yulezhongxin2411			~parque de diversões; centro de recreação; centro de entretenimento	amusement park; recreation center; entertainment center
 超跑		chāo pǎo	chaopao13			~supercarro; abreviação de 超级跑车	supercar; abbr. for 超级跑车
 媒婆		méi pó	meipo22			~casamenteiro	matchmaker
@@ -45184,7 +45184,7 @@
 既得		jì dé	jide42			~investidos; já obtidos; aqui	vested in; already obtained; vesting
 日偏食		rì piān shí	ripianshi412			~eclipse parcial do sol	partial eclipse of the sun
 昌明		chāng míng	changming12			~florescendo; prosperando	flourishing; thriving
-保修		bǎo xiū	baoxiu31	6	v	garantia (conserto)	to promise to keep sth in good repair; guarantee; warranty
+保修		bǎo xiū	baoxiu31	6	v	dar garantia (de conserto)	to promise to keep sth in good repair; guarantee; warranty
 保准	保準	bǎo zhǔn	baozhun33			~garantir; confiável; com certeza	to guarantee; reliable; for sure; variant of 保准
 借刀杀人	借刀殺人	jiè dāo shā rén	jiedaosharen4112			~emprestar a alguém uma faca para matar alguém; pedir a outra pessoa para fazer o seu trabalho sujo; atacar usando a força de outra (expressão)	to lend sb a knife to kill sb; to get sb else to do one's dirty work; to attack using the strength of another (idiom)
 借酒浇愁	借酒澆愁	jiè jiǔ jiāo chóu	jiejiujiaochou4312			~(expressão) afogar as dores	(idiom) to drown one's sorrows
@@ -46851,7 +46851,7 @@
 近照		jìn zhào	jinzhao44			~foto recente	recent photo
 退散		tuì sàn	tuisan44			~recuar e se espalhar; recuar; diminuir	to retreat and scatter; to recede; to wane
 田亩	田畝	tián mǔ	tianmu23			~campo	field
-退税	退稅	tuì shuì	tuishui44	6	v	restituição de imposto	tax rebate or refund
+退税	退稅	tuì shuì	tuishui44	6	v	restituir imposto; restituição	tax rebate or refund
 田土		tián tǔ	tiantu23			~terras agrícolas	farmland
 逐字逐句		zhú zì zhú jù	zhuzizhuju2424			~literal; palavra por palavra; palavra por palavra e frase por frase	literal; word for word; word by word and phrase by phrase
 田径运动	田徑運動	tián jìng yùn dòng	tianjingyundong2444			~esportes de atletismo	track and field sports
@@ -48213,7 +48213,7 @@
 变形虫	變形蟲	biàn xíng chóng	bianxingchong422			~(fig.) alguém ou algo que seja altamente adaptável ou mutável	amoeba; (fig.) sb or sth that is highly adaptable or changeable
 秽语	穢語	huì yǔ	huiyu43			~linguagem obscena	obscene language
 空防		kōng fáng	kongfang12			~força aérea; defesa aérea	air force; air defense
-筛查	篩查	shāi chá	shaicha12	7	v	triagem	to screen (for disease etc)
+筛查	篩查	shāi chá	shaicha12	7	v	fazer triagem; rastrear	to screen (for disease etc)
 古风	古風	gǔ fēng	gufeng31			estilo antigo (roupas, música); costume antigo	old style; old custom; a pre-Tang Dynasty genre of poetry aka 古体诗
 糖蜜		táng mì	tangmi24			~melaço; xarope	molasses; syrup
 纸尿裤	紙尿褲	zhǐ niào kù	zhiniaoku344			~fralda descartável	disposable diaper
@@ -50802,7 +50802,7 @@
 易爆		yì bào	yibao44			~explosivo	explosive
 春夏秋冬		chūn xià qiū dōng	chunxiaqiudong1411			~as quatro estações; primavera, verão, outono e inverno	the four seasons; spring, summer, autumn and winter
 春风得意	春風得意	chūn fēng dé yì	chunfengdeyi1124			~corado com sucesso; orgulhoso do sucesso de alguém (em exames, promoção etc.); tão satisfeito quanto o soco	flushed with success; proud of one's success (in exams, promotion etc); as pleased as punch
-防汛		fáng xùn	fangxun24	7	v	prevenção de enchentes	flood control; anti-flood (precautions)
+防汛		fáng xùn	fangxun24	7	v	prevenir enchentes	flood control; anti-flood (precautions)
 晚生		wǎn shēng	wansheng31			~Eu (autodepreciativo, na frente dos anciãos) (antigo)	I (self-deprecatory, in front of elders) (old)
 暧昧关系	曖昧關係	ài mèi guān xì	aimeiguanxi4414			~relacionamento obscuro; caso; relacionamento adúltero	shady relationship; affair; adulterous relationship
 曝晒	曝曬	pù shài	pushai44			~expor à luz solar forte	to expose to strong sunlight
@@ -51612,7 +51612,7 @@
 芥子气	芥子氣	jiè zǐ qì	jieziqi434			~gás mostarda	mustard gas
 羁旅	羈旅	jī lǚ	jilu13			~(literário) ficar muito tempo em um lugar longe de casa; (literário) pessoa que vive em uma terra alienígena	(literary) to stay long in a place far from home; (literary) person who lives in an alien land
 花豹		huā bào	huabao14			~leopardo	leopard	只
-苦笑		kǔ xiào	kuxiao34	7	v	sorriso amargo	to force a smile; a bitter laugh
+苦笑		kǔ xiào	kuxiao34	7	v	sorrir com amargura; sorriso amargo	to force a smile; a bitter laugh
 茶包		chá bāo	chabao21			~saco de chá; (gíria) problema (estrangeirismo)	tea bag; (slang) trouble (loanword)
 草蜢		cǎo měng	caomeng33			~gafanhoto	grasshopper
 耗电	耗電	hào diàn	haodian44			~consumir eletricidade; consumo de energia	to consume electricity; power consumption
@@ -52242,7 +52242,7 @@
 越橘		yuè jú	yueju42			~	cowberry (Vaccinium vitis-idaea)
 跨界		kuà jiè	kuajie44			~ir além da fronteira; ser transfronteiriço; (fig.) fazer a transição para um novo campo de atuação; ser interdisciplinar	to go beyond the border; to be transboundary; (fig.) to transition to a new field of endeavor; to be interdisciplinary
 路人皆知		lù rén jiē zhī	lurenjiezhi4211			~entendido por todos (expressão); bem conhecido; um nome familiar	understood by everyone (idiom); well known; a household name
-跳远	跳遠	tiào yuǎn	tiaoyuan43	5	v	salto em distância	long jump (athletics)
+跳远	跳遠	tiào yuǎn	tiaoyuan43	5	v	salto em distância (atletismo)	long jump (athletics)
 寻根	尋根	xún gēn	xungen21			~procurar as raízes; chegar ao fundo de um assunto	to seek one's roots; to get to the bottom of a matter
 轻车熟路	輕車熟路	qīng chē shú lù	qingcheshulu1124			~lit. dirigir uma carruagem leve em uma estrada familiar (expressão); fig. fazer algo rotineiramente e com facilidade; um passeio no parque	lit. to drive a lightweight chariot on a familiar road (idiom); fig. to do sth routinely and with ease; a walk in the park
 辣子		là zi	lazi40			~pimenta caiena; pimenta	cayenne pepper; chili
@@ -59142,7 +59142,7 @@
 韶华	韶華	sháo huá	shaohua22			~(literário) anos primos; anos jovens	(literary) prime years; youthful years
 顶灯	頂燈	dǐng dēng	dingdeng31			~luz de cúpula (de um táxi etc.); luz do teto (em um quarto); luz interior (de um carro); luz no topo de um mastro etc	dome light (of a taxi etc); ceiling light (in a room); interior light (of a car); light on the top of a mast etc
 颂赞	頌贊	sòng zàn	songzan44			~elogiar	to praise
-预售	預售	yù shòu	yushou44	7	v	pré-venda	to sell in advance
+预售	預售	yù shòu	yushou44	7	v	fazer pré-venda	to sell in advance
 领命	領命	lǐng mìng	lingming34			~aceitar uma ordem	to accept an order
 颈背	頸背	jǐng bèi	jingbei34			~a imita	nape
 极南	極南	jí nán	jinan22			~extremo sul	extreme south

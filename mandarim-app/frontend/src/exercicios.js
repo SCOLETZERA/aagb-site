@@ -39,7 +39,9 @@ function mesmoSentido(a, b) {
 /** Até n alternativas: a certa e outras que não poderiam estar certas também. Prefere as de tamanho parecido. */
 function alternativas(certa, pool, campo, n = 4) {
   const vistas = new Set([certa[campo]]), boas = [];
-  const serve = (x) => x.h !== certa.h && som(x.p) !== som(certa.p) && !mesmoSentido(x.t, certa.t);
+  // nenhuma das leituras da outra palavra pode soar igual à certa (系 jì também se lê xì, como 戏)
+  const soaIgual = (x) => (LEITURAS.get(x.h) || [x]).some((l) => som(l.p) === som(certa.p));
+  const serve = (x) => x.h !== certa.h && som(x.p) !== som(certa.p) && !soaIgual(x) && !mesmoSentido(x.t, certa.t);
   const outras = embaralhar(pool.filter(serve));
   const perto = (x) => (x.h.length === certa.h.length ? 0 : 1) + (campo === "p" && silabas(x.p) !== silabas(certa.p) ? 1 : 0);
   for (const x of outras.sort((a, b) => perto(a) - perto(b))) {
