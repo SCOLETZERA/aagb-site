@@ -1,0 +1,24 @@
+# 2 | 红 | Cores | Branco, preto, verde, vermelho
+白色=cor branca; branco|黑色=cor preta; preto|红色=cor vermelha; vermelho|绿色=cor verde; verde|红茶=chá preto|绿茶=chá verde|奶茶=chá com leite|画=pintar; quadro; desenho|晴=ensolarado; céu limpo|有意思=interessante
+# 2 | 班 | Na escola | Turma, caderno, caneta
+班=turma; turno de trabalho|高中=ensino médio|开学=começar as aulas (do período)|考=fazer prova; testar|教=ensinar|词=palavra|笔=caneta; lápis|本子=caderno|书包=mochila escolar|面=face; macarrão; (classificador de coisas planas)
+# 2 | 出 | Ir e vir | Sair, entrar, subir, descer
+出来=sair (para cá)|出去=sair (para lá)|进来=entrar (para cá)|进去=entrar (para lá)|上来=subir (para cá)|上去=subir (para lá)|下来=descer (para cá)|下去=descer (para lá); continuar|回来=voltar (para cá)|回去=voltar (para lá)
+# 2 | 过 | Vai e volta 2 | Passar, levantar, caminhar
+过来=vir até aqui|过去=ir até lá; passado|起来=levantar-se; (começar a)|过(guo)=(já ter feito: experiência vivida)|走路=andar a pé|跑=correr|飞=voar|站=ficar de pé; parada, estação|出门=sair de casa|出国=ir para o exterior
+# 2 | 里 | Onde está? | Lados, portas e andares
+里面=dentro; interior|外面=fora; lado de fora|上面=em cima; parte de cima|下面=embaixo; parte de baixo|门口=entrada; porta|楼=prédio; andar|间=(classificador de cômodos); entre|位=(classificador respeitoso de pessoas)|路上=no caminho|洗手间=banheiro
+# 2 | 街 | Pela rua | Transporte, lojas e bilhetes
+公交车=ônibus|车站=estação; ponto (de ônibus)|打车=pegar um táxi; chamar um carro|机票=passagem de avião|门票=ingresso (de entrada)|商场=shopping; loja de departamentos|药店=farmácia|饭馆=restaurante|往=em direção a|外国=país estrangeiro; estrangeiro
+# 2 | 家 | Família e gente | Avós, crianças, você mesmo
+爷爷=avô (paterno)|奶奶=avó (paterna)|男孩儿=menino|女孩儿=menina|小孩儿=criança|小时候=na infância; quando criança|自己=si mesmo; próprio|个子=estatura; altura (de pessoa)|姓名=nome completo|名=nome; (classificador de pessoas)
+# 2 | 玩 | Tempo livre | Bola, natação, internet
+球=bola|打=bater; jogar (com as mãos); fazer (ligação)|踢=chutar; jogar (futebol)|足球=futebol|篮球=basquete|游=nadar; passear|爱好=passatempo; gostar muito de|上网=entrar na internet|网上=na internet; on-line|鸟=pássaro
+# 2 | 衣 | Coisas de usar | Calça, relógio, cama
+裤子=calça|手表=relógio de pulso|条=(classificador de coisas compridas)|包=bolsa; embrulhar|床=cama|拿=pegar; segurar|打开=abrir; ligar (aparelho)|忘=esquecer|记得=lembrar-se|动=mover-se; mexer
+# 2 | 帮 | Gentileza | Ajudar, pedir desculpas, sentir
+帮=ajudar|帮忙=dar uma ajuda|不好意思=desculpe; com licença; ficar sem graça|不错=nada mau; muito bom|舒服=confortável; sentir-se bem|快乐=feliz; alegre|没意思=sem graça; chato|坏=ruim; estragado|生日=aniversário|过年=comemorar o Ano-Novo Chinês
+# 2 | 时 | Quando e com que frequência | Sempre, às vezes, quase
+时=hora; quando|有时=às vezes|经常=com frequência; sempre|从小=desde pequeno|快要=estar quase (acontecendo)|一会儿=um instante; daqui a pouco|周=semana|正=justamente; bem na hora|完=terminar; acabar|万=dez mil
+# 2 | 么 | Ligando ideias | Assim, mas, mais que
+这么=tão; deste jeito|那么=então; tão; daquele jeito|这样=assim; deste modo|那样=daquele modo|但=mas; porém|还是=ou (em perguntas); ainda assim|跟=com; seguir|比=mais... que (comparação); comparar|地(de)=-mente (liga o modo ao verbo)|着(zhe)=(estado que continua)|啊(a)=(partícula de ênfase)

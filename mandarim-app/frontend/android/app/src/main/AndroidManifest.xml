@@ -39,7 +39,17 @@
         </provider>
     </application>
 
-    <!-- Permissões mínimas: o app é 100% offline (sem INTERNET). -->
+    <!-- Android 11+: sem isto o app não enxerga o motor de voz do aparelho. -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE" />
+        </intent>
+        <intent>
+            <action android:name="android.speech.action.RECOGNIZE_SPEECH" />
+        </intent>
+    </queries>
+
+    <!-- Permissões mínimas: o app é 100% offline (sem INTERNET). A voz e o microfone são do sistema. -->
 
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-permission android:name="android.permission.VIBRATE" />

@@ -1,0 +1,94 @@
+# 3 | 脸 | Aparência | Como a pessoa é por fora
+矮=baixo (de altura)|胖=gordo|瘦=magro|短=curto|老=velho; sempre (antes de verbo)|年轻=jovem|脸=rosto|头发=cabelo|腿=perna|脚=pé
+# 3 | 病 | Corpo e saúde | Resfriado, febre, hospital
+耳朵=orelha; ouvido|牙=dente|感冒=resfriado; ficar resfriado|发烧=ter febre|病人=paciente; doente|住院=ser internado|出院=receber alta do hospital|健康=saudável; saúde|锻炼=exercitar-se; treinar|洗澡=tomar banho
+# 3 | 叔 | Família e vizinhança | Tios, casal, vizinhos
+阿姨=tia; senhora (trato gentil)|叔叔=tio (irmão mais novo do pai); senhor|爱人=esposo ou esposa|夫妻=marido e mulher; casal|姐妹=irmãs|大人=adulto|老人=pessoa idosa|邻居=vizinho(a)|客人=visita; cliente|司机=motorista
+# 3 | 员 | Quem faz o quê | Profissões e papéis
+男人=homem|男生=rapaz; aluno|女生=moça; aluna|名人=pessoa famosa|校长=diretor(a) de escola|经理=gerente|画家=pintor(a)|运动员=atleta|留学生=estudante no exterior|同事=colega de trabalho
+# 3 | 怕 | O que sinto | Medo, raiva, pressa
+害怕=ter medo|怕=temer; ter medo de|生气=ficar com raiva|着急=ficar aflito; preocupar-se|急=com pressa; urgente|哭=chorar|放心=ficar tranquilo|关心=importar-se com; cuidar|满意=satisfeito|感到=sentir
+# 3 | 聪 | Jeito de ser | Inteligente, gentil, cuidadoso
+聪明=inteligente|热情=caloroso; entusiasmado|认真=sério; dedicado|可爱=fofo; adorável|奇怪=estranho|安静=quieto; silencioso|小心=tomar cuidado; cuidadoso|清楚=claro; saber bem|明白=entender; claro|懂得=entender; saber
+# 3 | 饿 | Fome e sede | No restaurante e em casa
+饱=satisfeito; cheio (de comer)|饿=com fome|渴=com sede|尝=provar (comida)|甜=doce|新鲜=fresco|菜单=cardápio|外卖=comida por entrega; delivery|请客=convidar e pagar a conta|做客=ser visita na casa de alguém
+# 3 | 碗 | À mesa | Tigela, hashi, sobremesa
+碗=tigela|盘子=prato (louça)|勺子=colher|筷子=hashi; pauzinhos|瓶子=garrafa|蛋糕=bolo|香蕉=banana|糖=açúcar; bala|冰激凌=sorvete|鸡=galinha; frango
+# 3 | 饮 | Bebidas e mercado | Gelo, cerveja, arroz
+饮料=bebida|啤酒=cerveja|酒=bebida alcoólica|矿泉水=água mineral|冰=gelo|方便面=macarrão instantâneo|米=arroz cru; metro|牛=boi; vaca|羊=ovelha; cabra|斤=jin (meio quilo)
+# 3 | 裙 | Roupas | O que vestir hoje
+衬衫=camisa|上衣=parte de cima (da roupa)|大衣=casaco; sobretudo|短裤=short; bermuda|裙子=saia; vestido|鞋=sapato|雨衣=capa de chuva|伞=guarda-chuva|箱子=mala; caixa|双=par de (sapatos, hashis)
+# 3 | 屋 | Dentro de casa | Cômodos e aparelhos
+房子=casa; imóvel|屋子=quarto; cômodo|卫生间=banheiro|楼梯=escada|电梯=elevador|沙发=sofá|灯=lâmpada; luz|冰箱=geladeira|空调=ar-condicionado|洗衣机=máquina de lavar
+# 3 | 扫 | Arrumar a casa | Limpar, mudar, trocar
+打扫=fazer faxina; limpar|扫=varrer|干净=limpo|脏=sujo|刷=escovar; passar (cartão)|牙刷=escova de dentes|搬=carregar; mudar de lugar|搬家=mudar-se de casa|换=trocar|关=fechar; desligar
+# 3 | 城 | Na cidade | Ruas, esquinas e parques
+城市=cidade|街=rua|马路=rua; avenida|路口=cruzamento; esquina|路边=beira da rua; calçada|红绿灯=semáforo|公园=parque|花园=jardim|小区=condomínio; conjunto residencial|银行=banco
+# 3 | 骑 | Em movimento | Bicicleta, trem-bala, voo
+汽车=carro; automóvel|自行车=bicicleta|船=barco; navio|高铁=trem-bala|骑=andar de (bicicleta, cavalo)|辆=(classificador de veículos)|起飞=decolar|检票=conferir o bilhete|晚点=atrasar (trem, voo)|护照=passaporte
+# 3 | 东 | Pontos cardeais | Norte, sul, leste, oeste
+东=leste|南=sul|西=oeste|北=norte|东北=nordeste|东南=sudeste|西北=noroeste|西南=sudoeste|东方=o Oriente; leste|西方=o Ocidente; oeste
+# 3 | 近 | Lugares e direções | Perto, no meio, na frente
+南方=sul; região sul|北方=norte; região norte|地方(dìfang)=lugar|地点=local; ponto|附近=arredores; por perto|中间=no meio; entre|面前=na frente de; diante|身边=ao lado de alguém; consigo|方向=direção|向=para; em direção a
+# 3 | 季 | As quatro estações | Primavera, verão, outono, inverno
+春天=primavera|夏天=verão|秋天=outono|冬天=inverno|四季=as quatro estações|季节=estação do ano|季=estação; trimestre|凉快=fresco (clima)|刮=ventar; soprar; raspar|环境=ambiente; meio ambiente
+# 3 | 节 | Festas e folgas | Feriados e presentes
+节日=festa; feriado|节=festa; (classificador de aulas)|过节=comemorar um feriado|新年=Ano-Novo|晚会=festa à noite; gala|礼物=presente|假期=férias; folga|放假=entrar de férias; ter folga|休假=tirar férias|周末=fim de semana
+# 3 | 前 | Dias e anos | Anteontem, depois de amanhã
+前天=anteontem|后天=depois de amanhã|前年=há dois anos|后年=daqui a dois anos|平时=normalmente; no dia a dia|工作日=dia útil|刻=quarto de hora; esculpir|半天=meio dia; muito tempo|最近=ultimamente; recentemente|以前=antes; antigamente
+# 3 | 刚 | Antes e depois | Acabou de, logo, finalmente
+以后=depois; no futuro|后来=mais tarde; depois (no passado)|然后=depois; em seguida|先=primeiro; antes|刚=acabar de (fazer)|刚才=agora há pouco|刚刚=agorinha; acabar de|马上=já; imediatamente|突然=de repente|终于=finalmente
+# 3 | 级 | Escola | Séries, notas, biblioteca
+年级=série; ano escolar|学期=semestre letivo|初中=ensino fundamental II|班级=turma; classe|校园=campus; área da escola|黑板=quadro-negro|图书馆=biblioteca|室=sala|作业=lição de casa|成绩=nota; resultado
+# 3 | 练 | Hora de estudar | Livro, dicionário, exercício
+课本=livro didático|课文=texto da lição|词典=dicionário (de palavras)|字典=dicionário (de caracteres)|铅笔=lápis|笔记=anotações|笔记本=caderno; notebook|练习=praticar; exercício|复习=revisar a matéria|数学=matemática
+# 3 | 语 | Língua e cultura | Frases, vozes e histórias
+语言=língua; idioma|外语=língua estrangeira|句子=frase|句=(classificador de frases)|对话=diálogo; dialogar|声音=som; voz|声=som; voz; tom|页=página|文化=cultura|历史=história (matéria)|讲=falar; explicar; contar
+# 3 | 旅 | Morar e viajar fora | Estudar no exterior, bagagem
+留学=estudar no exterior|外地=outra cidade; outra região|世界=mundo|国家=país; Estado|游客=turista|行李=bagagem|出发=partir; sair|离开=ir embora de; deixar|来自=vir de (origem)|经过=passar por; depois de
+# 3 | 办 | No trabalho | Reuniões, tarefas, soluções
+办公室=escritório|开会=fazer reunião|会议=reunião; conferência|请假=pedir licença (faltar)|服务=servir; serviço|名单=lista de nomes|发=enviar; distribuir|完成=concluir; completar|办=fazer; resolver; tratar de|办法=jeito; solução
+# 3 | 照 | Aparelhos e fotos | Ligar, carregar, fotografar
+开机=ligar o aparelho|关机=desligar o aparelho|电=eletricidade; bateria|电子书=livro digital|耳机=fone de ouvido|相机=câmera fotográfica|拍照=tirar foto|照相=tirar foto|照片=foto|照=fotografar; iluminar; refletir
+# 3 | 信 | Mensagens e notícias | Carta, e-mail, site
+信=carta; acreditar|邮件=e-mail; correspondência|邮箱=caixa de e-mail; caixa de correio|网站=site|新闻=notícia|号码=número (telefone, documento)|收=receber; guardar; recolher|收到=receber|封=(classificador de cartas); lacrar|卡(kǎ)=cartão
+# 3 | 选 | Comprar e escolher | Cartões, tamanho, provar
+银行卡=cartão do banco|信用卡=cartão de crédito|借=emprestar; pegar emprestado|还(huán)=devolver|丢=perder (um objeto); jogar fora|旧=velho; usado|大小=tamanho|合适=adequado; que serve bem|试=experimentar; tentar|选=escolher
+# 3 | 球 | Esportes | Quadra, ponto, campeonato
+体育=esporte; educação física|体育馆=ginásio|球场=quadra; campo|网球=tênis|羽毛球=badminton|比赛=competição; partida; competir|运动会=jogos; olimpíada escolar|得分=marcar pontos; pontuação|参加=participar de|跳=pular
+# 3 | 乐 | Música, jogos, conversa | Para o tempo livre
+音乐=música|游戏=jogo; brincadeira|节目=programa; atração|表演=apresentar-se; espetáculo|兴趣=interesse|感兴趣=interessar-se|喜爱=gostar muito de; adorar|故事=história; conto|聊=bater papo|聊天儿=bater papo; conversar
+# 3 | 树 | Bichos e natureza | Panda, rio, mar
+动物=animal|动物园=zoológico|大熊猫=panda-gigante|草=grama; capim|草地=gramado|树=árvore|开花=florescer|河=rio|海=mar|园=jardim; parque
+# 3 | 想 | Pensar e decidir | Achar, planejar, escolher
+认为=achar; considerar|以为=pensar (por engano)|打算=pretender; planejar|决定=decidir; decisão|选择=escolher; escolha|愿意=estar disposto a; querer|同意=concordar|需要=precisar; necessidade|记=lembrar; anotar|忘记=esquecer
+# 3 | 变 | Mudanças | Resolver, melhorar, descobrir
+解决=resolver|提高=melhorar; elevar|发现=descobrir; perceber|发展=desenvolver-se; desenvolvimento|变=mudar; ficar|变成=transformar-se em|变化=mudança; mudar|影响=influenciar; influência|要求=exigir; exigência|检查=verificar; examinar
+# 3 | 遇 | Entre pessoas | Encontrar, buscar, conhecer
+结婚=casar-se|见面=encontrar-se (com alguém)|遇到=deparar-se com|遇见=encontrar por acaso|接=buscar (alguém); atender (telefone)|认得=reconhecer; conhecer|了解=conhecer bem; entender|关系=relação; ligação|照顾=cuidar de|养=criar; cuidar de (animais, filhos)
+# 3 | 该 | Dever e poder | Precisa, não pode, com certeza
+应该=deveria; dever|该=dever; ser a vez de|必须=ser obrigatório; ter que|得(děi)=ter que; precisar|不用=não precisa|不行=não dá; não pode|可=poder; (ênfase)|当然=claro; com certeza|一定=com certeza; sem falta|最好=é melhor; o melhor
+# 3 | 常 | Com que frequência? | Sempre, quase, em geral
+常=com frequência|常常=muitas vezes; frequentemente|总=sempre; no total|总是=sempre|一直=sempre; direto; sem parar|一般=em geral; comum|几乎=quase|差不多=quase; mais ou menos igual|大概=provavelmente; aproximadamente|更=ainda mais
+# 3 | 极 | O quanto | Muito, bastante, tanto tempo
+极=extremamente; extremo|挺=bem; bastante|特别=especialmente; especial|比较=relativamente; comparar|越=quanto mais...|好多=muitos; um monte|好久=muito tempo; há tempos|久=muito tempo|以上=acima de; mais de|以下=abaixo de; menos de
+# 3 | 如 | Conectores 1 | Se, ou, mas, além disso
+如果=se|的话=se (no fim da condição)|或=ou (escrito)|或者=ou (em afirmações)|可是=mas|而且=além disso; e também|不但=não só|除了=além de; exceto|为了=para; a fim de|只要=desde que; basta
+# 3 | 又 | Conectores 2 | Só, de novo, até que
+只有=só se; somente|只(zhǐ)=só; apenas|只能=só poder; não ter outra opção|只是=é só que; apenas|又=de novo; além disso|才=só então; só agora|直到=até (que)|一边=ao mesmo tempo que; um lado|其实=na verdade|看来=pelo visto; parece que
+# 3 | 把 | Palavras de estrutura | Trazer, colocar, a respeito de
+把=(antecipa o objeto: pegar X e...)|被=(voz passiva: ser feito por)|用=usar; com|关于=sobre; a respeito de|根据=de acordo com; base|为(wèi)=para; por|关注=acompanhar; seguir (nas redes)|有关=relacionado a|带=levar; trazer consigo|放=colocar; soltar
+# 3 | 张 | Contar coisas | Classificadores e sufixos
+张=(classificador de folhas, mesas); abrir|种(zhǒng)=tipo; espécie|遍=vez (do começo ao fim)|段=trecho; período|层=andar; camada|毛=mao (10 centavos); pelo|角=jiao (10 centavos); canto; chifre|员=(sufixo: membro, funcionário)|子=(sufixo de substantivos)|市=cidade; município
+# 3 | 难 | Fácil ou difícil? | Avaliar as coisas
+重要=importante|主要=principal; principalmente|有名=famoso|有用=útil|方便=prático; conveniente|简单=simples|容易=fácil|难=difícil|难题=problema difícil|难看=feio|难听=desagradável de ouvir
+# 3 | 别 | Outros e parecidos | Diferente, comum, parecer
+别的=outro; outra coisa|别人=outras pessoas; os outros|其他=outros; os demais|不同=diferente|常见=comum; frequente de se ver|常用=de uso comum|像=parecer-se com; como|好像=parece que|怎样=como; de que jeito|怎么办=o que fazer?
+# 3 | 活 | Viver | Hábitos, oportunidades, cuidado
+生活=vida; viver|出生=nascer|习惯=hábito; acostumar-se|安全=seguro; segurança|机会=oportunidade|方法=método; maneira|水平=nível|注意=prestar atenção; tomar cuidado|发生=acontecer|受=receber; sofrer; aguentar
+# 3 | 起 | Ações do dia | Subir, terminar, atrasar-se
+起=levantar-se; começar|爬=escalar; engatinhar|行(xíng)=pode; tudo bem; andar|分开=separar; separar-se|结束=terminar; acabar|迟到=chegar atrasado|放学=sair da escola (fim das aulas)|得(dé)=obter; conseguir|得到=conseguir; obter|不见=sumir; não se ver|干(gàn)=fazer; trabalhar
+# 3 | 咱 | Conversa | Ouvi dizer, por exemplo, juntos
+心里=no coração; por dentro|听说=ouvir dizer|比如=por exemplo|一块儿=juntos|咱们=nós (incluindo você)|到处=por toda parte|最后=por último; no fim|练=treinar; praticar|加=somar; adicionar|查=consultar; procurar; verificar
+# 3 | 蓝 | Mais um pouco | Cores, papel e outros
+蓝=azul|黄色=cor amarela; amarelo|纸=papel|差=ruim; faltar; diferença|身高=altura (de pessoa)|长(zhǎng)=crescer; chefe de|地(dì)=chão; terra|中(zhōng)=no meio; centro; China|不久=pouco tempo depois; logo|以外=além de; fora de|受到=receber; sofrer (efeito)

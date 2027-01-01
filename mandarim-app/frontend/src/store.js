@@ -8,13 +8,16 @@ const ontem = () => { const d = new Date(Date.now() - 864e5); return `${d.getFul
 const inicial = () => ({
   xp: 0, streak: 0, melhor: 0, ultimoDia: "", xpHoje: 0, dia: hoje(), meta: 30,
   boasVindas: false, nome: "", foto: "", dias: [], pulos: {}, escritos: 0,
-  prefs: { auto: true, vibrar: true },
+  prefs: { auto: true, vibrar: true, voz: "android", vozId: "", velocidade: 0.9, tom: 1, cores: true, pinyin: true },
   feitas: {},        // id da lição -> estrelas (1-3)
   forca: {},         // palavra -> 0..5
   lembrete: { ativo: false, hora: 19 },
 });
 
-let estado = (() => { try { return { ...inicial(), ...JSON.parse(localStorage.getItem(KEY) || "{}") }; } catch { return inicial(); } })();
+// Progresso salvo por versões antigas pode não ter preferências novas: completa com o padrão.
+function juntar(salvo) { const i = inicial(); return { ...i, ...salvo, prefs: { ...i.prefs, ...salvo.prefs } }; }
+
+let estado = (() => { try { return juntar(JSON.parse(localStorage.getItem(KEY) || "{}")); } catch { return inicial(); } })();
 const ouvintes = new Set();
 
 function normalizar() {

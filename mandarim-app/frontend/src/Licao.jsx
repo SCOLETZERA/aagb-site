@@ -9,7 +9,7 @@ function BotoesSom({ texto }) {
   return (
     <div className="sons">
       <button className="btn-som" aria-label="Ouvir" onClick={() => falar(texto)}>🔊 Ouvir</button>
-      <button className="btn-som" aria-label="Ouvir devagar" onClick={() => falar(texto, true)}>🐢 Devagar</button>
+      <button className="btn-som" aria-label="Ouvir devagar" onClick={() => falar(texto, { lento: true })}>🐢 Devagar</button>
     </div>
   );
 }

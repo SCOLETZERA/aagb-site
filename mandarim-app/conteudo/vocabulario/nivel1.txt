@@ -1,0 +1,22 @@
+# 1 | 们 | Nós, vocês, eles | Pronomes no plural e tratamento
+我们=nós|你们=vocês|他们=eles|她们=elas|它们=eles, elas (animais e coisas)|您=o senhor, a senhora (formal)|女士=senhora|男=homem; masculino|女=mulher; feminino|国=país
+# 1 | 友 | Gente ao redor | Família, colegas e namoro
+家人=familiares|同学=colega de classe|小朋友=criança; criançada|男朋友=namorado|女朋友=namorada|小学生=aluno(a) do ensino fundamental|中学生=aluno(a) do ensino médio|大学生=universitário(a)|口=boca; (classificador de pessoas da família)|说话=falar; conversar
+# 1 | 课 | Vida de estudante | Da escola à universidade
+学习=estudar; aprender|上学=ir à escola|上课=ter aula; começar a aula|下课=sair da aula; acabar a aula|小学=escola primária|中学=escola secundária|大学=universidade|读书=ler; estudar|中文=chinês (a língua)|汉字=caractere chinês
+# 1 | 这 | Aqui e ali | Apontar coisas e lugares
+这个=este; isto|那个=aquele; aquilo|这些=estes; estas coisas|那些=aqueles; aquelas coisas|这儿=aqui|那儿=ali; lá|那里=ali; lá|这边=este lado; aqui|那边=aquele lado; lá|外边=lado de fora; fora
+# 1 | 哪 | Qual? Onde? Alguns | Perguntas e quantidades soltas
+哪个=qual|哪些=quais|哪儿=onde (fala do norte)|哪里=onde|边=lado; beira|第=(forma números ordinais: 第一 = primeiro)|些=alguns; uns|一些=alguns; um pouco de|有的=alguns; uns|有些=alguns; um tanto
+# 1 | 半 | Quanto? | Metades, milhares e dinheiro
+半=meio; metade|一半=a metade|千=mil|元=yuan (moeda chinesa)|分=minuto; centavo; dividir|一点儿=um pouco; um pouquinho|有点儿=um tanto; meio (algo ruim)|只(zhī)=(classificador de animais e de um item de um par)|太=demais; muito|店=loja
+# 1 | 饭 | Hora de comer | Refeições e pratos
+饭=comida; arroz cozido; refeição|做饭=cozinhar; fazer comida|早饭=café da manhã|午饭=almoço|晚饭=jantar|面包=pão|面条儿=macarrão|包子=pãozinho recheado no vapor|饺子=guioza; pastelzinho cozido|水果=fruta
+# 1 | 车 | Pela cidade | Lugares e transporte
+车=carro; veículo|开车=dirigir|火车=trem|坐=sentar-se; ir de (ônibus, trem...)|超市=supermercado|书店=livraria|饭店=restaurante; hotel|电影院=cinema|事=assunto; coisa a fazer|没事=não foi nada; estar livre
+# 1 | 早 | Quando? | Cedo, tarde, este ano
+早=cedo|晚=tarde (hora); noite|白天=de dia; durante o dia|天=dia; céu|今年=este ano|明年=ano que vem|前=antes; frente|后=depois; atrás|星期日=domingo|星期天=domingo (falado)
+# 1 | 听 | Ver, ouvir, cantar | Ações do corpo
+见=ver; encontrar-se com|看见=ver; enxergar|听见=ouvir; escutar|看病=ir ao médico; consultar|病=doença; adoecer|睡=dormir|唱=cantar|歌=canção; música|下班=sair do trabalho|正在=(ação em andamento: estar fazendo)
+# 1 | 好 | Gostei! | Elogios e frases curtas
+好看=bonito; bom de ver|好听=bonito de ouvir|好玩儿=divertido|不要=não (faça isso); não querer|喂=alô|雨=chuva
