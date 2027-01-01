@@ -4,7 +4,10 @@ Uso: python3 -I gerar/dicionario.py PASTA_DAS_FONTES --listar pedidos.json [trad
      python3 -I gerar/dicionario.py PASTA_DAS_FONTES traducoes.json lexico.json [duvidas.tsv]   monta os arquivos
 Fontes abertas (npm pack, extraídas em PASTA/nome/x): cedict-json (CC-CEDICT), _langle_zh (frequência),
 unicode-han-radical-stroke (Unihan) e hanzi (decomposição). Os significados do HSK e dos textos do app são
-escritos à mão (conteudo/vocabulario); os demais são tradução automática do inglês e levam a marca "~".
+escritos à mão (conteudo/vocabulario e dicionario.txt). Os demais vêm de dois arquivos, no formato "palavra pinyin=significado":
+  dicionario-revisado.txt  lidos um a um e corrigidos quando preciso; sem marca
+  dicionario-maquina.txt   tradução automática melhorada (Firefox + Wikcionário + WordNet), ainda não lida; leva a marca "~"
+O que não estiver em nenhum deles é montado na hora a partir de traducoes.json, também com "~".
 """
 import json, re, sys
 from collections import OrderedDict, defaultdict
@@ -321,6 +324,19 @@ def ler_manual():
     return out
 
 
+def ler_pares(nome):
+    """dicionario-revisado.txt e dicionario-maquina.txt: {(palavra, pinyin sem espaços): significado}."""
+    out = {}
+    for l in Path(CONTEUDO, nome).read_text(encoding="utf8").splitlines():
+        if l and l[0] != "#":
+            esq, pt = l.split("=", 1)
+            k = tuple(esq.rsplit(" ", 1))
+            if k in out:
+                print("repetida em", nome + ":", *k)
+            out[k] = pt.strip()
+    return out
+
+
 NUMEROS = {"一": "um", "二": "dois", "三": "três", "四": "quatro", "五": "cinco", "六": "seis", "七": "sete", "八": "oito", "九": "nove", "十": "dez"}
 
 
@@ -389,13 +405,23 @@ def montar():
             v.setdefault("mao", {"t": pt, "n": "", "c": ""})
     if faltando:
         print(len(faltando), "de dicionario.txt sem par:", " | ".join(faltando))
+    revisado, maquina = ler_pares("dicionario-revisado.txt"), ler_pares("dicionario-maquina.txt")
+    for k in revisado.keys() & maquina.keys():
+        print("nos dois arquivos:", *k)
+    sobra = revisado.keys() | maquina.keys()
     total = auto = vazios = fracos = 0
     usados, duvidas = [], []
     aprender_lexico(sys.argv[3])
     for h, lista in por_h.items():
         for v in lista:
             sentidos, cl = analisar(v["en"])
-            if "mao" in v:
+            k = (h, junto(v))
+            if "mao" not in v and (k in revisado or k in maquina):
+                n, c, marca = "", "", "" if k in revisado else "~"
+                pt = revisado.get(k) or maquina[k]
+                auto += bool(marca)
+                sobra.discard(k)
+            elif "mao" in v:
                 m = v["mao"]
                 pt = NUMEROS[h] if h in NUMEROS and m["t"].isdigit() else m["t"]
                 n, c, marca = m["n"], m["c"], ""
@@ -426,6 +452,8 @@ def montar():
             linhas.append((v["r"], h, 0 if (h, junto(v)) in PRIMEIRAS else 1, int(n or 9), 0 if v.get("app") else 1, 0 if v["pin"][:1].islower() else 1, -v.get("peso", 0), "\t".join(campos).rstrip("\t")))
             usados.append(h)
             total += 1
+    if sobra:
+        print(len(sobra), "dos arquivos revisado/maquina sem par:", " | ".join(" ".join(k) for k in sorted(sobra)[:40]))
     linhas.sort()
     gravar("dic.txt", "\n" + "\n".join(l[-1] for l in linhas) + "\n")
     if len(sys.argv) > 4:
