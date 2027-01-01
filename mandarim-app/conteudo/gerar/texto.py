@@ -15,13 +15,14 @@ PADRAO = {"的": "de", "了": "le", "着": "zhe", "得": "de", "地": "de", "还
           "弹": "tán", "调": "tiáo", "相": "xiāng", "应": "yīng", "与": "yǔ", "正": "zhèng", "重": "zhòng", "转": "zhuǎn", "作": "zuò", "朝": "cháo", "当": "dāng", "谁": "shéi", "什么": "shén me",
           "两": "liǎng", "尽": "jìn", "被": "bèi", "给": "gěi", "更": "gèng", "系": "xì", "传": "chuán", "落": "luò", "血": "xiě", "似": "sì", "嗯": "ǹg", "喂": "wèi", "哦": "ò", "挺": "tǐng",
           "背": "bèi", "假": "jiǎ", "盛": "shèng", "曲": "qǔ", "散": "sàn", "扇": "shàn", "切": "qiē", "待": "dāi", "铺": "pù", "钉": "dìng", "冲": "chōng", "担": "dān", "压": "yā", "藏": "cáng",
-          "一": "yī", "不": "bù", "大雪": "dà xuě", "岂": "qǐ", "地方": "dì fang", "之": "zhī", "而": "ér", "把": "bǎ", "像": "xiàng", "对": "duì", "向": "xiàng", "从": "cóng", "跟": "gēn", "里": "lǐ", "家": "jiā", "子": "zi", "儿": "ér"}
+          "一": "yī", "不": "bù", "乐": "lè", "叶": "yè", "雪地": "xuě dì", "换上": "huàn shàng", "点上": "diǎn shàng", "补上": "bǔ shàng", "一场": "yī cháng", "好好儿": "hǎo hāor", "大雪": "dà xuě", "岂": "qǐ", "地方": "dì fang", "之": "zhī", "而": "ér", "把": "bǎ", "像": "xiàng", "对": "duì", "向": "xiàng", "从": "cóng", "跟": "gēn", "里": "lǐ", "家": "jiā", "子": "zi", "儿": "ér"}
 PONTOS = "，。？！、：；…—“”‘’《》（）·"
 
 
 class Leitor:
     def __init__(self, cedict, oficial, mao, nomes=()):
         self.sil = Silabas(cedict)
+        self.nomes = {h for h, _ in nomes}
         self.lex = {}          # palavra -> leituras, da fonte mais confiável para a menos
         self.fonte = {}
         for h, p, _ in mao:
@@ -55,7 +56,7 @@ class Leitor:
             return comuns[0]
         # palavra montada: divide nos maiores pedaços conhecidos (第一天, 看不见)
         melhor = None
-        if len(h) > 1 and h[-1] in "上里" and h[:-1] in self.lex:
+        if len(h) > 1 and h[-1] in "上里" and h[:-1] in self.lex and h[:-1] not in "得不":
             return self.leitura(h[:-1]) + (" shang" if h[-1] == "上" else " lǐ")
         if len(h) == 2 and h[0] == h[1]:  # verbo repetido: 想想 xiǎng xiang
             return self.leitura(h[0]) + " " + sem_tom(self.leitura(h[0]))
@@ -72,7 +73,7 @@ class Leitor:
     def ler(self, texto):
         """Devolve (palavras, pinyins) como listas paralelas."""
         ks, ps = [], []
-        for item in texto.split():
+        for item in re.findall(r"[^\s{}]+\{[^}]*\}|\S+", texto):
             m = re.fullmatch(r"([^{}]+)\{([^}]+)\}", item)
             pedacos = [(m[1], m[2])] if m else [(x, None) for x in re.findall(rf"[{PONTOS}]|[^{PONTOS}]+", item)]
             for h, p in pedacos:

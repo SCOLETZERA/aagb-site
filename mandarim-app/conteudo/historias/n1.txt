@@ -1,0 +1,85 @@
+# ## número | título em chinês | título | série ou tipo | resumo · - frase | tradução · / muda de página · ? pergunta | opções · + palavra = significado
+## 1 | 我的猫 | Meu gato | Dia a dia | Um gato, uma cama e um mistério: onde ele dorme?
+- 我 有 一 只 猫 。 | Eu tenho um gato.
+- 它 叫 小白 。 | Ele se chama Xiao Bai.
+- 小白 不 大 ， 很 漂亮 。 | Xiao Bai não é grande e é bonito.
+- 它 喜欢 吃 鱼 ， 喜欢 睡觉 。 | Ele gosta de comer peixe e de dormir.
+- 早上 ， 它 在 我 的 床 上 睡觉 。 | De manhã, ele dorme na minha cama.
+- 中午 ， 它 在 椅子 上 睡觉 。 | Ao meio-dia, ele dorme na cadeira.
+/
+- 晚上 ， 小白 在 哪儿 ？ | À noite, onde está Xiao Bai?
+- 它 不 在 床 上 ， 也 不 在 椅子 上 。 | Não está na cama nem na cadeira.
+- 我 问 妈妈 ： “ 你 看见 小白 了 吗 ？ ” | Pergunto à mamãe: "Você viu o Xiao Bai?"
+- 妈妈 说 ： “ 你 看 ， 它 在 你 的 书包 里 ！ ” | Mamãe diz: "Olhe, ele está dentro da sua mochila!"
+- 小白 也 想 去 学校 。 | O Xiao Bai também quer ir à escola.
+? Onde o gato dorme ao meio-dia? | Na cadeira* / Na cama / Na mochila
+? Quem encontra o gato? | A mãe* / O narrador / A professora
+? Por que ele estava na mochila? | Parece que quer ir à escola* / Estava com fome / Tinha medo
++ 只 = (classificador de animais)
++ 小白 = Xiao Bai ("branquinho")
++ 书包 = mochila
+## 2 | 下雨天 | Um dia de chuva | Dia a dia | Dois vizinhos, um guarda-chuva e um chá.
+- 今天 下雨 。 | Hoje chove.
+- 我 在 学校 前面 ， 我 没有 伞 。 | Estou em frente à escola, sem guarda-chuva.
+- 一 个 同学 来 了 。 | Chega um colega.
+- 他 说 ： “ 你 好 ！ 你 家 在 哪儿 ？ ” | Ele diz: "Oi! Onde é a sua casa?"
+- 我 说 ： “ 在 饭店 后面 。 ” | Eu digo: "Atrás do restaurante."
+- 他 说 ： “ 我 家 也 在 那儿 ！ 我们 一起 走 吧 。 ” | Ele diz: "A minha também é lá! Vamos juntos."
+/
+- 雨 很 大 ， 伞 很 小 。 | A chuva é forte e o guarda-chuva, pequeno.
+- 我们 走 得 很 慢 。 | Andamos devagar.
+- 他 的 衣服 湿 了 ， 我 的 书 没 湿 。 | A roupa dele ficou molhada, meu livro não.
+- 到 家 了 。 我 说 ： “ 谢谢 你 ！ 你 想 喝 茶 吗 ？ ” | Chegamos. Eu digo: "Obrigado! Quer tomar um chá?"
+- 他 说 ： “ 好 啊 ！ ” | Ele diz: "Quero!"
+- 现在 ， 我 喜欢 下雨天 。 | Agora eu gosto de dias de chuva.
+? Onde moram os dois? | Atrás do restaurante* / Em frente à escola / Longe da cidade
+? O que ficou molhado? | A roupa do colega* / O livro / O chá
+? O que mudou no fim? | O narrador passou a gostar da chuva* / Parou de chover / Ele comprou um guarda-chuva
++ 伞 = guarda-chuva
++ 湿 = molhado
++ 下雨天 = dia de chuva
+## 3 | 两个苹果 | Duas maçãs | Dia a dia | Uma menina morde as duas maçãs. Por quê?
+- 桌子 上 有 两 个 苹果 。 | Em cima da mesa há duas maçãs.
+- 女儿 今年 四 岁 。 | A filha tem quatro anos.
+- 妈妈 问 ： “ 我 可以 吃 一 个 吗 ？ ” | A mãe pergunta: "Posso comer uma?"
+- 女儿 看 了 看 苹果 ， 没 说话 。 | A menina olhou para as maçãs e não disse nada.
+- 她 吃 了 一 口 这个 ， 又 吃 了 一 口 那个 。 | Deu uma mordida nesta e outra naquela.
+/
+- 妈妈 想 ： “ 她 不 想 给 我 … ” | A mãe pensou: "Ela não quer me dar…"
+- 妈妈 有点儿 不 高兴 。 | A mãe ficou um pouco triste.
+- 女儿 说 ： “ 妈妈 ， 给 你 这个 。 ” | A menina disse: "Mamãe, fique com esta."
+- “ 为什么 是 这个 ？ ” | "Por que esta?"
+- “ 这个 很 好吃 ， 那个 不 好吃 。 ” | "Esta é gostosa, aquela não é."
+- 妈妈 笑 了 ， 也 哭 了 。 | A mãe riu e chorou.
+? Quantas maçãs há? | Duas* / Uma / Quatro
+? O que a mãe pensou primeiro? | Que a filha não queria dividir* / Que as maçãs eram ruins / Que a filha estava com fome
+? Por que a menina mordeu as duas? | Para dar à mãe a melhor* / Porque estava com fome / Por brincadeira
++ 一口 = uma mordida; um gole
+## 4 | 灯与剑 · 一 | A Lanterna e a Espada, cap. 1 | 灯与剑 | Uma montanha, uma noite de chuva e um estranho com uma espada.
+- 山 上 有 一 个 小 店 。 | No alto da montanha há uma lojinha.
+- 店 里 有 很 多 灯 。 | Na loja há muitas lanternas.
+- 老板 是 一 个 年轻人 ， 他 叫 沈灯 。 | O dono é um homem jovem chamado Shen Deng.
+- 他 今年 二十二 岁 ， 一个人 住 。 | Ele tem vinte e dois anos e mora sozinho.
+- 这 天 晚上 ， 雨 很 大 。 | Nesta noite, a chuva é forte.
+/
+- 一 个 人 来 了 。 他 也 很 年轻 ， 手 里 有 一 把 剑 。 | Chega alguém. Também é um homem jovem e traz uma espada na mão.
+- “ 你 好 。 我 可以 在 这儿 坐 一会儿 吗 ？ ” | "Olá. Posso me sentar aqui um pouco?"
+- “ 可以 ， 请 坐 。 你 喝 茶 吗 ？ ” | "Pode, sente-se. Aceita um chá?"
+- “ 谢谢 。 ” 他 喝 了 三 杯 热 茶 。 | "Obrigado." Ele bebeu três xícaras de chá quente.
+- 沈灯 问 ： “ 你 叫 什么 名字 ？ ” | Shen Deng perguntou: "Como você se chama?"
+- “ 我 姓 陆{Lù} ， 叫 陆长风 。 ” | "Meu sobrenome é Lu. Lu Changfeng."
+/
+- 陆长风 看 着 灯 ， 说 ： “ 你 的 灯 很 好看 。 ” | Olhando para as lanternas, Lu Changfeng disse: "Suas lanternas são bonitas."
+- 沈灯 没 说话 ， 脸 红 了 。 | Shen Deng não disse nada e ficou vermelho.
+- 早上 ， 雨 停 了 ， 人 也 走 了 。 | De manhã, a chuva tinha parado e o homem já tinha partido.
+- 桌子 上 有 一 张 纸 ： “ 谢谢 你 的 灯 。 ” | Em cima da mesa havia um papel: "Obrigado pela sua luz."
+? O que Shen Deng vende? | Lanternas* / Chá / Espadas
+? O que o visitante trazia na mão? | Uma espada* / Uma lanterna / Um livro
+? Como Shen Deng reage ao elogio? | Fica vermelho, sem dizer nada* / Dá risada / Oferece uma lanterna
+? O que ficou em cima da mesa? | Um bilhete* / Dinheiro / A espada
++ 沈灯 = Shen Deng (灯 = lanterna)
++ 陆长风 = Lu Changfeng (长风 = vento que vai longe)
++ 剑 = espada
++ 灯 = lanterna; lâmpada; luz
++ 老板 = dono
++ 把 = (classificador de objetos com cabo)

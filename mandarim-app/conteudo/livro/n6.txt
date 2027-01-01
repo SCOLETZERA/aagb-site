@@ -1,0 +1,157 @@
+## 1 | 翻译不是换字 | Traduzir não é trocar palavras | Definir pela negação e pela precisão | 6.01, 6.03
+@ Palestra de Ana para estudantes de tradução.
+- 很 多 人 以为 ， 翻译 就 是 把 一 种 语言 的 词 换成 另 一 种 语言 的 词 。 | Muita gente pensa que traduzir é trocar as palavras de uma língua pelas de outra.
+- 如果 真 是 这样 ， 一 本 词典 就 够 了 。 | Se fosse assim, bastaria um dicionário.
+- 其实 ， 翻译 的 不 是 词 ， 而 是 词 与 词 之间 的 关系 。 | Na verdade, não se traduzem palavras, e sim as relações entre elas.
+- 中文 说 “ 下 雪 了 ” ， 三 个 字 里 没有 主语 ， 却 有 一 种 刚刚 推开 窗户 的 惊喜 。 | O chinês diz 下雪了: três caracteres sem sujeito, mas com a alegria de quem acaba de abrir a janela.
+- 与其 说 译者 是 桥 ， 不如 说 译者 是 在 两 岸 之间 来回 走 的 人 。 | Mais do que uma ponte, o tradutor é alguém que vai e vem entre as duas margens.
+- 桥 是 不 动 的 ， 而 译者 每 走 一 次 ， 鞋 上 都 会 带 一点 泥 。 | A ponte não se move, enquanto o tradutor, a cada travessia, leva um pouco de barro nos sapatos.
+- 那 一点 泥 ， 不 是 错误 ， 就 是 风格 。 | Esse pouco de barro, ou é erro, ou é estilo.
+* 不是 A 而是 B corrige (não A, mas B); 不是 A 就是 B dá duas possibilidades (ou A, ou B). A última frase brinca com isso.
+* 与其说 A，不如说 B escolhe a descrição mais justa, não a melhor ação.
+* 与 é o "e" da escrita formal: 词与词之间.
+* 每…一次，都… = "a cada vez que…": 每走一次，鞋上都会带一点泥.
++ 主语 = sujeito (gramática)
++ 惊喜 = surpresa boa
++ 两岸 = as duas margens
++ 来回 = ir e vir
++ 泥 = lama; barro
++ 风格 = estilo
++ 推开 = abrir empurrando
+? O que se traduz, segundo Ana? | As relações entre as palavras* / As palavras / Os sons
+? Com quem ela compara o tradutor? | Com quem vai e vem entre as margens* / Com uma ponte / Com um rio
+? O que é o barro nos sapatos? | A marca do tradutor: erro ou estilo* / Sujeira a ser limpa / O cansaço
+~ 问题 不 是 时间 ， ___ 方法 。 | 而 是* / 就 / 才 是 吗 | O problema não é tempo, é método.
+~ 他 每 天 不 是 上班 ， ___ 加班 。 | 就 是* / 而且 / 所以 | Todo dia, ou ele trabalha, ou faz hora extra.
+~ 与其 说 他 懒 ， ___ 他 没有 目标 。 | 不如 说* / 就 说 / 宁可 说 | Mais do que preguiçoso, ele é alguém sem objetivo.
+## 2 | 国产动画的春天 | A primavera da animação chinesa | Apresentar dois lados de um tema | 6.02, 6.05
+@ Artigo de opinião.
+- 十几 年 前 ， 一 提到 动画 ， 人们 想到 的 往往 是 日本 和 美国 。 | Há uns quinze anos, falar em animação era pensar no Japão e nos Estados Unidos.
+- 如今 ， 国产 动画 越来越 为{wéi} 观众 所 喜爱 。 | Hoje, a animação chinesa é cada vez mais querida pelo público.
+- 一方面 ， 技术 进步 了 ， 水墨 、 剪纸 这些 传统 艺术 都 能 在 电脑 上 重现 ； 另一方面 ， 网络 小说 提供 了 大量 的 好 故事 。 | Por um lado, a tecnologia avançou, e artes tradicionais como a pintura a nanquim e o papel recortado podem ser recriadas no computador; por outro, os romances da internet forneceram muitas boas histórias.
+- 不少 作品 走出 国门 ， 被 翻译 成 十几 种 语言 。 | Muitas obras cruzaram fronteiras e foram traduzidas para mais de dez línguas.
+- 当然 ， 问题 依然 存在 ： 制作 周期 长 ， 观众 等 一 季 ， 往往 要 等 两三 年 。 | Claro, ainda há problemas: a produção é demorada, e o público costuma esperar dois ou três anos por uma temporada.
+- 有人 开玩笑 说 ： “ 追 国产 动画 ， 追 的 不 是 剧情 ， 是 耐心 。 ” | Há quem brinque: "Acompanhar animação chinesa não é acompanhar o enredo, é treinar a paciência."
+- 但 只要 第一 个 镜头 出现 ， 山 在 雾 里 慢慢 醒来 ， 所有 的 等待 就 都 有 了 答案 。 | Mas basta surgir a primeira cena, com as montanhas despertando devagar na névoa, para toda a espera ter resposta.
+* 为…所 + verbo é a passiva escrita: 为观众所喜爱. Compare com a fala: 观众很喜欢.
+* 一方面…另一方面… organiza duas razões do mesmo peso.
+* 一提到 A，… = "é só falar em A que…".
+* 追 (perseguir) também é acompanhar uma série toda semana: 追剧, 追番.
++ 国产 = de produção nacional (chinesa)
++ 动画 = animação
++ 水墨 = pintura a nanquim
++ 剪纸 = arte do papel recortado
++ 重现 = recriar
++ 制作周期 = tempo de produção
++ 剧情 = enredo
++ 镜头 = cena; tomada
++ 国门 = fronteiras do país
+? Quais foram as duas causas do crescimento? | Tecnologia e boas histórias da internet* / Dinheiro e publicidade / Cinema e televisão
+? De que o público se queixa? | Da longa espera entre temporadas* / Dos desenhos / Das vozes
+? O que compensa a espera? | A beleza das primeiras imagens* / O preço / O final feliz
+~ 她 的 歌声 为{wéi} 大家 ___ 喜爱 。 | 所* / 而 / 之 | A voz dela é amada por todos.
+~ 这 份 工作 ___ 很 累 ， 另一方面 也 很 有意思 。 | 一方面* / 一边 / 一旦 | Este trabalho, por um lado, é cansativo; por outro, também é interessante.
+~ 一 提 ___ 家乡 ， 他 就 笑 了 。 | 到* / 在 / 过 是 | É só falar na terra natal que ele sorri.
+## 3 | 奶奶的方言 | O dialeto da vovó | Falar de objetivos e riscos | 6.04
+@ Entrevista com Chen Mo, que grava dialetos em aldeias.
+安娜: 你 为什么 要 录 方言 ？ | Por que você grava dialetos?
+陈默: 我 奶奶 去世 以后 ， 我 发现 我 已经 忘 了 她 怎么 说 “ 月亮 ” 。 | Depois que minha avó morreu, percebi que já tinha esquecido como ela dizia "lua".
+安娜: 现在 会 说 方言 的 年轻人 不 多 了 吧 ？ | Hoje poucos jovens falam dialetos, não é?
+陈默: 是 的 。 学校 里 说 普通话 ， 网上 也 说 普通话 ， 孩子 回 到 家 ， 跟 老人 反而 没有 话 说 。 | Sim. Na escola se fala mandarim, na internet também, e em casa as crianças acabam sem assunto com os velhos.
+安娜: 你 录 下来 的 声音 有 什么 用 ？ | Para que servem as vozes gravadas?
+陈默: 我们 把 录音 放 到 网上 ， 以便 研究 的 人 使用 ， 也 让 离开 家乡 的 人 能 听 一 听 。 | Colocamos as gravações na internet para que pesquisadores possam usá-las e para que quem deixou a terra natal possa ouvir.
+安娜: 时间 不 多 了 。 | O tempo é curto.
+陈默: 所以 我 每 个 周末 都 出去 ， 以免 下 一 次 去 的 时候 ， 那个 声音 已经 不 在 了 。 | Por isso saio todo fim de semana, para não acontecer de, na próxima visita, aquela voz já não existir.
+* 以便 = para facilitar algo bom. 以免 = para evitar algo ruim. Ambos começam a segunda parte.
+* 反而 mostra o contrário do esperado: "em vez disso, acabam…".
+* 方言 costuma ser traduzido como "dialeto", mas alguns são tão diferentes entre si quanto o português e o francês.
+* 去世 é a forma respeitosa de "morrer": "deixar o mundo".
++ 陈默 = Chen Mo (nome)
++ 方言 = dialeto
++ 录音 = gravação de áudio
++ 家乡 = terra natal
++ 去世 = falecer
+? O que fez Chen Mo começar? | Esqueceu uma palavra da avó* / Um trabalho da escola / Um concurso
+? Onde ficam as gravações? | Na internet* / Num museu / Só no computador dele
+? Por que ele viaja toda semana? | Porque as vozes podem desaparecer* / Porque gosta de viajar / Porque é pago
+~ 请 说 慢 一点儿 ， ___ 大家 听 清楚 。 | 以便* / 以免 / 以为 | Fale mais devagar, para que todos ouçam bem.
+~ 出门 前 检查 一下 ， ___ 忘 带 东西 。 | 以免* / 以便 / 因此 | Confira antes de sair, para não esquecer nada.
+~ 吃 了 药 ， 他 ___ 更 不 舒服 了 。 | 反而* / 从而 / 所以 是 | Depois do remédio, ele, ao contrário, se sentiu pior.
+## 4 | 我们为什么爱看侠客 | Por que amamos os heróis errantes | Opinar com ponto de vista | 6.07
+@ Ensaio publicado na revista da editora.
+- “ 侠 ” 这个 字 ， 左边 是 人 ， 右边 是 “ 夹 ” 。 | O caractere 侠 tem uma pessoa à esquerda e, à direita, 夹, "entre duas coisas".
+- 对 我 来说 ， 这个 字 本身 就 是 一 个 故事 ： 一 个 人 ， 夹 在 是 与 非 之间 。 | Para mim, o próprio caractere conta uma história: uma pessoa apertada entre o certo e o errado.
+- 就 身份 而 言 ， 侠客 什么 都 不 是 ： 不 是 官 ， 不 是 兵 ， 也 不 是 富人 。 | Em termos de posição social, o herói errante não é nada: nem autoridade, nem soldado, nem rico.
+- 可是 ， 当 别人 都 低下 头 的 时候 ， 他 抬起 了 头 。 | Mas, quando todos baixam a cabeça, ele a levanta.
+- 现代 社会 有 法律 、 有 警察 ， 不再 需要 一 把 剑 来 解决 问题 。 | A sociedade moderna tem leis e polícia, já não precisa de uma espada para resolver problemas.
+- 那么 ， 我们 为什么 还 爱 看 ？ | Então, por que ainda gostamos tanto?
+- 对 每 天 挤 地铁 的 人 来说 ， 侠客 提醒 他们 ： 人 可以 选择 自己 的 路 ， 哪怕 这 条 路 上 只有 月光 。 | Para quem se espreme no metrô todos os dias, o herói errante é um lembrete: podemos escolher o nosso caminho, mesmo que nele só haja a luz da lua.
+* 对…来说 dá o ponto de vista de alguém; 就…而言 delimita o assunto em análise.
+* 是非 é "o certo e o errado". Separado por 与, ganha tom literário: 是与非之间.
+* 本身 = "em si": 这个字本身, "o caractere em si".
+* A leitura de 侠 como "pessoa entre duas coisas" é uma interpretação poética da autora: 夹 entra no caractere pelo som.
++ 侠客 = herói errante; cavaleiro andante
++ 侠 = espírito heroico; herói
++ 是与非 = o certo e o errado
++ 官 = autoridade; funcionário imperial
++ 兵 = soldado
++ 富人 = rico
++ 挤 = espremer-se
++ 月光 = luar
+? O que é o herói errante na sociedade antiga? | Alguém sem cargo nem riqueza* / Um soldado / Um funcionário
+? O que ele faz quando todos se calam? | Levanta a cabeça* / Vai embora / Chama a polícia
+? O que ele lembra a quem pega metrô? | Que se pode escolher o próprio caminho* / Que é preciso trabalhar / Que a noite é perigosa
+~ ___ 我 来说 ， 健康 最 重要 。 | 对* / 为 / 给 | Para mim, a saúde é o mais importante.
+~ 就 价格 ___ ， 这 家 更 合适 。 | 而 言* / 来 说 过 / 以便 | Em termos de preço, esta loja é mais adequada.
+~ 这个 问题 ___ 并 不 难 。 | 本身* / 自己 们 / 亲自 | A questão em si não é difícil.
+## 5 | 手写的时代 | O tempo da escrita à mão | Usar perguntas retóricas | 6.06
+@ Coluna de Lin Feng.
+- 上 个 月 ， 我 的 电脑 坏 了 ， 只好 用 笔 写 稿子 。 | No mês passado meu computador quebrou, e tive que escrever à mão.
+- 写 到 第三 行{háng} ， 我 停住 了 ： “ 喷嚏 ” 的 “ 嚏 ” 怎么 写 ？ | Na terceira linha, parei: como se escreve o 嚏 de "espirro"?
+- 我 是 一 个 靠 写字 吃饭 的 人 ， 却 提笔忘字 ， 真 是 又 好笑 又 可怕 。 | Vivo de escrever e, de caneta na mão, esqueço os caracteres. É engraçado e assustador.
+- 朋友 劝 我 ： “ 手机 一 点 就 出来 了 ， 何必 自己 记 呢 ？ ” | Um amigo me disse: "No celular aparece num toque, para que decorar?"
+- 我 何尝 不 知道 这样 方便 ？ 可是 ， 手 忘记 的 东西 ， 心 慢慢 也 会 忘记 。 | E eu por acaso não sei que é prático? Mas o que a mão esquece, o coração aos poucos também esquece.
+- 从 那 天 起 ， 我 每 天 抄 一 首 古诗 。 | Desde aquele dia, copio um poema antigo por dia.
+- 字 还是 难看 ， 但 每 一 笔 都 是 我 自己 走过 的 路 。 | A letra continua feia, mas cada traço é um caminho que eu mesmo percorri.
+* 何必…呢？ = para que isso? 何尝不…？ = e eu por acaso não…? As duas são perguntas que não pedem resposta.
+* 提笔忘字, "erguer a caneta e esquecer os caracteres", é a queixa de toda uma geração que digita.
+* 靠…吃饭 = viver de: 靠写字吃饭, "ganhar a vida escrevendo".
+* 从…起 = "a partir de": 从那天起.
++ 喷嚏 = espirro
++ 提笔忘字 = esquecer como se escreve ao pegar a caneta
++ 只好 = não ter escolha senão
++ 古诗 = poema antigo
++ 停住 = parar
++ 好笑 = engraçado
+? Por que Lin Feng escreveu à mão? | O computador quebrou* / Gosta de caneta / Para economizar
+? O que o assustou? | Esquecer como se escreve uma palavra* / O preço do conserto / A própria letra
+? O que ele faz desde então? | Copia um poema por dia* / Escreve cartas / Comprou outro computador
+~ 都 是 一 家人 ， ___ 这么 客气 ？ | 何必* / 何尝 / 何况 | Somos família, para que tanta cerimônia?
+~ 我 ___ 不 想 休息 ？ 可是 工作 太 多 了 。 | 何尝* / 何必 / 难免 | E eu por acaso não quero descansar? Mas há trabalho demais.
+~ 没有 车 了 ， 我 ___ 走路 回家 。 | 只好* / 只要 / 只有 | Não havia mais ônibus, tive que voltar a pé.
+## 6 | 地铁上的读者 | A leitora do metrô | Narrar com nuances | 6.08
+@ Conto curto de Ana.
+- 每 天 早上 七 点 四十 分 ， 我 都 会 在 二 号 线 上 遇见 同 一 个 人 。 | Toda manhã, às sete e quarenta, encontro a mesma pessoa na linha 2.
+- 她 总是 站 在 门边 ， 手里 拿 着 一 本 旧 书 ， 封面 已经 看 不 清 了 。 | Ela fica sempre ao lado da porta com um livro velho na mão, cuja capa já não se lê.
+- 人 多 的 时候 ， 难免 会 被 挤 来 挤 去 ， 可 她 的 眼睛 从不 离开 书 。 | Quando está cheio, é inevitável ser empurrada de um lado para o outro, mas os olhos dela nunca deixam o livro.
+- 有 一 天 ， 我 不免 好奇 ， 偷偷 看 了 一 眼 。 | Um dia, não resisti à curiosidade e espiei.
+- 那 一 页 上 ， 一 个 字 也 没有 。 | Naquela página não havia uma única palavra.
+- 她 发现 了 我 ， 笑 着 说 ： “ 看 太 多 别人 的 故事 ， 未免 太 累 了 。 这 本 是 留 给 我 自己 的 。 ” | Ela percebeu e sorriu: "Ler tantas histórias alheias é um pouco cansativo demais. Este aqui eu guardei para mim."
+- 车 到 站 了 ， 她 下 了 车 。 | O trem chegou à estação e ela desceu.
+- 第二 天 ， 我 也 买 了 一 本 空白 的 本子 。 | No dia seguinte, também comprei um caderno em branco.
+* 难免 (é natural que aconteça), 不免 (não pude evitar), 未免 (é um tanto demais): três palavras com 免, três pontos de vista.
+* 从不 = nunca (por hábito). 从不离开 é mais firme que 不离开.
+* 看了一眼 = "dar uma olhada rápida". 眼 funciona como medida do olhar.
+* Fim do livro 6. Que tal comprar também um caderno em branco e escrever a primeira página em chinês?
++ 门边 = ao lado da porta
++ 好奇 = curioso
++ 偷偷 = às escondidas
++ 空白 = em branco
++ 本子 = caderno
++ 从不 = nunca
+? O que havia na página do livro? | Nada escrito* / Um poema / Um desenho
+? Para que serve o livro dela? | Para a própria história* / Para estudar / Para vender
+? O que a narradora fez depois? | Comprou um caderno em branco* / Falou com a polícia / Mudou de linha
+~ 第一 次 上 台 ， ___ 会 紧张 。 | 难免* / 未免 / 以免 | Na primeira vez no palco, é natural ficar nervoso.
+~ 你 这样 说 ___ 太 过分 了 吧 。 | 未免* / 难免 / 避免 | Falar assim é um pouco demais, não?
+~ 看到 这 张 照片 ， 我 ___ 想起 了 小时候 。 | 不免* / 未免 太 / 以免 | Ao ver esta foto, não pude deixar de lembrar a infância.

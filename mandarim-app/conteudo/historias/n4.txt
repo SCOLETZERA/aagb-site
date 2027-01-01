@@ -1,0 +1,101 @@
+## 1 | 嫦娥奔月 | Chang'e voa para a lua | Lenda | O arqueiro, o elixir e a razão de se olhar a lua no outono.
+- 传说 很 久 以前 ， 天上 有 十 个 太阳 。 | Diz a lenda que, há muito tempo, havia dez sóis no céu.
+- 河 里 的 水 干{gān} 了 ， 地上 什么 也 长{zhǎng} 不 出来 ， 人们 热 得 受不了 。 | A água dos rios secou, nada crescia na terra, e as pessoas não aguentavam o calor.
+- 有 一 个 叫 后羿 的 年轻人 ， 力气 很 大 ， 射箭 也 特别 准 。 | Havia um jovem chamado Hou Yi, muito forte e de pontaria certeira com o arco.
+- 他 爬 上 最 高 的 山 ， 一口气 射 下 了 九 个 太阳 。 | Subiu a montanha mais alta e, de um fôlego só, derrubou nove sóis.
+- 从此 ， 天气 不 冷 也 不 热 ， 大家 都 非常 感谢 他 。 | Desde então o tempo ficou ameno, e todos eram muito gratos a ele.
+/
+- 后来 ， 后羿 和 美丽 善良 的 嫦娥 结婚 了 ， 两 个 人 过 得 很 幸福 。 | Mais tarde, Hou Yi se casou com Chang'e, bela e bondosa, e os dois viviam felizes.
+- 一 位 神仙 送 给 后羿 一 包 药 ， 告诉 他 ： “ 谁 吃 了 它 ， 谁 就 能 飞 到 天上 ， 永远 不 死 。 ” | Um ser imortal deu a Hou Yi um elixir e lhe disse: "Quem o tomar voará para o céu e nunca morrerá."
+- 可是 后羿 舍不得 离开 妻子 ， 就 把 药 交给 嫦娥 保管 。 | Mas Hou Yi não queria deixar a esposa e entregou o elixir a Chang'e para guardar.
+- 没想到 ， 这 件 事 被 一 个 叫 逢蒙 的 坏人 知道 了 。 | Só que um homem mau, chamado Pang Meng, ficou sabendo.
+/
+- 八月 十五 那 天 ， 后羿 出门 了 ， 逢蒙 拿 着 剑 冲 进来 ， 要 嫦娥 把 药 交 出来 。 | No dia quinze do oitavo mês, Hou Yi estava fora, e Pang Meng invadiu a casa de espada na mão, exigindo o elixir.
+- 嫦娥 知道 自己 打 不 过 他 ， 但 无论如何 也 不 能 把 药 给 他 。 | Chang'e sabia que não poderia vencê-lo, mas de jeito nenhum podia lhe dar o elixir.
+- 她 把 药 一口 吃 了 下去 。 | Então engoliu tudo de uma vez.
+- 她 的 身体 越来越 轻 ， 从 窗户 飞 了 出去 ， 一直 飞 到 了 离 人间 最近 的 月亮 上 。 | Seu corpo foi ficando cada vez mais leve. Ela saiu voando pela janela e foi até a lua, o lugar do céu mais próximo do mundo dos homens.
+- 晚上 ， 后羿 回到 家 ， 难过 极了 。 他 抬头 一 看 ， 那 天 的 月亮 特别 圆 、 特别 亮 ， 里面 好像 有 一 个 人 的 影子 。 | À noite, Hou Yi voltou e ficou arrasado. Olhou para o céu: a lua estava redonda e brilhante como nunca, e nela parecia haver a sombra de alguém.
+- 他 在 院子 里 放 上 嫦娥 最 爱 吃 的 水果 ， 对 着 月亮 ， 等 了 一 夜 。 | Ele colocou no pátio as frutas preferidas de Chang'e e, diante da lua, esperou a noite inteira.
+- 从那以后 ， 每 年 的 这 一 天 ， 家人 都 会 坐 在 一起 看 月亮 。 这 就 是 中秋节 。 | Desde então, todo ano, nesse dia, as famílias se reúnem para ver a lua. É a Festa do Meio do Outono.
+? Quantos sóis Hou Yi derrubou? | Nove* / Dez / Um
+? Por que ele não tomou o elixir? | Não queria deixar a esposa* / Tinha medo / Não acreditava
+? Por que Chang'e tomou o elixir? | Para não entregá-lo ao ladrão* / Para ficar jovem / Por engano
++ 嫦娥 = Chang'e
++ 后羿 = Hou Yi
++ 逢蒙 = Pang Meng
++ 射箭 = atirar com arco
++ 神仙 = ser imortal
++ 一口气 = de um fôlego só
++ 保管 = guardar
++ 人间 = mundo dos homens
++ 中秋节 = Festa do Meio do Outono
++ 奔月 = voar para a lua
++ 影子 = sombra
++ 受不了 = não aguentar
+## 2 | 夜班出租车 | Táxi da madrugada | Dia a dia | Um taxista e sua passageira das três da manhã.
+- 老张 开 了 二十 年 夜班 出租车 。 | Lao Zhang dirige táxi de madrugada há vinte anos.
+- 他 说 ， 夜里 上车 的 人 ， 不 是 太 高兴 ， 就 是 太 难过 。 | Ele diz que quem pega táxi à noite ou está feliz demais, ou triste demais.
+- 有 一 天 凌晨 三 点 ， 一 个 穿 白大褂 的 女孩 上 了 车 ， 一 坐 下 就 闭 上 了 眼睛 。 | Certa vez, às três da manhã, entrou uma moça de jaleco branco que fechou os olhos assim que se sentou.
+- “ 去 哪儿 ？ ” | "Para onde?"
+- “ 随便 开 吧 ， 我 不 想 马上 回家 。 ” | "Dirija por aí, não quero ir direto para casa."
+/
+- 老张 没有 多 问 ， 也 没有 打开 计价器 。 | Lao Zhang não fez perguntas nem ligou o taxímetro.
+- 他 沿着 江边 慢慢 地 开 ， 把 收音机 的 声音 调 到 最 小 。 | Foi dirigindo devagar pela beira do rio, com o rádio quase no mudo.
+- 过 了 很 久 ， 女孩 突然 说 ： “ 今天 ， 我 没 能 救活 一 个 病人 。 ” | Muito tempo depois, a moça disse de repente: "Hoje não consegui salvar um paciente."
+- 老张 想 了 想 ， 说 ： “ 三 年 前 ， 我 妻子 住院 的 时候 ， 也 有 一 个 像 你 这样 的 医生 。 ” | Lao Zhang pensou um pouco: "Há três anos, quando minha mulher esteve internada, havia uma médica como você."
+- “ 后来 呢 ？ ” | "E depois?"
+- “ 后来 她 还是 走 了 。 但是 我 一直 记得 那个 医生 。 她 陪 我 在 走廊 里 坐 到 天亮 。 ” | "Minha mulher acabou partindo. Mas eu nunca esqueci aquela médica. Ela ficou comigo no corredor até amanhecer."
+/
+- 女孩 哭 了 。 老张 把 车 停 在 桥 上 ， 递给 她 一 包 纸巾 。 | A moça chorou. Lao Zhang parou o táxi na ponte e lhe deu um pacote de lenços.
+- 天 慢慢 亮 了 ， 江面 变成 了 金色 。 | O dia foi clareando, e o rio ficou dourado.
+- “ 师傅 ， 送 我 回 医院 吧 。 八 点 还 有 一 个 手术 。 ” | "Pode me levar de volta ao hospital? Tenho uma cirurgia às oito."
+- “ 好 嘞 ！ ” | "É pra já!"
+- 下车 的 时候 ， 她 要 付钱 ， 老张 摆 了 摆 手 ： “ 三 年 前 就 付 过 了 。 ” | Ao descer, ela quis pagar, mas Lao Zhang fez que não com a mão: "Já foi pago há três anos."
+? Por que a moça não queria ir para casa? | Tinha perdido um paciente* / Brigou com a família / Perdeu a chave
+? O que a médica fez por Lao Zhang? | Ficou com ele até amanhecer* / Salvou a esposa / Pagou o táxi
+? O que significa "já foi pago há três anos"? | Gratidão pela médica de então* / Ela tinha um vale / Ele se enganou
++ 夜班 = turno da noite
++ 凌晨 = madrugada
++ 白大褂 = jaleco branco
++ 计价器 = taxímetro
++ 沿着 = ao longo de
++ 调{tiáo} = ajustar
++ 救活 = salvar a vida de
++ 走廊 = corredor
++ 递给 = passar; entregar
++ 纸巾 = lenço de papel
++ 好嘞 = é pra já!
++ 老张 = Lao Zhang ("velho Zhang")
++ 江面 = superfície do rio
++ 摆手 = fazer que não com a mão
+## 3 | 灯与剑 · 四 | A Lanterna e a Espada, cap. 4 | 灯与剑 | Na Ponte Partida, a verdade sobre a morte do mestre.
+- 断桥 在 北方 的 山谷 里 ， 一半 已经 掉 进 了 河里 。 | A Ponte Partida ficava num vale do norte, e metade dela já tinha caído no rio.
+- 沈灯 走 了 三 天 三 夜 ， 到 的 时候 ， 月亮 刚刚 升 起来 。 | Shen Deng andou três dias e três noites e chegou quando a lua acabava de nascer.
+- 桥 上 有 一点儿 光 。 | Na ponte havia uma luzinha.
+- 那 是 一 盏 非常 难看 的 灯 。 | Era uma lanterna muito feia.
+- “ 你 怎么 来 了 ？ ” 陆长风 站 在 灯 旁边 ， 比 一 年 前 瘦 了 很 多 。 | "O que você faz aqui?" Lu Changfeng estava ao lado da lanterna, muito mais magro que um ano antes.
+- “ 你 说 灯 亮 着 就 会 回来 。 我 的 灯 亮 了 三百六十五 天 。 ” | "Você disse que voltaria enquanto a lanterna estivesse acesa. A minha ficou acesa trezentos e sessenta e cinco dias."
+/
+- 陆长风 低下 头 ： “ 不管 别人 怎么 说 ， 我 没有 杀 师父 。 ” | Lu Changfeng baixou a cabeça: "Digam o que disserem, eu não matei meu mestre."
+- “ 我 知道 。 ” | "Eu sei."
+- “ 你 什么 都 没 问 ， 就 相信 我 ？ ” | "Você acredita em mim sem perguntar nada?"
+- “ 既然 来 了 ， 就 是 相信 。 ” | "Se eu vim, é porque acredito."
+- 陆长风 看 了 他 很 久 ， 才 慢慢 说 出 那 天 晚上 的 事 。 | Lu Changfeng olhou para ele por muito tempo e só então contou, devagar, o que houve naquela noite.
+- 师父 临死 前 ， 把 一 封 信 和 青山派 的 剑 交给 了 他 ， 只 说 了 一 句 ： “ 小心 身边 的 人 。 ” | Antes de morrer, o mestre lhe entregou uma carta e a espada da seita e disse só uma frase: "Cuidado com quem está perto."
+- 可是 ， 那 封 信 是 空白 的 ， 一 个 字 也 没有 。 | Mas a carta estava em branco, sem uma palavra sequer.
+/
+- “ 没有 证据 ， 谁 也 不 会 相信 我 。 ” 陆长风 说 ， “ 你 回去 吧 ， 这 条 路 太 危险 了 。 ” | "Sem provas, ninguém vai acreditar em mim", disse Lu Changfeng. "Volte para casa, este caminho é perigoso demais."
+- 沈灯 把 两 盏 灯 放 在 一起 ， 一 盏 好看 ， 一 盏 难看 ， 却 一样 亮 。 | Shen Deng pôs as duas lanternas lado a lado, uma bonita, outra feia, as duas igualmente brilhantes.
+- “ 你 知道 一 盏 灯 最 怕 什么 吗 ？ ” | "Sabe o que uma lanterna mais teme?"
+- “ 怕 风 ？ ” | "O vento?"
+- “ 怕 没有人 需要 它 。 走 吧 ， 我 跟 你 一起 去 青山 。 ” | "Que ninguém precise dela. Vamos, eu vou com você até a Montanha Verde."
+? Como Shen Deng reconheceu o lugar certo? | Viu a lanterna feia* / Ouviu a voz dele / Seguiu um mapa
+? O que havia na carta do mestre? | Nada, estava em branco* / O nome do culpado / Um mapa
+? O que o mestre disse antes de morrer? | Cuidado com quem está perto* / Fuja para o norte / Guarde a lanterna
+? O que uma lanterna mais teme, segundo Shen Deng? | Que ninguém precise dela* / O vento / A chuva
++ 山谷 = vale
++ 临死 = à beira da morte
++ 证据 = prova
++ 空白 = em branco
++ 青山 = Montanha Verde
++ 瘦 = magro

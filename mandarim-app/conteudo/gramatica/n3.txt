@@ -130,7 +130,7 @@ Negação: 不一样 (diferente), 不像 (não parece).
 = 他 跟 他 爸爸 一样 高 。 | Ele é da altura do pai.
 = 她 唱 得 像 小鸟 一样 好听 。 | Ela canta tão bonito quanto um passarinho.
 ? 这 两 个 字 不 ___ 。 | 一样* / 一起 / 一边 | Estes dois caracteres são diferentes.
-? 她 长 得 很 ___ 妈妈 。 | 像* / 比 / 跟 | Ela se parece muito com a mãe.
+? 她 长{zhǎng} 得 很 ___ 妈妈 。 | 像* / 比 / 跟 | Ela se parece muito com a mãe.
 ? 今天 ___ 昨天 一样 冷 。 | 跟* / 比 / 被 | Hoje está tão frio quanto ontem.
 ## 3.15 | 墙上挂着画 | O que há num lugar | lugar + verbo + 着/了 + coisa
 Para pintar um cenário, comece pelo lugar: 墙上挂着一幅画, "na parede há um quadro pendurado"; 前面来了一个人, "lá na frente veio alguém".

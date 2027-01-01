@@ -92,23 +92,125 @@ def gramatica(leitor):
     return out
 
 
-def nivel_das_palavras():
-    n = {h: 1 for h, _, _ in ler_mao()}
-    for e in ler_oficial():
-        n[e["h"]] = min(n.get(e["h"], 9), e["n"])
-    return n
+def glosa(leitor, linha):
+    """'+ 睡着{shuì zháo} = adormecer' -> [palavra, pinyin, significado]"""
+    h, _, t = linha.partition(" = ")
+    k, p = leitor.ler(h.strip())
+    if not t.strip() or len(k) != 1:
+        problemas.append(f"vocabulário: {linha} {k}")
+    return ["".join(k), " ".join(p), t.strip()]
+
+
+def pergunta(linha):
+    q, _, ops = linha.partition(" | ")
+    ops = [x.strip() for x in ops.split(" / ")]
+    certas = [x[:-1] for x in ops if x.endswith("*")]
+    if len(certas) != 1 or len(ops) < 3 or not ops[0].endswith("*"):
+        problemas.append("compreensão: " + linha)
+    return [q.strip(), certas + [x for x in ops if not x.endswith("*")]]
+
+
+def livro(leitor, pontos):
+    out = []
+    for n, (num, zh, titulo, objetivo, gram), linhas in blocos("livro"):
+        d = {"id": f"{n}-{num}", "n": n, "z": zh, "t": titulo, "o": objetivo,
+             "g": [x.strip() for x in gram.split(",")], "c": "", "x": [], "e": [], "v": [], "q": [], "l": []}
+        for g in d["g"]:
+            if g not in pontos:
+                problemas.append(f"gramática {g} não existe ({d['id']})")
+        for l in linhas:
+            if l[0] == "@":
+                d["c"] = l[1:].strip()
+            elif l[0] == "*":
+                d["e"].append(l[1:].strip())
+            elif l[0] == "+":
+                d["v"].append(glosa(leitor, l[1:]))
+            elif l[0] == "?":
+                d["q"].append(pergunta(l[1:].strip()))
+            elif l[0] == "~":
+                q = lacuna(leitor, l[1:].strip())
+                if q:
+                    d["l"].append(q)
+            elif l.startswith("- "):
+                d["x"].append(par(leitor, l[2:]))
+            else:
+                quem, _, fala = l.partition(": ")
+                if not HANZI.match(quem) or len(quem) > 6:
+                    problemas.append("fala: " + l)
+                d["x"].append(par(leitor, fala) + ["".join(leitor.ler(quem)[0])])
+        if not (d["c"] and len(d["x"]) >= 6 and len(d["e"]) >= 4 and len(d["q"]) == 3 and len(d["l"]) == 3):
+            problemas.append("lição incompleta: " + d["id"])
+        out.append(d)
+    return out
+
+
+def historias(leitor):
+    out = []
+    for n, (num, zh, titulo, serie, resumo), linhas in blocos("historias"):
+        d = {"id": f"{n}-{num}", "n": n, "z": zh, "t": titulo, "s": serie, "r": resumo, "x": [[]], "v": [], "q": []}
+        for l in linhas:
+            if l == "/":
+                d["x"].append([])
+            elif l[0] == "+":
+                d["v"].append(glosa(leitor, l[1:]))
+            elif l[0] == "?":
+                d["q"].append(pergunta(l[1:].strip()))
+            elif l.startswith("- "):
+                d["x"][-1].append(par(leitor, l[2:]))
+            else:
+                problemas.append("história: " + l)
+        if not (len(d["x"]) >= 2 and all(d["x"]) and len(d["q"]) >= 3):
+            problemas.append("história incompleta: " + d["id"])
+        out.append(d)
+    return out
+
+
+def extras(leitor):
+    """Palavras dos textos fora da lista oficial, com significado escrito à mão -> [[palavra, pinyin, significado]]"""
+    out = []
+    for l in (CONTEUDO / "vocabulario" / "extras.txt").read_text(encoding="utf8").splitlines():
+        if l and l[0] != "#":
+            for item in l.split("|"):
+                h, t = item.split("=", 1)
+                out.append([h, leitor.leitura(h), t])
+    return out
+
+
+def dicionario(leitor, textos):
+    """Palavras dos textos fora da lista do HSK e sem glosa na própria lição: precisam de explicação ao tocar."""
+    oficiais = {e["h"] for e in ler_oficial()} | {h for h, _, _ in ler_mao()}
+    faltam = {}
+    for onde, frases, glosas in textos:
+        for f in frases:
+            for h, p in zip(f[0].split("|"), f[1].split("|")):
+                if p and h not in oficiais and h not in glosas and h not in leitor.nomes:
+                    faltam.setdefault(h, []).append(onde)
+    return faltam
 
 
 def main():
     leitor = Leitor(ler_fontes(sys.argv[1]), ler_oficial(), ler_mao(), nomes())
     gramar = gramatica(leitor)
+    licoes = livro(leitor, {g["id"] for g in gramar})
+    contos = historias(leitor)
     gravar("gramatica.json", gramar)
-    print(len(gramar), "pontos de gramática")
-    print("\n".join(problemas))
+    gravar("livro.json", licoes)
+    gravar("historias.json", contos)
+    print(len(gramar), "pontos de gramática,", len(licoes), "lições,", len(contos), "histórias")
+    print("PROBLEMAS:", *problemas, sep="\n")
     if "--avisos" in sys.argv:
+        print("AVISOS")
         for h, v in leitor.avisos.items():
             print(h, v, end=" · ")
-    return gramar
+    mais = extras(leitor)
+    textos = [("livro " + d["id"], d["x"] + [[q[0], q[1]] for q in d["l"]], {v[0] for v in d["v"]}) for d in licoes]
+    textos += [("conto " + d["id"], [f for pag in d["x"] for f in pag], {v[0] for v in d["v"]}) for d in contos]
+    textos += [("gram " + g["id"], g["f"] + [[q[0], q[1]] for q in g["q"]], set()) for g in gramar]
+    faltam = {h: v for h, v in dicionario(leitor, textos).items() if h not in {x[0] for x in mais}}
+    gravar("extras.json", mais)
+    print("\nSEM GLOSA", len(faltam))
+    if "--avisos" in sys.argv:
+        print(" · ".join(f"{h} ({v[0]})" for h, v in faltam.items()))
 
 
 if __name__ == "__main__":
