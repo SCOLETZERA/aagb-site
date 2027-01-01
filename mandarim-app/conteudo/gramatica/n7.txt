@@ -69,6 +69,6 @@ Textos formais preferem palavras de duas sílabas em par: 进行讨论, 加以�
 = 本 店 将 于 明日 停止 营业 。 | Esta loja encerrará as atividades amanhã. (aviso escrito)
 = 明天 这 家 店 就 关门 了 。 | Amanhã esta loja fecha. (conversa)
 = 双方 就 此 问题 进行 了 讨论 。 | As partes discutiram a questão.
-? 由于 身体 原因 ， 他 ___ 出席 会议 。 （ aviso formal ） | 无法* / 没 办法 去 / 不 想 去 | Por motivo de saúde, ele não poderá comparecer à reunião.
+? 由于 身体 原因 ， 他 ___ 出席 会议 。 | 无法* / 没 办法 去 / 不 想 去 | Por motivo de saúde, ele não poderá comparecer à reunião. (aviso formal)
 ? 双方 将 ___ 环境 问题 展开 合作 。 | 就* / 对 了 / 把 | As partes vão cooperar em questões ambientais.
 ? 欢迎 各位 来宾 ___ 提出 意见 。 | 踊跃* / 使劲儿 / 随便 乱 | Convidamos todos a darem suas opiniões com entusiasmo.

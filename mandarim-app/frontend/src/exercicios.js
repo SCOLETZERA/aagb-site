@@ -98,14 +98,14 @@ export const mesmaFrase = (a, b) => ordemPadrao(a) === ordemPadrao(b);
 function exOrdenar(f, { ouvindo = false, extras = 0 } = {}) {
   const outras = extras ? amostra(TODAS_PALAVRAS.filter((w) => w.h.length < 4 && !f.h.includes(w.h)), extras).map((w) => w.h) : [];
   return {
-    tipo: "ordenar", titulo: ouvindo ? "Ouça e monte a frase" : "Monte a frase em chinês", destaque: ouvindo ? "" : f.t, falar: f.h, mudo: !ouvindo, auto: ouvindo,
+    tipo: "ordenar", titulo: ouvindo ? "Ouça e monte a frase" : "Monte a frase em chinês", destaque: ouvindo ? "" : f.t, falar: f.h, pinyin: f.p, mudo: !ouvindo, auto: ouvindo,
     tokens: embaralhar([...f.tokens, ...outras]), certa: f.tokens, resposta: f.h, dica: `${f.p} ${f.t}${f.auto ? " (tradução automática)" : ""}`, h: null,
   };
 }
 /** k: peças da frase com pontuação; esconde n peças a partir de pos. */
-function exLacuna(k, p, pos, n, erradas, t, auto = false) {
+function exLacuna(k, p, pos, n, erradas, t, auto = false, leitura = "") {
   const f = lerFrase([k, p, t]), certa = f.palavras.slice(pos, pos + n).map((w) => w.h).join("");
-  return { tipo: "lacuna", titulo: "Complete a frase", palavras: f.palavras, pos, n, certa, opcoes: embaralhar([certa, ...erradas]), falar: f.h, t, auto, dica: pinyinDaFrase(f), h: null };
+  return { tipo: "lacuna", titulo: "Complete a frase", palavras: f.palavras, pos, n, certa, opcoes: embaralhar([certa, ...erradas]), falar: f.h, pinyin: leitura || pinyinDaFrase(f), t, auto, dica: pinyinDaFrase(f), h: null };
 }
 /** Tira uma palavra da unidade de dentro de uma frase da trilha. */
 function lacunaDaFrase(f, u) {
@@ -114,11 +114,11 @@ function lacunaDaFrase(f, u) {
   const [h, pos] = amostra(alvos, 1)[0], w = u.palavras.find((x) => x.h === h);
   const mesmaClasse = u.palavras.filter((x) => x.h !== h && x.c !== w.c && !f.h.includes(x.h));
   const erradas = amostra(mesmaClasse.length >= 2 ? mesmaClasse : u.palavras.filter((x) => x.h !== h && !f.h.includes(x.h)), 2).map((x) => x.h);
-  return erradas.length === 2 ? exLacuna(f.tokens.join("|"), f.tokens.map(() => "").join("|"), pos, 1, erradas, f.t, f.auto) : null;
+  return erradas.length === 2 ? exLacuna(f.tokens.join("|"), f.tokens.map(() => "").join("|"), pos, 1, erradas, f.t, f.auto, f.p) : null;
 }
 function exTraduzir(f, pool) {
   const outras = embaralhar(pool.filter((x) => x.h !== f.h && !x.auto && x.t !== f.t)).sort((a, b) => Math.abs(a.h.length - f.h.length) - Math.abs(b.h.length - f.h.length)).slice(0, 8);
-  return { tipo: "escolha", titulo: "O que a frase diz?", destaque: f.h, sub: f.p, falar: f.h, opcoes: embaralhar([f.t, ...amostra(outras, 3).map((x) => x.t)]), certa: f.t, h: null };
+  return { tipo: "escolha", titulo: "O que a frase diz?", destaque: f.h, sub: f.p, falar: f.h, pinyin: f.p, opcoes: embaralhar([f.t, ...amostra(outras, 3).map((x) => x.t)]), certa: f.t, h: null };
 }
 /** Frase com tradução automática só é usada em exercícios que não dependem da tradução. */
 function exFrase(f, u, qual) {

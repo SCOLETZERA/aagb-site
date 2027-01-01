@@ -116,7 +116,7 @@ function Lacuna({ ex, resposta, responder, continuar }) {
         <p className="trad">{ex.t}{ex.auto && <small> (tradução automática)</small>}</p>
       </div>
       <Opcoes ex={ex} sel={sel} resposta={resposta} escolher={setSel} />
-      <Rodape resposta={resposta} pode={!!sel} verificar={() => { const ok = sel === ex.certa; if (auto()) falar(ex.falar); responder(ok, ex.certa, ex.dica); }} continuar={continuar} />
+      <Rodape resposta={resposta} pode={!!sel} verificar={() => { const ok = sel === ex.certa; if (auto()) falar(ex.falar, { pinyin: ex.pinyin }); responder(ok, ex.certa, ex.dica); }} continuar={continuar} />
     </div>
   );
 }
@@ -137,7 +137,7 @@ function Digitar({ ex, resposta, responder, continuar }) {
 
 function Ordenar({ ex, resposta, responder, continuar }) {
   const [usados, setUsados] = useState([]);
-  useEffect(() => { if (ex.auto) falar(ex.falar); }, [ex]);
+  useEffect(() => { if (ex.auto) falar(ex.falar, { pinyin: ex.pinyin }); }, [ex]);
   const pecas = ex.tokens.map((t, i) => ({ t, i }));
   return (
     <div className="ex">
@@ -153,7 +153,7 @@ function Ordenar({ ex, resposta, responder, continuar }) {
           return <button key={b.i} type="button" lang="zh" className={"ficha" + (usado ? " vazia" : "")} disabled={!!resposta || usado} onClick={() => { setUsados([...usados, b]); vibrar(8); if (!ex.auto) falar(b.t); }}>{b.t}</button>;
         })}
       </div>
-      <Rodape resposta={resposta} pode={usados.length > 0} verificar={() => { if (!ex.auto && auto()) falar(ex.falar); responder(mesmaFrase(usados.map((u) => u.t), ex.certa), ex.resposta, ex.dica); }} continuar={continuar} />
+      <Rodape resposta={resposta} pode={usados.length > 0} verificar={() => { if (!ex.auto && auto()) falar(ex.falar, { pinyin: ex.pinyin }); responder(mesmaFrase(usados.map((u) => u.t), ex.certa), ex.resposta, ex.dica); }} continuar={continuar} />
     </div>
   );
 }

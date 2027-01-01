@@ -16,7 +16,7 @@ function Exemplo({ h }) {
   const d = useDados("exemplos.json");
   const e = useMemo(() => d && h.length <= 6 && d.filter((x) => !x[5] && x[1].split("|").includes(h)).sort((a, b) => a[4] - b[4] || a[0].length - b[0].length)[0], [d, h]);
   if (!e) return null;
-  return <div className="cartao-ex"><p><Hz h={e[0]} p={e[2]} /> <Ouvir texto={e[0]} /></p><p className="mini">{e[3]}</p></div>;
+  return <div className="cartao-ex"><p><Hz h={e[0]} p={e[2]} /> <Ouvir texto={e[0]} pinyin={e[2]} /></p><p className="mini">{e[3]}</p></div>;
 }
 
 export function Estudo({ baralho, aoVoltar }) {

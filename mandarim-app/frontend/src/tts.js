@@ -1,10 +1,11 @@
 // Voz do app, nesta ordem: 1) voz do próprio Android em mandarim; 2) voz gravada que vem no app;
-// 3) voz gravada palavra por palavra, para frases que não têm gravação.
+// 3) voz gravada palavra por palavra (ou sílaba por sílaba, pelo pinyin), para o que não tem gravação própria.
 import { useEffect, useState } from "react";
 import { Capacitor, registerPlugin } from "@capacitor/core";
 import { duck } from "./musica.js";
 import { ler } from "./store.js";
 import { HOMOFONOS } from "./homofonos.js";
+import { alinhar, ehHanzi, semTom, tomDe } from "./pinyin.js";
 
 const noAndroid = Capacitor.isPluginAvailable("VozAndroid");
 const VozAndroid = registerPlugin("VozAndroid");
@@ -71,22 +72,29 @@ function tocarArquivo(arq, velocidade) {
   });
 }
 
-// Divide a frase nos maiores pedaços que têm gravação.
-function trechos(texto) {
-  if (manifesto[texto]) return [manifesto[texto]];
+// "hǎo" -> "hao3", "de" -> "de0", "lǜ" -> "lv4": é com esse nome que cada sílaba está no manifesto.
+export const chaveDoSom = (silaba) => semTom(silaba).replace(/ü/g, "v").replace(/[^a-z]/g, "") + tomDe(silaba);
+
+/** Divide o texto nos maiores pedaços que têm gravação. Caractere que sobra sozinho usa o som do pinyin, se a tela informou. */
+export function trechos(texto, pinyin = "", m = manifesto) {
+  const sons = pinyin ? alinhar(texto, pinyin.replace(/[^\p{L}\p{M}\s]/gu, " ")) : null;
+  const letras = [...texto];
+  const som = (i) => (sons && ehHanzi(letras[i]) ? sons[i][1] && m[chaveDoSom(sons[i][1])] : "") || (sons && sons[i][1] === "" ? "" : m[letras[i]]);
+  if (letras.length > 1 && m[texto]) return [m[texto]];
   const lista = [];
-  for (let i = 0; i < texto.length;) {
-    let n = Math.min(8, texto.length - i);
-    while (n > 0 && !manifesto[texto.slice(i, i + n)]) n--;
-    if (n) lista.push(manifesto[texto.slice(i, i + n)]);
-    i += n || 1;
+  for (let i = 0; i < letras.length;) {
+    let n = Math.min(8, letras.length - i);
+    while (n > 1 && !m[letras.slice(i, i + n).join("")]) n--;
+    const arq = n > 1 ? m[letras.slice(i, i + n).join("")] : som(i);
+    if (arq) lista.push(arq);
+    i += n;
   }
   return lista;
 }
 
-async function dizerGravada(texto, velocidade, valendo) {
+async function dizerGravada(texto, pinyin, velocidade, valendo) {
   await carga;
-  const partes = trechos(texto);
+  const partes = trechos(texto, pinyin);
   for (const arq of partes) if (!valendo() || !(await tocarArquivo(arq, velocidade))) return false;
   return partes.length > 0 && valendo();
 }
@@ -114,8 +122,7 @@ async function dizer(texto, { lento = false, pinyin = "", ritmo = 1, aoPalavra =
       semRespostaAte = Date.now() + 60000;
     } finally { avisosDePalavra.delete(chave); }
   }
-  await carga;
-  return dizerGravada(manifesto[dito] ? dito : texto, (lento ? 0.65 : 1) * ritmo, valendo);
+  return dizerGravada(texto, pinyin, (lento ? 0.65 : 1) * ritmo, valendo);
 }
 
 /** Fala um texto. opcoes: { lento, pinyin, ritmo, aoPalavra(inicio, fim) }. Devolve true se falou até o fim. */

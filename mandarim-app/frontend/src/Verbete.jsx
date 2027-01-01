@@ -108,7 +108,7 @@ function Exemplos({ h }) {
             <Py p={e[2]} />
             <p>{e[3]}{e[5] ? <> <small>(tradução automática)</small></> : null}</p>
           </div>
-          <div className="exemplo-b"><Ouvir texto={e[0]} /><BotaoCartao h={e[0]} p={e[2]} t={e[3]} /></div>
+          <div className="exemplo-b"><Ouvir texto={e[0]} pinyin={e[2]} /><BotaoCartao h={e[0]} p={e[2]} t={e[3]} /></div>
         </div>
       ))}
       {lista.length > quantos && <button type="button" className="btn-ghost cheio" onClick={() => setQuantos(quantos + 10)}>Mais exemplos ({lista.length - quantos})</button>}

@@ -13,6 +13,7 @@ export async function carregarApp(modulos, salvo = {}) {
   const caixa = new Map(Object.entries(salvo).map(([k, v]) => [k, JSON.stringify(v)]));
   globalThis.localStorage = { getItem: (k) => caixa.get(k) ?? null, setItem: (k, v) => caixa.set(k, String(v)), removeItem: (k) => caixa.delete(k) };
   globalThis.document = { hidden: false, addEventListener() {} };
+  globalThis.Audio = class { addEventListener() {} pause() {} async play() {} };
   globalThis.fetch = async (url) => ({ ok: true, json: async () => json(url), text: async () => readFileSync(publico(url), "utf8") });
   const entrada = Object.entries(modulos).map(([m, nomes]) => `export { ${nomes.join(", ")} } from "./src/${m}";`).join("\n");
   const pasta = resolve(raiz, "node_modules/.teste");
