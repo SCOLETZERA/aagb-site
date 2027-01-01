@@ -98,7 +98,7 @@ function ordemPadrao(l) {
 export const mesmaFrase = (a, b) => ordemPadrao(a) === ordemPadrao(b);
 
 /** f: { h, tokens, p, t, auto }. */
-function exOrdenar(f, { ouvindo = false, extras = 0 } = {}) {
+export function exOrdenar(f, { ouvindo = false, extras = 0 } = {}) {
   const outras = extras ? amostra(TODAS_PALAVRAS.filter((w) => w.h.length < 4 && !f.h.includes(w.h)), extras).map((w) => w.h) : [];
   return {
     tipo: "ordenar", titulo: ouvindo ? "Ouça e monte a frase" : "Monte a frase em chinês", destaque: ouvindo ? "" : f.t, falar: f.h, pinyin: f.p, mudo: !ouvindo, auto: ouvindo,

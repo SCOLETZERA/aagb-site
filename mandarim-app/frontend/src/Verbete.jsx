@@ -9,6 +9,7 @@ import { abrirEscrita, abrirVerbete } from "./abertos.js";
 import { cumprir, definir, ler, vibrar } from "./store.js";
 import { escutar, falar, temMicrofone } from "./tts.js";
 import { Carregando, Hz, Icone, Janela, Ouvir, Py, Selo, Tela, Vazio } from "./pecas.jsx";
+import { ComoLembrar } from "./Memoria.jsx";
 
 const CLASSES = { v: "verbo", s: "substantivo", adj: "adjetivo", adv: "advérbio", pron: "pronome", num: "numeral", cl: "classificador", prep: "preposição", conj: "conjunção", part: "partícula", interj: "interjeição", onom: "onomatopeia", pref: "prefixo", suf: "sufixo", expr: "expressão" };
 export const nomeDaClasse = (c) => (c || "").split("/").map((x) => CLASSES[x]).filter(Boolean).join(", ");
@@ -117,7 +118,7 @@ function Exemplos({ h }) {
 }
 
 function Caracteres({ h }) {
-  const m = useCaracteres();
+  const m = useCaracteres(), memoria = useDados("memoria.json");
   const cs = [...new Set([...h].filter(ehHanzi))];
   if (!m || !cs.some((c) => m.has(c))) return null;
   return (
@@ -128,15 +129,15 @@ function Caracteres({ h }) {
         if (!d) return null;
         const r = radical(d.r);
         return (
-          <div key={c} className="carac">
+          <div key={c} className="carac-g"><div className="carac">
             <button type="button" className="carac-c" aria-label={`Abrir ${c}`} onClick={() => abrirVerbete(c)} disabled={h === c}><Hz h={c} p={cs.length > 1 ? v?.p : ""} /></button>
             <div>
               {cs.length > 1 && v && <p><Py p={v.p} /> {resumo(v)}</p>}
               <p className="mini">{d.total} {d.total === 1 ? "traço" : "traços"} · radical <b lang="zh">{formaDoRadical(d.r)}</b> ({r.nome})</p>
-              {d.partes.length > 0 && <p className="mini">Partes: {d.partes.map((x, i) => <span key={i}>{i > 0 && " + "}{verbetes(x).length ? <button type="button" className="zh-toque" lang="zh" onClick={() => abrirVerbete(x)}>{x}</button> : <span lang="zh">{x}</span>}</span>)}</p>}
+              {!memoria?.[c] && d.partes.length > 0 && <p className="mini">Partes: {d.partes.map((x, i) => <span key={i}>{i > 0 && " + "}{verbetes(x).length ? <button type="button" className="zh-toque" lang="zh" onClick={() => abrirVerbete(x)}>{x}</button> : <span lang="zh">{x}</span>}</span>)}</p>}
             </div>
             <button type="button" className="btn-i" aria-label={`Escrever ${c}`} onClick={() => abrirEscrita(c, v?.p)}><Icone nome="escrever" /></button>
-          </div>
+          </div><ComoLembrar h={c} titulo="" soEscritas /></div>
         );
       })}
     </section>

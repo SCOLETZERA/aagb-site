@@ -11,6 +11,9 @@ const inicial = () => ({
   xp: 0, streak: 0, melhor: 0, ultimoDia: "", xpHoje: 0, dia: hoje(), meta: 30,
   boasVindas: false, nome: "", foto: "", dias: [], pulos: {}, escritos: 0,
   prefs: { auto: true, vibrar: true, voz: "android", vozId: "", velocidade: 0.9, tom: 1, cores: true, pinyin: true, traducao: false, ritmo: 1 },
+  iniciante: false,  // nunca estudou chinês: o Painel mostra só os Primeiros passos
+  passos: {},        // aula dos Primeiros passos -> estrelas
+  passosVisto: false, // dispensou o convite dos Primeiros passos
   feitas: {},        // etapa da trilha -> estrelas (1-3)
   sabidas: [],       // palavras já estudadas nas versões antigas do app, que não pertencem a uma etapa feita
   livres: {},        // seção -> quantas unidades já estavam abertas antes de o vocabulário ser reorganizado
@@ -67,7 +70,7 @@ export function ganharXP(n) {
 }
 /** Conta uma tarefa da rotina de hoje: aula, cartoes, leitura, escrita ou som. */
 export function cumprir(tarefa, n = 1) { normalizar(); estado.rotina = { ...estado.rotina, [tarefa]: (estado.rotina[tarefa] || 0) + n }; salvar(); }
-/** Guarda a melhor nota de uma etapa. onde: feitas | livro | gramatica. */
+/** Guarda a melhor nota de uma etapa. onde: feitas | passos | livro | gramatica. */
 export function concluirLicao(id, estrelas, onde = "feitas") { estado[onde] = { ...estado[onde], [id]: Math.max(estado[onde][id] || 0, estrelas) }; salvar(); }
 export function ajustarForca(h, ok) { estado.forca = { ...estado.forca, [h]: Math.max(0, Math.min(5, (estado.forca[h] || 0) + (ok ? 1 : -1))) }; salvar(); }
 export function definir(parcial) { estado = { ...estado, ...parcial }; salvar(); }

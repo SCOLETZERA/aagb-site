@@ -482,6 +482,11 @@ def caracteres(fontes, palavras):
         if m[2][0] in "adswrgb" or m[2].startswith(("st", "ra")):
             if len(ps) == len(m[3].split(",")) and len(ps) >= 2 and m[1] not in ps:
                 partes[m[1]] = "".join(ps)
+    # O Unihan conta os traços de algumas peças à moda antiga (辶 com 4, 艹 com 4): vale o que se escreve hoje na China.
+    for f in (SAIDA.parent / "hanzi/t").glob("*.json"):
+        for c, d in json.loads(f.read_text(encoding="utf8")).items():
+            if c in dados:
+                dados[c][2] = min(dados[c][2], len(d["s"]))
     out = [f"{c}\t{dados[c][0]}\t{max(0, dados[c][1])}\t{dados[c][2]}\t{partes.get(c, '')}".rstrip("\t") for c in sorted(dados, key=lambda c: (dados[c][0], dados[c][1], -uso[c]))]
     gravar("caracteres.txt", "\n" + "\n".join(out) + "\n")
     print(len(out), "caracteres,", len(partes), "decomposições; radicais:", "".join(radicais))

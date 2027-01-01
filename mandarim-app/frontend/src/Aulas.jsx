@@ -1,8 +1,9 @@
-// Aulas: trilha de unidades, livro e gramática.
+// Aulas: primeiros passos, trilha de unidades, livro e gramática.
 import { useEffect, useRef, useState } from "react";
 import { UNIDADES, SECOES } from "./data.js";
 import { liberada, PARTES, proximasEtapas } from "./progresso.js";
 import { Abas, Estrelas, Icone } from "./pecas.jsx";
+import { AbaPassos } from "./Passos.jsx";
 import Livro from "./Livro.jsx";
 import Gramatica from "./Gramatica.jsx";
 
@@ -61,11 +62,12 @@ function Trilha({ s, iniciar, testarNivel }) {
   });
 }
 
-export default function Aulas({ s, sub, trocarSub, iniciar, testarNivel, abrirLicao, abrirPonto }) {
+export default function Aulas({ s, sub, trocarSub, iniciar, iniciarPasso, testarNivel, abrirLicao, abrirPonto }) {
   return (
     <div>
       <h1 className="titulo-pg">Aulas</h1>
-      <Abas rotulo="Tipo de aula" abas={[["trilha", "Trilha"], ["livro", "Livro"], ["gramatica", "Gramática"]]} atual={sub} trocar={trocarSub} />
+      <Abas rotulo="Tipo de aula" abas={[["passos", "Começo"], ["trilha", "Trilha"], ["livro", "Livro"], ["gramatica", "Gramática"]]} atual={sub} trocar={trocarSub} />
+      {sub === "passos" && <AbaPassos s={s} iniciarPasso={iniciarPasso} />}
       {sub === "trilha" && <Trilha s={s} iniciar={iniciar} testarNivel={testarNivel} />}
       {sub === "livro" && <Livro abrir={abrirLicao} />}
       {sub === "gramatica" && <Gramatica abrir={abrirPonto} />}

@@ -179,9 +179,24 @@ input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 24p
 .disco { background: radial-gradient(circle,var(--ameixa-e) 0 38%,var(--ameixa) 39% 64%,var(--ameixa-e) 65%); font-size: 38px; line-height: 1; }
 .faixa-txt small, .player-info small { font-size: 14px; } .carregando b { font-weight: 400; } .proj small { color: #4f3a52; font-size: 13px; } .proj b { font-size: 15px; color: #3f2b43; }
 
+/* ---------- primeiros passos e como lembrar ---------- */
+:root { --p1: #b3305a; --p2: #1d6f93; --p3: #a15c00; --p4: #5d7a1f; }
+.fig-q { display: block; width: 100%; aspect-ratio: 1; background: #fffdf8; color: #3a2540; border-radius: 22px; } .fig-q g { transition: opacity .7s; } .fig-c { animation: aparece .7s; } .fig-q.f-ambos .fig-d { opacity: .5; } .fig-q.f-caractere .fig-d { opacity: 0; }
+.vira { display: grid; justify-items: center; gap: 10px; } .vira .fig-q { width: min(64vw,230px); } .vira-b { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; } .vira-b .chip { background: var(--creme); font-size: 14px; padding: 6px 12px; } .vira-b .chip.on { background: var(--ameixa-e); }
+.pintado { display: block; width: 84px; height: 84px; flex: none; color: var(--tinta); } .pintado.g { width: min(56vw,210px); height: auto; aspect-ratio: 1; margin: 0 auto; }
+.hanzi-c { padding: 16px 12px; } .hanzi-l { display: flex; align-items: center; justify-content: center; gap: 4px 8px; margin-top: 8px; } .hanzi-m { font-size: 40px; line-height: 1.2; }
+.como { background: var(--cartao2); border-radius: 20px; padding: 12px 14px; margin-bottom: 16px; text-align: left; display: grid; gap: 12px; } .como h3 { font-size: 16px; display: flex; align-items: center; gap: 6px; } .como h3 svg { color: var(--link); }
+.mem { display: flex; gap: 12px; align-items: flex-start; } .mem > div { flex: 1; min-width: 0; display: grid; gap: 6px; } .mem .pintado, .mem .mini-f { width: 72px; height: 72px; flex: none; border-radius: 14px; } .mem-so { font-size: 44px; line-height: 1.1; font-weight: 400; } .mem-t { font-size: 16px; line-height: 1.45; }
+.pecas { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 16px; } .peca b { font-size: 22px; line-height: 1.2; } .carac-g .como { margin: 0 0 10px; } .carta .como { width: 100%; background: var(--cartao2); margin: 4px 0; }
+.explica-c { display: grid; gap: 12px; font-size: 17px; line-height: 1.5; } .explica-c .linha { background: var(--creme); } .explica-c .passos { margin: 0; gap: 6px; }
+.fig-e .fig-q { width: min(50vw,190px); margin: 0 auto; } .licao .quadro { width: min(100%,300px); } .ex > .sons { margin: 0 0 14px; flex-wrap: wrap; }
+.comeco { display: grid; gap: 10px; text-align: center; padding: 20px 16px; } .comeco h2 { font-size: 24px; line-height: 1.25; } .comeco-c { font-size: 46px; line-height: 1.2; letter-spacing: 8px; margin-right: -8px; } .comeco .barra { height: 10px; margin-top: 6px; }
+.sei { display: grid; grid-template-columns: repeat(auto-fill,minmax(66px,1fr)); gap: 8px; margin-top: 8px; } .sei button { border: none; border-radius: 16px; background: var(--cartao2); padding: 6px 4px; display: flex; flex-direction: column; align-items: center; } .sei span[lang] { font-size: 28px; line-height: 1.25; } .sei small { font-size: 13px; line-height: 1.2; color: var(--suave); text-align: center; }
+.passo-l small[lang] { font-size: 17px; } .num.ok { background: #2f6b49; color: #fff; display: grid; place-items: center; } .cta-b { display: grid; justify-items: center; flex: none; }
+
 @media (min-width: 860px) {
   .tela { background: linear-gradient(160deg,var(--fundo1),var(--fundo2)); } .tela-in { background: var(--creme); box-shadow: 0 0 40px rgba(90,50,95,.25); }
-  .grade { grid-template-columns: 1.25fr 1fr 200px; grid-template-areas: "voz voz voz" "cta cta aneis" "rotina agenda aneis" "prov prov aneis" "unid unid unid"; } .area-voz { grid-area: voz; } .area-rotina { grid-area: rotina; }
+  .grade { grid-template-columns: 1.25fr 1fr 200px; grid-template-areas: "voz voz voz" "passos passos passos" "cta cta aneis" "rotina agenda aneis" "prov prov aneis" "unid unid unid"; } .area-voz { grid-area: voz; } .area-passos { grid-area: passos; } .area-rotina { grid-area: rotina; }
   .conteudo { max-width: 920px; } .shell::after { display: none; } .nav button { flex: none; font-size: 15px; padding: 10px 16px; }
 }
 @media (max-width: 345px) { .ola { font-size: 18px; } .pilula { padding: 6px 9px; } .cab { gap: 8px; } .pilulas { gap: 5px; } .abas button { font-size: 14px; padding: 0 4px; } .nav button { font-size: 10.5px; } .verbete-hz { font-size: 46px; } .stat-t, .stat-s { font-size: 12px; } .btn-c { padding: 8px 12px; } }
@@ -192,6 +207,7 @@ input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 24p
     --t1: #ff9a91; --t2: #ffb74d; --t3: #8fd494; --t4: #9cc2ff; --t0: #cfc3d6;
     --papel: #2b2236; --guia: #43365a; --tinta: #f6ecf3; --contorno: #574869;
     --trilho: #6a5a7c;
+    --p1: #ff8fb0; --p2: #86cdf0; --p3: #ffc069; --p4: #b9dc7c;
     --n1: #4c9a51; --n2: #4a8fd0; --n3: #b97a1a; --n4: #d0584b; --n5: #a06bc6; --n6: #2f93a4; --n7: #8f72a8;
   }
   .hsk { color: #1b1224; } .est { color: #ffcb70; } .chip.on, .rolagem .chip.on, .modal .chip.on, .bl.tocar, .som-g, .pin-tab td button.on, .avatar-cam { color: #20162b; } .conta { color: #20162b; } .cal-dia.estudou { color: #20162b; }

@@ -7,6 +7,7 @@ import { useDados } from "./dados.js";
 import { abrirEscrita, abrirVerbete } from "./abertos.js";
 import { cumprir, ganharXP, ler, vibrar } from "./store.js";
 import { falar } from "./tts.js";
+import { ComoLembrar } from "./Memoria.jsx";
 import { Carregando, Hz, Icone, Janela, Modal, Ouvir, Py, Tela, Vazio } from "./pecas.jsx";
 
 const NOTAS = [["Errei", "n0"], ["Difícil", "n1"], ["Bom", "n2"], ["Fácil", "n3"]];
@@ -67,6 +68,7 @@ export function Estudo({ baralho, aoVoltar }) {
               <Ouvir className="btn-c" rotulo="Devagar" lento texto={c.h} pinyin={c.p} />
               <button type="button" className="btn-c" onClick={() => abrirEscrita(c.h, c.p)}><Icone nome="escrever" /><span>Escrever</span></button>
             </div>
+            <ComoLembrar h={c.h} p={c.p} soEscritas mostrar={false} titulo="" />
             <Exemplo h={c.h} />
           </>
         )}

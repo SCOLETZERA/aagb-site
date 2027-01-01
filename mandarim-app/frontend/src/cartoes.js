@@ -27,13 +27,15 @@ export const configurar = (parcial) => { Object.assign(st, parcial); salvar(); }
 export const chave = (h, p = "") => `${h}|${p.toLowerCase().replace(/\s+/g, "")}`;
 export const temCartao = (h, p) => !!st.c[chave(h, p)];
 
-export function adicionar(itens, baralho = MEUS) {
+/** vistos: a pessoa acabou de estudar, então a primeira revisão é amanhã e eles não contam como novos. */
+export function adicionar(itens, baralho = MEUS, { vistos = false, nome = "" } = {}) {
   const c = { ...st.c };
   let n = 0;
   for (const { h, p = "", t } of itens) {
     const k = chave(h, p);
-    if (!c[k]) { c[k] = { h, p, t, b: baralho, v: null, i: 0, f: 2.5, n: 0, e: 0 }; n++; }
+    if (!c[k]) { c[k] = { h, p, t, b: baralho, ...(vistos ? { v: diaDeHoje() + 1, i: 1, n: 1 } : { v: null, i: 0, n: 0 }), f: 2.5, e: 0 }; n++; }
   }
+  if (nome && n && !st.baralhos.some((b) => b.id === baralho)) st.baralhos = [...st.baralhos, { id: baralho, nome }];
   st.c = c; salvar();
   return n;
 }

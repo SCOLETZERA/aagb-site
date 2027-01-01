@@ -7,6 +7,9 @@ import { useCartoes, paraHoje } from "./cartoes.js";
 import { useDados } from "./dados.js";
 import { useVoz } from "./tts.js";
 import { BotoesInstalar, faltaVoz } from "./Voz.jsx";
+import { comecandoDoZero, passosFeitos } from "./passos.js";
+import { definir } from "./store.js";
+import Comeco from "./Passos.jsx";
 import { Icone, Ouvir, Py } from "./pecas.jsx";
 
 const MESES = ["Janeiro", "Fevereiro", "Março", "Abril", "Maio", "Junho", "Julho", "Agosto", "Setembro", "Outubro", "Novembro", "Dezembro"];
@@ -67,10 +70,26 @@ function useRotina(s, prox, abrir) {
   ];
 }
 
-export default function Painel({ s, abrir, iniciar }) {
-  const p = useMemo(proverboDoDia, []);
+function AvisoVoz({ s }) {
   const voz = useVoz();
   const [adiar, setAdiar] = useState(false);
+  if (!faltaVoz(voz) || adiar || s.prefs.voz === "gravada") return null;
+  return (
+    <section className="cartao aviso-voz area-voz">
+      <h3>{voz.situacao === "baixar" ? "Falta baixar a voz em mandarim" : "Falta a voz em mandarim"}</h3>
+      <p>Com internet, toque em Instalar e escolha <b>Chinês (China)</b>. Até lá, você ouve a voz gravada.</p>
+      <BotoesInstalar />
+      <button type="button" className="ver-mais" onClick={() => setAdiar(true)}>Agora não</button>
+    </section>
+  );
+}
+
+export default function Painel(props) {
+  return comecandoDoZero(props.s) ? <><Comeco {...props} /><AvisoVoz s={props.s} /></> : <Completo {...props} />;
+}
+
+function Completo({ s, abrir, iniciar }) {
+  const p = useMemo(proverboDoDia, []);
   const prox = proximasEtapas(s, 3), atual = prox[0];
   const nPal = palavrasAprendidas(s).length, etapas = etapasFeitas(s), total = UNIDADES.length * 4;
   const rotina = useRotina(s, atual, abrir), feitas = rotina.filter((x) => x.feito).length;
@@ -79,12 +98,11 @@ export default function Painel({ s, abrir, iniciar }) {
   const pct = (a, b) => { const x = (a / Math.max(1, b)) * 100; return x > 0 && x < 1 ? 1 : Math.round(x); };
   return (
     <div className="grade">
-      {faltaVoz(voz) && !adiar && s.prefs.voz !== "gravada" && (
-        <section className="cartao aviso-voz area-voz">
-          <h3>{voz.situacao === "baixar" ? "Falta baixar a voz em mandarim" : "Falta a voz em mandarim"}</h3>
-          <p>Com internet, toque em Instalar e escolha <b>Chinês (China)</b>. Até lá, você ouve a voz gravada.</p>
-          <BotoesInstalar />
-          <button type="button" className="ver-mais" onClick={() => setAdiar(true)}>Agora não</button>
+      <AvisoVoz s={s} />
+      {!s.passosVisto && !passosFeitos(s) && (
+        <section className="cartao cta area-passos">
+          <div><span className="mini">Novo para quem está começando</span><h3>Primeiros passos</h3><span className="mini">Como reconhecer e memorizar caracteres, do zero.</span></div>
+          <div className="cta-b"><button type="button" className="btn pequeno" onClick={() => abrir("passos")}>Conhecer</button><button type="button" className="ver-mais" onClick={() => definir({ passosVisto: true })}>Dispensar</button></div>
         </section>
       )}
       {atual ? (

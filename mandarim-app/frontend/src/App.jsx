@@ -6,6 +6,8 @@ import { montarLicao, montarTesteNivel, revisaoDePalavras } from "./exercicios.j
 import { ajustarForca, concluirLicao, cumprir, definir, ganharXP, ler, reiniciar, useEstado } from "./store.js";
 import { carregarHSK } from "./hsk.js";
 import { palavrasAprendidas, proximasEtapas } from "./progresso.js";
+import { montarPasso, novosDe, PASSOS, proximoPasso } from "./passos.js";
+import { temFigura } from "./Memoria.jsx";
 import { adicionar, chave, useCartoes } from "./cartoes.js";
 import { fecharUltimo, useAbertos } from "./abertos.js";
 import { useVoltar, voltar } from "./voltar.js";
@@ -29,21 +31,36 @@ import Mais, { Recursos, Sobre } from "./Mais.jsx";
 
 /* ---------- primeira vez ---------- */
 function BoasVindas({ aoComecar }) {
-  const [meta, setMeta] = useState(30), [nome, setNome] = useState("");
+  const [passo, setPasso] = useState(1), [nivel, setNivel] = useState("zero");
+  const [meta, setMeta] = useState(10), [nome, setNome] = useState("");
+  const escolha = (valor, atual, mudar, b, t) => <button type="button" key={valor} role="radio" aria-checked={atual === valor} className={"meta-op" + (atual === valor ? " on" : "")} onClick={() => mudar(valor)}><b>{b}</b><span>{t}</span></button>;
   return (
     <div className="shell sem-nav"><main className="janela boas">
       <div className="boas-corpo">
         <Avatar tamanho={84} />
         <h1 lang="zh">欢迎</h1>
         <p className="saudacao">Boas-vindas ao Mandarim</p>
-        <input className="input" maxLength={20} aria-label="Seu nome" placeholder="Como podemos te chamar?" value={nome} onChange={(e) => setNome(e.target.value)} />
-        <p className="mini centro">Poucos minutos por dia valem mais que horas de vez em quando. Escolha seu ritmo:</p>
-        <div className="metas" role="radiogroup" aria-label="Meta diária">
-          {[[10, "Leve", "uns 2 minutos"], [30, "Regular", "uns 5 minutos"], [50, "Dedicado", "uns 10 minutos"]].map(([m, n, t]) => (
-            <button type="button" key={m} role="radio" aria-checked={meta === m} className={"meta-op" + (meta === m ? " on" : "")} onClick={() => setMeta(m)}><b>{n}</b><span>{m} XP, {t} por dia</span></button>
-          ))}
-        </div>
-        <button type="button" className="btn" onClick={() => aoComecar(meta, nome.trim())}>Começar</button>
+        {passo === 1 ? (
+          <>
+            <input className="input" maxLength={20} aria-label="Seu nome" placeholder="Como podemos te chamar?" value={nome} onChange={(e) => setNome(e.target.value)} />
+            <p className="centro"><b>Você já estudou chinês?</b></p>
+            <div className="metas" role="radiogroup" aria-label="Você já estudou chinês?">
+              {escolha("zero", nivel, setNivel, "Nunca", "Quero começar do zero, sem saber nenhum caractere")}
+              {escolha("pouco", nivel, setNivel, "Já sei um pouco", "Conheço o pinyin e alguns caracteres")}
+            </div>
+            <button type="button" className="btn" onClick={() => setPasso(2)}>Continuar</button>
+          </>
+        ) : (
+          <>
+            <p className="centro"><b>Quanto tempo por dia?</b></p>
+            <p className="mini centro">Poucos minutos por dia valem mais que horas de vez em quando. Dá para mudar depois.</p>
+            <div className="metas" role="radiogroup" aria-label="Meta diária">
+              {[[10, "Leve", "uma aula curta"], [30, "Regular", "uma ou duas aulas"], [50, "Dedicado", "umas três aulas"]].map(([m, n, t]) => escolha(m, meta, setMeta, n, `${m} XP por dia, ${t}`))}
+            </div>
+            <button type="button" className="btn" onClick={() => aoComecar({ meta, nome: nome.trim(), iniciante: nivel === "zero", passosVisto: true })}>Começar</button>
+            <button type="button" className="ver-mais" onClick={() => setPasso(1)}>Voltar</button>
+          </>
+        )}
         <p className="mini centro">Sem limite de erros: aprenda no seu tempo.</p>
       </div>
     </main></div>
@@ -54,6 +71,15 @@ function BoasVindas({ aoComecar }) {
 function Petalas() {
   const ps = useMemo(() => Array.from({ length: 16 }, (_, i) => ({ l: Math.random() * 100, d: Math.random() * 2.5, t: 3 + Math.random() * 3, c: ["#e0678a", "#b497c4", "#f4b650"][i % 3] })), []);
   return <div className="petalas" aria-hidden="true">{ps.map((p, i) => <i key={i} style={{ left: p.l + "%", animationDelay: p.d + "s", animationDuration: p.t + "s", background: p.c }} />)}</div>;
+}
+function FimDoPasso({ id }) {
+  const p = PASSOS.find((x) => x.id === id), ultimo = !proximoPasso(ler());
+  return (
+    <div className="cartao citacao">
+      {p.c && <p className="prov-h" lang="zh">{[...p.c].join(" ")}</p>}
+      <p>{ultimo ? "Você terminou os Primeiros passos. Agora a trilha continua com palavras e frases, e o Painel completo está aberto." : p.c ? "Estes caracteres voltam amanhã nos seus cartões. Rever no dia seguinte é o que fixa na memória." : "Repita esta revisão quando quiser: as perguntas mudam."}</p>
+    </div>
+  );
 }
 function Resultado({ r, aoFechar, repetir }) {
   useVoltar(true, aoFechar);
@@ -82,8 +108,9 @@ function Resultado({ r, aoFechar, repetir }) {
           </>
         )}
         {novas.length > 0 && <button type="button" className="btn-ghost cheio" onClick={() => adicionar(novas)}>Guardar as palavras nos cartões ({novas.length})</button>}
+        {r.passo && <FimDoPasso id={r.passo} />}
         {r.palavras && !novas.length && <p className="mini">As palavras desta lição já estão nos seus cartões.</p>}
-        <div className="cartao citacao"><p className="prov-h" lang="zh">{p.h}</p><p className="prov-p"><Py p={p.p} /></p><p className="mini">{p.t}</p></div>
+        {!r.passo && <div className="cartao citacao"><p className="prov-h" lang="zh">{p.h}</p><p className="prov-p"><Py p={p.p} /></p><p className="mini">{p.t}</p></div>}
         <button type="button" className="btn" onClick={aoFechar}>Continuar</button>
         {r.falhou && repetir && <button type="button" className="btn-ghost cheio" onClick={repetir}>Tentar o teste de novo</button>}
       </div></div></div>
@@ -91,7 +118,7 @@ function Resultado({ r, aoFechar, repetir }) {
 }
 
 const ABAS = [["painel", "Painel"], ["aulas", "Aulas"], ["leitura", "Leitura"], ["escrever", "Escrever"], ["dicionario", "Dicionário"], ["mais", "Mais"]];
-const TITULOS = { teste: "Unidade concluída!", nivel: "Nível liberado!", treino: "Treino concluído!", livro: "Lição concluída!", gramatica: "Ponto praticado!", licao: "Etapa concluída!" };
+const TITULOS = { passo: "Aula concluída!", teste: "Unidade concluída!", nivel: "Nível liberado!", treino: "Treino concluído!", livro: "Lição concluída!", gramatica: "Ponto praticado!", licao: "Etapa concluída!" };
 
 /* ---------- telas abertas por cima das abas ---------- */
 function Abertos() {
@@ -102,7 +129,7 @@ export default function App() {
   const s = useEstado();
   const [pronto, setPronto] = useState(false);
   const [aba, setAba] = useState("painel");
-  const [subs, setSubs] = useState({ aulas: "trilha", leitura: "historias", dicionario: "buscar" });
+  const [subs, setSubs] = useState({ aulas: ler().iniciante ? "passos" : "trilha", leitura: "historias", dicionario: "buscar" });
   const [licao, setLicao] = useState(""), [ponto, setPonto] = useState("");     // lição do livro e ponto de gramática abertos
   const [pagina, setPagina] = useState(""), [treino, setTreino] = useState("tabela");
   const [estudo, setEstudo] = useState(null);                                   // baralho em estudo ("" = todos)
@@ -128,6 +155,7 @@ export default function App() {
     const palavras = parte === 1 ? un.palavras.slice(0, 5) : parte === 2 ? un.palavras.slice(5) : null;
     comecar({ modo: parte === 4 ? "teste" : "licao", u, parte, palavras, exercicios: montarLicao(u, parte) });
   }
+  const iniciarPasso = (id) => comecar({ modo: "passo", id, exercicios: montarPasso(id, temFigura) });
   const testarNivel = (secao) => comecar({ modo: "nivel", secao, exercicios: montarTesteNivel(secao) });
   const treinar = (palavras) => comecar({ modo: "treino", exercicios: revisaoDePalavras(palavras) });
   /** Exercícios do livro e da gramática. */
@@ -144,6 +172,11 @@ export default function App() {
       if (!falhou) definir({ pulos: { ...ler().pulos, [a.secao]: true } });
     }
     if (a.modo === "teste") { falhou = pct > 0.2; xp = falhou ? 5 : 25 + r.acertos; if (!falhou) concluirLicao(`${a.u}-4`, estrelas); }
+    if (a.modo === "passo") {
+      const p = PASSOS.find((x) => x.id === a.id);
+      concluirLicao(a.id, estrelas, "passos");
+      adicionar([...novosDe(p), ...(p.w || [])], "passos", { vistos: true, nome: "Primeiros passos" });
+    }
     if (a.modo === "licao") concluirLicao(`${a.u}-${a.parte}`, estrelas);
     if (a.modo === "gramatica") concluirLicao(a.id, estrelas, "gramatica");
     if (a.modo === "livro") {
@@ -156,9 +189,9 @@ export default function App() {
       }
     }
     ganharXP(xp);
-    if (["licao", "teste", "livro", "gramatica"].includes(a.modo) && !falhou) cumprir("aula");
+    if (["passo", "licao", "teste", "livro", "gramatica"].includes(a.modo) && !falhou) cumprir("aula");
     const titulo = a.modo === "livro" && a.parte !== "tudo" ? "Exercícios concluídos!" : TITULOS[a.modo];
-    setRes({ ...r, modo: a.modo, titulo, estrelas, xp, falhou, palavras: a.palavras, refazer: a });
+    setRes({ ...r, modo: a.modo, passo: a.modo === "passo" ? a.id : "", titulo, estrelas, xp, falhou, palavras: a.palavras, refazer: a });
   }
   const refazer = (a) => (a.modo === "nivel" ? testarNivel(a.secao) : iniciar(a.u, a.parte));
 
@@ -168,14 +201,14 @@ export default function App() {
     else if (o === "estudo") setEstudo("");
     else if (o === "som") { setTreino("treino"); setPagina("pinyin"); }
     else if (o === "cartoes") irPara("dicionario", "cartoes");
-    else if (o === "trilha" || o === "livro") irPara("aulas", o);
+    else if (["passos", "trilha", "livro"].includes(o)) irPara("aulas", o);
     else if (o === "leitura") irPara("leitura", "historias");
     else irPara(o);
   }
-  const aprendidas = useMemo(() => (pronto ? palavrasAprendidas(s) : []), [pronto, s.feitas, s.sabidas]);
+  const aprendidas = useMemo(() => (pronto ? palavrasAprendidas(s) : []), [pronto, s.feitas, s.sabidas, s.passos]);
 
   if (!pronto) return <div className="carregando" role="status"><b lang="zh">汉</b><span>Abrindo o app…</span></div>;
-  if (!s.boasVindas) return <BoasVindas aoComecar={(meta, nome) => definir({ meta, nome, boasVindas: true })} />;
+  if (!s.boasVindas) return <BoasVindas aoComecar={(x) => definir({ ...x, boasVindas: true })} />;
   const fechar = () => setPagina("");
   return (
     <ComCores>
@@ -196,10 +229,10 @@ export default function App() {
                     <span className="pilula" role="img" aria-label={`${s.xp} XP no total`}><Icone nome="brilho" t={18} />{s.xp}</span>
                   </div>
                 </header>
-                <Painel s={s} abrir={abrir} iniciar={iniciar} />
+                <Painel s={s} abrir={abrir} iniciar={iniciar} iniciarPasso={iniciarPasso} />
               </>
             )}
-            {aba === "aulas" && <Aulas s={s} sub={subs.aulas} trocarSub={(x) => sub("aulas", x)} iniciar={iniciar} testarNivel={testarNivel} abrirLicao={setLicao} abrirPonto={setPonto} />}
+            {aba === "aulas" && <Aulas s={s} sub={subs.aulas} trocarSub={(x) => sub("aulas", x)} iniciar={iniciar} iniciarPasso={iniciarPasso} testarNivel={testarNivel} abrirLicao={setLicao} abrirPonto={setPonto} />}
             {aba === "leitura" && <Leitura sub={subs.leitura} trocarSub={(x) => sub("leitura", x)} abrirLicao={setLicao} />}
             {aba === "escrever" && <Escrever aprendidas={aprendidas} />}
             {aba === "dicionario" && <Dicionario sub={subs.dicionario} trocarSub={(x) => sub("dicionario", x)} estudar={setEstudo} />}

@@ -1,6 +1,7 @@
 // Onde a pessoa está na trilha: etapas, unidades abertas e palavras já estudadas.
 import { UNIDADES, PROVERBIOS } from "./data.js";
 import { MAPA_PALAVRAS } from "./exercicios.js";
+import { sabidosDosPassos } from "./passos.js";
 
 export const PARTES = [{ n: 1, nome: "Palavras 1" }, { n: 2, nome: "Palavras 2" }, { n: 3, nome: "Frases" }, { n: 4, nome: "Teste" }];
 
@@ -11,7 +12,7 @@ export function proverboDoDia() {
 
 /** Palavras já estudadas, sem repetir, na ordem da trilha. */
 export function palavrasAprendidas(s) {
-  const out = new Map();
+  const out = new Map(sabidosDosPassos(s).map((w) => [w.h, w]));
   for (const h of s.sabidas) { const w = MAPA_PALAVRAS.get(h); if (w) out.set(h, w); }
   for (const u of UNIDADES) {
     if (s.feitas[u.id + "-1"]) for (const w of u.palavras.slice(0, 5)) out.set(w.h, w);
