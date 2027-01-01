@@ -5,9 +5,9 @@
 # 1 | 课 | Vida de estudante | Da escola à universidade
 学习=estudar; aprender|上学=ir à escola|上课=ter aula; começar a aula|下课=sair da aula; acabar a aula|小学=escola primária|中学=escola secundária|大学=universidade|读书=ler; estudar|中文=chinês (a língua)|汉字=caractere chinês
 # 1 | 这 | Aqui e ali | Apontar coisas e lugares
-这个=este; isto|那个=aquele; aquilo|这些=estes; estas coisas|那些=aqueles; aquelas coisas|这儿=aqui|那儿=ali; lá|那里=ali; lá|这边=este lado; aqui|那边=aquele lado; lá|外边=lado de fora; fora
+这个=este; isto|那个=aquele; aquilo|这些=estes; estas coisas|那些=aqueles; aquelas coisas|这儿=aqui (coloquial, do norte)|那儿=ali; lá (coloquial, do norte)|那里=ali; lá|这边=este lado; aqui|那边=aquele lado; lá|外边=lado de fora; fora
 # 1 | 哪 | Qual? Onde? Alguns | Perguntas e quantidades soltas
-哪个=qual|哪些=quais|哪儿=onde (fala do norte)|哪里=onde|边=lado; beira|第=(forma números ordinais: 第一 = primeiro)|些=alguns; uns|一些=alguns; um pouco de|有的=alguns; uns|有些=alguns; um tanto
+哪个=qual|哪些=quais|哪儿=onde (fala do norte)|哪里=onde|边=lado; beira|第=(forma números ordinais: 第一 = primeiro)|些=alguns; uns|一些=alguns; um pouco de|有的=alguns (de um grupo)|有些=uns; um tanto
 # 1 | 半 | Quanto? | Metades, milhares e dinheiro
 半=meio; metade|一半=a metade|千=mil|元=yuan (moeda chinesa)|分=minuto; centavo; dividir|一点儿=um pouco; um pouquinho|有点儿=um tanto; meio (algo ruim)|只(zhī)=(classificador de animais e de um item de um par)|太=demais; muito|店=loja
 # 1 | 饭 | Hora de comer | Refeições e pratos

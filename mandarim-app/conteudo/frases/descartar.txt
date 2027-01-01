@@ -1,0 +1,9 @@
+# Frases da fonte com erro ou conteúdo inadequado para o app (id por linha)
+# tradução de origem ruim ou tema pesado para o app
+hsk6-0181
+hsk6-0182
+hsk7-0433
+hsk7-2703
+hsk7-2704
+hsk7-3432
+hsk7-4049

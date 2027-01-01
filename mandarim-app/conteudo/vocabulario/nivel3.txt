@@ -49,7 +49,7 @@
 # 3 | 办 | No trabalho | Reuniões, tarefas, soluções
 办公室=escritório|开会=fazer reunião|会议=reunião; conferência|请假=pedir licença (faltar)|服务=servir; serviço|名单=lista de nomes|发=enviar; distribuir|完成=concluir; completar|办=fazer; resolver; tratar de|办法=jeito; solução
 # 3 | 照 | Aparelhos e fotos | Ligar, carregar, fotografar
-开机=ligar o aparelho|关机=desligar o aparelho|电=eletricidade; bateria|电子书=livro digital|耳机=fone de ouvido|相机=câmera fotográfica|拍照=tirar foto|照相=tirar foto|照片=foto|照=fotografar; iluminar; refletir
+开机=ligar o aparelho|关机=desligar o aparelho|电=eletricidade; bateria|电子书=livro digital|耳机=fone de ouvido|相机=câmera fotográfica|拍照=tirar foto|照相=fotografar|照片=foto|照=fotografar; iluminar; refletir
 # 3 | 信 | Mensagens e notícias | Carta, e-mail, site
 信=carta; acreditar|邮件=e-mail; correspondência|邮箱=caixa de e-mail; caixa de correio|网站=site|新闻=notícia|号码=número (telefone, documento)|收=receber; guardar; recolher|收到=receber|封=(classificador de cartas); lacrar|卡(kǎ)=cartão
 # 3 | 选 | Comprar e escolher | Cartões, tamanho, provar

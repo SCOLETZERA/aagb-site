@@ -1,0 +1,259 @@
+# ## número | título em chinês | título | objetivo | gramática  · @ cena · Nome: fala | tradução · - narração | tradução · * guia de estudo · + palavra = significado · ? compreensão | opções · ~ lacuna | opções | tradução
+## 1 | 你好！ | Olá! | Cumprimentar e dizer o nome | 1.02, 1.04
+@ Chengdu, primeiro dia. Ana acaba de chegar do Brasil e abre a porta do quarto do alojamento.
+林雪: 你好 ！ 你 是 安娜 吗 ？ | Olá! Você é a Ana?
+安娜: 你好 ！ 我 是 安娜 。 你 叫 什么 名字 ？ | Olá! Sou a Ana. Como você se chama?
+林雪: 我 叫 林雪 。 很 高兴 认识 你 ！ | Eu me chamo Lin Xue. Muito prazer!
+安娜: 我 也 很 高兴 ！ | O prazer é meu!
+林雪: 请 进 ， 请 坐 。 | Entre, por favor, sente-se.
+安娜: 谢谢 你 ！ | Obrigada!
+林雪: 不客气 。 | De nada.
+* Em chinês o sobrenome vem antes: em 林雪, 林 (Lín) é o sobrenome e 雪 (Xuě, neve) é o nome.
+* 叫 (jiào) é "chamar-se". Não precisa de 是: 我叫安娜 já está completo.
+* 请 + verbo é o convite educado: 请进 (entre), 请坐 (sente-se), 请喝茶 (tome um chá).
+* Diante de outro terceiro tom, o terceiro tom sobe: 你好 se escreve nǐ hǎo, mas soa como "ní hǎo".
++ 安娜 = Ana (nome)
++ 林雪 = Lin Xue (nome)
+? Quem já estava no quarto? | Lin Xue* / Ana / A professora
+? O que Lin Xue oferece a Ana? | Que entre e se sente* / Um chá / Um livro
+? 安娜 说 什么 ？ (no fim da conversa) | 谢谢你* / 对不起 / 再见
+~ 我 ___ 安娜 。 | 叫* / 很 / 吗 | Eu me chamo Ana.
+~ 很 高兴 ___ 你 ！ | 认识* / 名字 / 什么 | Muito prazer em conhecer você!
+~ 你 是 学生 ___ ？ | 吗* / 谁 / 的 | Você é estudante?
+## 2 | 你是哪国人？ | De onde você é? | Falar de países e línguas | 1.05, 1.17
+@ Na primeira aula, a professora Chen pede que a turma se apresente.
+陈老师: 你们 好 ！ 我 姓 陈 ， 是 你们 的 老师 。 | Olá! Meu sobrenome é Chen, sou a professora de vocês.
+陈老师: 你 是 哪 国 人 ？ | De que país você é?
+安娜: 老师 好 ！ 我 是 巴西人 。 | Olá, professora! Eu sou brasileira.
+王明: 我 是 中国人 ， 我 学习 英文 。 | Eu sou chinês, estudo inglês.
+安娜: 你 是 中国人 ？ 你 也 在 这儿 学习 吗 ？ | Você é chinês? Você também estuda aqui?
+王明: 对 ， 我们 都 是 这个 学校 的 学生 。 | Sim, nós todos somos alunos desta escola.
+陈老师: 很 好 ！ 安娜 ， 你 为什么 学习 中文 ？ | Muito bem! Ana, por que você estuda chinês?
+安娜: 我 喜欢 中国 的 书 和 电影 。 | Eu gosto dos livros e filmes da China.
+* Para a nacionalidade, some 人 (pessoa) ao país: 中国人, 巴西人 (Bāxīrén). Para a língua escrita, 文: 中文, 英文.
+* 哪国人 é "pessoa de que país". Repare que a pergunta mantém a ordem da resposta.
+* 老师 (professor) também é forma de tratamento. Diga o sobrenome antes: 陈老师.
+* 都 resume "todos nós": 我们都是学生. Ele vem sempre antes do verbo.
++ 陈老师 = professora Chen
++ 巴西人 = brasileiro(a)
++ 王明 = Wang Ming (nome)
++ 英文 = língua inglesa
+? De onde Ana é? | Do Brasil* / Da China / Da Inglaterra
+? O que Wang Ming estuda? | Inglês* / Chinês / Português
+? Por que Ana estuda chinês? | Gosta dos livros e filmes chineses* / Por causa do trabalho / Porque a família mandou
+~ 你 是 ___ 国 人 ？ | 哪* / 什么 / 谁 | De que país você é?
+~ 他们 ___ 是 学生 。 | 都* / 和 / 的 | Todos eles são estudantes.
+~ 我 ___ 喜欢 中国 电影 。 | 也* / 吗 / 人 | Eu também gosto de filmes chineses.
+## 3 | 你家有几个人？ | Quantos são na sua família? | Falar da família e usar números | 1.07, 1.09, 1.10
+@ À noite, Lin Xue vê uma foto na mesa de Ana.
+林雪: 这 是 你 的 家人 吗 ？ | Esta é a sua família?
+安娜: 对 ， 这 是 我 爸爸 、 妈妈 和 弟弟 。 | Sim, este é meu pai, minha mãe e meu irmão mais novo.
+林雪: 你 弟弟 今年 几 岁 ？ | Quantos anos tem seu irmão?
+安娜: 他 今年 九 岁 。 你 家 有 几 个 人 ？ | Ele tem nove anos. Quantas pessoas há na sua família?
+林雪: 四 个 人 。 我 有 一 个 哥哥 。 | Quatro. Tenho um irmão mais velho.
+安娜: 你 哥哥 做 什么 工作 ？ | O que seu irmão faz?
+林雪: 他 写 小说 ！ 他 有 很 多 书 。 | Ele escreve romances! Ele tem muitos livros.
+安娜: 真 的 吗 ？ 我 想 看 ！ | Sério? Eu quero ler!
+* Em chinês não existe só "irmão": 哥哥 e 弟弟 são o mais velho e o mais novo; 姐姐 e 妹妹, as irmãs.
+* Para crianças pequenas pergunta-se 几岁？; para adultos, 多大？
+* A idade não leva verbo: 他今年九岁, literalmente "ele este ano nove anos".
+* Entre o número e a pessoa vai o classificador 个: 一个哥哥, 四个人.
++ 小说 = romance; ficção
+? Quem aparece na foto de Ana? | Pai, mãe e irmão mais novo* / Pai, mãe e irmã / Só o irmão
+? Quantas pessoas há na família de Lin Xue? | Quatro* / Três / Cinco
+? O que faz o irmão de Lin Xue? | Escreve romances* / É professor / Trabalha num restaurante
+~ 你 家 有 ___ 个 人 ？ | 几* / 什么 / 多 | Quantas pessoas há na sua família?
+~ 我 有 ___ 哥哥 。 | 一 个* / 一 / 二 个 | Tenho um irmão mais velho.
+~ 我 弟弟 今年 九 ___ 。 | 岁* / 个 / 年 | Meu irmão tem nove anos.
+## 4 | 这是什么？ | O que é isto? | Nomear objetos e dizer de quem são | 1.08, 1.11
+@ Ana arruma o quarto e aponta para as coisas da mesa de Lin Xue.
+安娜: 这 是 什么 ？ | O que é isto?
+林雪: 这 是 我 的 茶 。 | É o meu chá.
+安娜: 那 本 书 是 谁 的 ？ | De quem é aquele livro?
+林雪: 那 是 我 哥哥 的 小说 。 | Aquele é o romance do meu irmão.
+安娜: 书 里 的 汉字 太 多 了 ！ 我 不 认识 。 | Tem caracteres demais no livro! Eu não conheço.
+林雪: 没关系 。 你 看 ， 这 是 “ 人 ” 字 。 | Não tem problema. Olhe, este é o caractere "pessoa".
+安娜: 人 … 我 认识 ！ 这个 字 很 好看 。 | Pessoa… Este eu conheço! Este caractere é bonito.
+林雪: 你 学 得 很 快 ！ | Você aprende rápido!
+* 这 (perto) e 那 (longe) pedem classificador antes do objeto: 那本书. 本 é o classificador de livros.
+* 的 no fim pode ficar sozinho: 是谁的？ = "é de quem?", 是我的 = "é meu".
+* 太…了 é "demais": 太多了 (é muito!), 太好了 (que ótimo!).
+* 人 tem só dois traços e aparece dentro de dezenas de outros caracteres. Comece a escrita por ele.
++ 小说 = romance; ficção
+? De quem é o livro? | Do irmão de Lin Xue* / De Ana / Da professora
+? Que caractere Lin Xue ensina? | 人* / 大 / 我
+? Como Ana reage diante do livro? | Acha que tem caracteres demais* / Lê em voz alta / Devolve sem abrir
+~ 这 本 书 是 ___ 的 ？ | 谁* / 什么 / 哪儿 | De quem é este livro?
+~ 那 是 我 哥哥 ___ 手机 。 | 的* / 是 / 个 | Aquele é o celular do meu irmão.
+~ ___ 好 了 ！ | 太* / 是 / 不 是 | Que ótimo!
+## 5 | 现在几点？ | Que horas são? | Dizer as horas e falar da rotina | 1.13
+@ Segunda-feira, bem cedo. O despertador de Ana não tocou.
+安娜: 林雪 ， 现在 几 点 ？ | Lin Xue, que horas são?
+林雪: 七 点 半 。 | Sete e meia.
+安娜: 我们 几 点 上课 ？ | A que horas é a nossa aula?
+林雪: 八 点 。 你 快 起床 ！ | Às oito. Levante logo!
+安娜: 你 每 天 几 点 起床 ？ | A que horas você acorda todo dia?
+林雪: 我 六 点 起床 ， 早上 学习 一 个 小时 。 | Acordo às seis e estudo uma hora de manhã.
+安娜: 六 点 ！ 那 你 晚上 几 点 睡觉 ？ | Às seis! E a que horas você dorme?
+林雪: 十 点 。 走 吧 ， 我们 去 吃 早饭 ！ | Às dez. Vamos, vamos tomar café da manhã!
+* A hora vem antes do verbo: 我六点起床. Nunca no fim da frase.
+* 点 é a hora cheia e 半, a meia: 七点半 (7h30). Quinze minutos é 一刻: 七点一刻.
+* Cuidado com dois "tempos": 六点 é o momento (às seis); 一个小时 é a duração (uma hora).
+* 吧 no fim faz o convite: 走吧！, "vamos!"
+? Que horas eram quando Ana perguntou? | 7h30* / 6h00 / 8h00
+? A que horas Lin Xue acorda? | Às seis* / Às sete e meia / Às dez
+? O que as duas vão fazer agora? | Tomar café da manhã* / Dormir / Ver um filme
+~ 我 ___ 起床 。 | 六 点* / 六 个 / 点 六 | Eu acordo às seis.
+~ 现在 七 点 ___ 。 | 半* / 个 / 天 | São sete e meia.
+~ 我们 ___ 点 上课 ？ | 几* / 什么 / 多少 | A que horas é a nossa aula?
+## 6 | 我想喝茶 | Eu queria um chá | Pedir comida e perguntar o preço | 1.15
+@ Depois da aula, os três amigos entram num restaurante pequeno perto da escola.
+服务员: 你们 好 ， 想 吃 什么 ？ | Olá, o que vocês gostariam de comer?
+王明: 我 要 一 碗 牛肉面 。 安娜 ， 你 呢 ？ | Quero uma tigela de macarrão com carne. E você, Ana?
+安娜: 我 想 吃 米饭 和 鸡蛋 。 | Eu queria arroz e ovos.
+林雪: 我 要 包子 ， 两 个 。 | Eu quero pãezinhos recheados, dois.
+服务员: 喝 什么 ？ | E para beber?
+安娜: 三 杯 茶 。 一共 多少 钱 ？ | Três chás. Quanto dá tudo?
+服务员: 五十二 块 。 | Cinquenta e dois yuans.
+安娜: 这个 菜 真 好吃 ！ | Este prato é gostoso mesmo!
+* 想 é um pedido suave ("queria"), 要 é direto ("quero"). Os dois são educados num restaurante.
+* Dinheiro: 块 (kuài) é o "yuan" da fala. Nas etiquetas aparece 元 (yuán).
+* Use 两 e não 二 antes de classificador: 两个包子, 两杯茶.
+* 服务员 (fúwùyuán) é como se chama quem atende: diga em voz alta, é normal.
++ 牛肉面 = macarrão com carne de boi
++ 服务员 = atendente; garçom ou garçonete
++ 一共 = no total
++ 碗 = tigela
+? O que Ana pede para comer? | Arroz e ovos* / Macarrão / Pãezinhos
+? Quantos chás eles pedem? | Três* / Dois / Um
+? Quanto dá a conta? | 52 yuans* / 25 yuans / 50 yuans
+~ 我 要 ___ 杯 茶 。 | 两* / 二 / 几 个 | Quero dois chás.
+~ 一共 ___ 钱 ？ | 多少* / 几 个 / 什么 | Quanto é tudo?
+~ 你 ___ 喝 什么 ？ | 想* / 是 / 有 | O que você gostaria de beber?
+## 7 | 图书馆在哪儿？ | Onde fica a biblioteca? | Perguntar onde fica e entender direções | 1.12
+@ Ana quer emprestar o romance do irmão de Lin Xue, mas se perde no campus.
+安娜: 请问 ， 图书馆 在 哪儿 ？ | Com licença, onde fica a biblioteca?
+同学: 图书馆 在 那儿 ， 在 商店 后面 。 | A biblioteca fica ali, atrás da loja.
+安娜: 商店 在 哪儿 ？ | E onde fica a loja?
+同学: 你 看 ， 前面 有 一 个 饭店 。 商店 在 饭店 旁边 。 | Olhe, ali na frente há um restaurante. A loja fica ao lado dele.
+安娜: 图书馆 里 有 小说 吗 ？ | Na biblioteca há romances?
+同学: 有 ， 很 多 ！ 你 可以 在 那儿 看 书 。 | Há, muitos! Você pode ler lá.
+安娜: 谢谢 你 ！ | Obrigada!
+同学: 不客气 ， 再见 ！ | De nada, tchau!
+* 请问 abre qualquer pergunta a um desconhecido: "por favor, posso perguntar…?"
+* Em chinês a posição vem depois do lugar: 商店后面 = "loja + atrás" = atrás da loja.
+* 在 localiza algo conhecido (图书馆在那儿); 有 apresenta algo novo (前面有一个饭店).
+* A ação vem depois do lugar: 在那儿看书, "ler lá".
++ 同学 = colega
+? Onde fica a biblioteca? | Atrás da loja* / Ao lado do restaurante / Dentro da loja
+? O que há ao lado da loja? | Um restaurante* / Uma escola / Um hospital
+? O que Ana procura? | Romances* / Um telefone / A professora
+~ 请问 ， 洗手间 ___ 哪儿 ？ | 在* / 有 / 是 | Por favor, onde fica o banheiro?
+~ 商店 在 饭店 ___ 。 | 旁边* / 那儿 的 / 里 有 | A loja fica ao lado do restaurante.
+~ 学校 里 ___ 一 个 图书馆 。 | 有* / 在 / 是 在 | Na escola há uma biblioteca.
+## 8 | 今天天气怎么样？ | Como está o tempo hoje? | Falar do tempo e da data | 1.03, 1.06
+@ Domingo de manhã. Os amigos planejam um passeio pelo telefone.
+王明: 喂 ， 安娜 ， 今天 天气 怎么样 ？ | Alô, Ana, como está o tempo hoje?
+安娜: 今天 很 好 ， 不 冷 也 不 热 。 | Hoje está ótimo, nem frio nem quente.
+王明: 昨天 下雨 ， 我 没 去 公园 。 我们 今天 去 吧 ！ | Ontem choveu e eu não fui ao parque. Vamos hoje!
+安娜: 好 啊 ！ 今天 几 月 几 号 ？ | Boa! Que dia é hoje?
+王明: 九月 二十 号 ， 星期日 。 | 20 de setembro, domingo.
+安娜: 我 的 朋友 说 ， 明天 有 雨 。 | Minha amiga disse que amanhã tem chuva.
+王明: 没关系 ， 明天 我们 在 学校 学习 。 | Tudo bem, amanhã estudamos na escola.
+* Com tempo e qualidade, nada de 是: 今天很好, 今天很热. E para negar, 不: 不冷.
+* 不A也不B é "nem A nem B": 不冷也不热.
+* A data vai do maior para o menor: 九月二十号，星期日. Os dias da semana são numerados: 星期一 é segunda.
+* 没 nega o que não aconteceu (没去); 不 nega qualidade, hábito e futuro (不冷, 不去).
+? Por que Wang Ming não foi ao parque ontem? | Porque choveu* / Porque fez frio / Porque tinha aula
+? Que dia é hoje na conversa? | Domingo* / Segunda-feira / Sábado
+? O que eles vão fazer amanhã? | Estudar na escola* / Ir ao parque / Ver um filme
+~ 今天 ___ 热 。 | 很* / 是 / 有 | Hoje está quente.
+~ 昨天 我 ___ 去 学校 。 | 没* / 不 有 / 很 | Ontem eu não fui à escola.
+~ 今天 几 月 几 ___ ？ | 号* / 个 / 点 | Que dia é hoje?
+## 9 | 你在做什么？ | O que você está fazendo? | Falar ao telefone e do que acontece agora | 1.12, 1.18
+@ A mãe de Ana liga. No Brasil é de manhã; em Chengdu já é noite.
+妈妈: 喂 ， 安娜 ！ 你 在 做 什么 呢 ？ | Alô, Ana! O que você está fazendo?
+安娜: 妈妈 ！ 我 在 写 汉字 呢 。 | Mamãe! Estou escrevendo caracteres.
+妈妈: 你 吃饭 了 吗 ？ | Você já comeu?
+安娜: 吃 了 。 我 和 林雪 一起 吃 的 。 爸爸 呢 ？ | Já. Comi com a Lin Xue. E o papai?
+妈妈: 他 在 开车 ， 去 工作 。 | Ele está dirigindo, indo para o trabalho.
+安娜: 弟弟 在 家 吗 ？ | Meu irmão está em casa?
+妈妈: 在 ， 他 在 看 电视 。 他 很 想 你 ！ | Está, vendo televisão. Ele está com muita saudade de você!
+安娜: 我 也 想 你们 ！ | Eu também estou com saudade de vocês!
+* 在 + verbo + 呢 é o nosso "estou fazendo": 我在写汉字呢. O 呢 dá um tom leve de conversa.
+* 喂 é o "alô" do telefone. Fora dele, soa como "ei!".
+* 你吃饭了吗？ é, muitas vezes, só um jeito carinhoso de perguntar se está tudo bem.
+* 想 + pessoa é sentir saudade: 我想你.
+? O que Ana está fazendo? | Escrevendo caracteres* / Cozinhando / Vendo televisão
+? Onde está o pai de Ana? | Dirigindo para o trabalho* / Em casa / Na escola
+? O que o irmão sente? | Saudade* / Sono / Fome
+~ 我 ___ 写 汉字 呢 。 | 在* / 是 / 了 | Estou escrevendo caracteres.
+~ 我 很 好 ， 你 ___ ？ | 呢* / 吗 / 的 | Eu estou bem, e você?
+~ 我 很 ___ 你们 。 | 想* / 看 / 叫 | Estou com muita saudade de vocês.
+## 10 | 这件衣服多少钱？ | Quanto custa esta roupa? | Fazer compras | 1.10, 1.14
+@ Esfriou. Ana precisa de um casaco e vai à loja com Lin Xue.
+安娜: 你 看 ， 这 件 衣服 好看 吗 ？ | Olhe, esta roupa é bonita?
+林雪: 很 好看 ！ 你 喜欢 哪个 ？ 这个 还是 那个 ？ | É linda! Qual você prefere? Este ou aquele?
+安娜: 我 喜欢 这个 。 请问 ， 多少 钱 ？ | Gosto deste. Por favor, quanto custa?
+店员: 两百 块 。 | Duzentos yuans.
+安娜: 太 贵 了 ！ 能 不 能 少 一点儿 ？ | É caro demais! Dá para baixar um pouco?
+店员: 一百五 ， 可以 吗 ？ | Cento e cinquenta, pode ser?
+安娜: 好 ， 我 买 了 ！ | Está bem, vou levar!
+林雪: 你 会 买 东西 了 ！ | Você já sabe fazer compras!
+* Roupas usam o classificador 件: 这件衣服. Calças e saias usam 条.
+* 太贵了！ é a frase de abertura da pechincha em feiras e lojinhas. Em shoppings, o preço é fixo.
+* 一百五 é 150: na fala, a última unidade cai (一百五十).
+* 还是 liga opções numa pergunta: 这个还是那个？
++ 店员 = vendedor(a)
++ 一百五 = cento e cinquenta (fala abreviada)
++ 两百 = duzentos
++ 还是 = ou (em perguntas)
+? Quanto custava a roupa no começo? | 200 yuans* / 150 yuans / 100 yuans
+? Quanto Ana pagou? | 150 yuans* / 200 yuans / 50 yuans
+? O que Lin Xue elogia? | Que Ana já sabe fazer compras* / O preço / A cor
+~ 我 买 一 ___ 衣服 。 | 件* / 本 / 杯 | Compro uma roupa.
+~ ___ 贵 了 ！ | 太* / 不 很 / 是 | É caro demais!
+~ 能 ___ 能 少 一点儿 ？ | 不* / 没 / 很 | Dá para baixar um pouco?
+## 11 | 我会说一点儿中文 | Sei falar um pouco de chinês | Dizer o que sabe e o que pode fazer | 1.14
+@ No trem, uma senhora puxa conversa com Ana.
+奶奶: 姑娘 ， 你 会 说 中文 吗 ？ | Moça, você sabe falar chinês?
+安娜: 会 说 一点儿 。 我 是 学生 。 | Sei um pouco. Sou estudante.
+奶奶: 你 说 得 真 好 ！ 你 会 写 汉字 吗 ？ | Você fala muito bem! Sabe escrever caracteres?
+安娜: 会 写 一些 ， 我 每 天 都 写 。 | Sei alguns, escrevo todos os dias.
+奶奶: 真 好 ！ 你 可以 教 我 说 英文 吗 ？ | Que bom! Você pode me ensinar inglês?
+安娜: 可以 ！ 您 想 学 什么 ？ | Posso! O que a senhora quer aprender?
+奶奶: 我 想 说 “ 你好 ” 。 | Quero dizer "olá".
+安娜: 奶奶 ， “ hello ” ！ | Vovó, "hello"!
+* 会 é saber por ter aprendido: falar, escrever, nadar, dirigir. 可以 pede ou dá permissão.
+* 您 é o "senhor/senhora". Repare: é 你 com 心 (coração) embaixo.
+* Chamar uma senhora desconhecida de 奶奶 (vovó) é carinhoso e educado.
+* Para responder "sim", repita o verbo da pergunta: 会吗？ — 会。
++ 姑娘 = moça
+? O que Ana faz todos os dias? | Escreve caracteres* / Anda de trem / Ensina inglês
+? O que a senhora quer aprender? | A dizer "olá" em inglês* / A escrever / A cozinhar
+? Qual tratamento Ana usa com a senhora? | 您* / 你们 / 他
+~ 我 ___ 说 一点儿 中文 。 | 会* / 是 / 有 | Sei falar um pouco de chinês.
+~ 我 ___ 坐 这儿 吗 ？ | 可以* / 会 / 喜欢 | Posso me sentar aqui?
+~ 我 每 天 ___ 写 汉字 。 | 都* / 很 / 吗 | Escrevo caracteres todos os dias.
+## 12 | 昨天你做什么了？ | O que você fez ontem? | Contar o que aconteceu | 1.16, 1.06
+@ Segunda-feira. Wang Ming quer saber por que ninguém atendeu o telefone.
+王明: 昨天 你 做 什么 了 ？ 我 给 你 打 电话 了 。 | O que você fez ontem? Eu te liguei.
+安娜: 对不起 ！ 我 和 林雪 去 看 电影 了 。 | Desculpe! Fui ao cinema com a Lin Xue.
+王明: 电影 好看 吗 ？ | O filme era bom?
+安娜: 很 好看 ！ 但是 他们 说话 太 快 ， 我 没 听 懂 。 | Muito bom! Mas eles falavam rápido demais, não entendi.
+林雪: 安娜 看 了 三 次 手机 ！ | A Ana olhou três vezes o celular!
+安娜: 我 在 看 词典 ！ 我 学 了 十 个 新 词 。 | Eu estava olhando o dicionário! Aprendi dez palavras novas.
+王明: 太 好 了 ！ 下 次 我 也 去 。 | Que ótimo! Da próxima vez eu também vou.
+* Verbo + 了 marca ação concluída com quantidade: 看了三次, 学了十个词.
+* Na negativa, 没 substitui 了: 我没听懂 (e não 没听懂了).
+* 下次 é "a próxima vez"; 上次, "a última vez". Em chinês, o passado fica "em cima" e o futuro, "embaixo".
+* Você terminou o primeiro livro! Releia a lição 1: agora ela vai parecer fácil.
++ 词典 = dicionário
++ 新 = novo
++ 次 = vez
+? Por que Ana não atendeu? | Estava no cinema* / Estava dormindo / Estava sem celular
+? Por que ela olhava o celular? | Para consultar o dicionário* / Para ver as horas / Para jogar
+? Quantas palavras novas ela aprendeu? | Dez* / Três / Doze
+~ 我 学 ___ 十 个 词 。 | 了* / 的 / 吗 | Aprendi dez palavras.
+~ 我 ___ 听 懂 。 | 没* / 不 有 / 是 不 | Não entendi.
+~ 昨天 我 去 看 电影 ___ 。 | 了* / 呢 吗 / 的 是 | Ontem fui ao cinema.

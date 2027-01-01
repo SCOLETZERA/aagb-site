@@ -1,0 +1,9 @@
+# Nomes próprios usados nos textos = pinyin
+安娜 = Ān nà
+林雪 = Lín Xuě
+王明 = Wáng Míng
+小王 = Xiǎo Wáng
+韩国人 = Hán guó rén
+巴西人 = Bā xī rén
+中国人 = Zhōng guó rén
+葡萄牙语 = Pú táo yá yǔ
