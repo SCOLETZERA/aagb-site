@@ -65,12 +65,12 @@ export function Sobre({ aoVoltar }) {
   return (
     <Tela titulo="Sobre e créditos" aoVoltar={aoVoltar}>
       <section className="cartao creditos">
-        <p>Mandarim 2.3. Funciona sem internet, sem anúncios e sem conta: tudo o que você faz fica só neste celular.</p>
+        <p>Mandarim 2.4. Funciona sem internet, sem anúncios e sem conta: tudo o que você faz fica só neste celular.</p>
         <h3>Conteúdo</h3>
         <ul>
           <li><b>Níveis:</b> lista oficial de palavras do HSK 3.0 (programa de 2025), organizada a partir do projeto hsk31 (licença MIT). Os níveis 7 a 9 formam uma lista única.</li>
           <li><b>Livro, histórias, gramática e significados das palavras do HSK:</b> textos originais, escritos para este app com ajuda de inteligência artificial. Não foram revisados por um professor: se algo parecer estranho, confira em outra fonte.</li>
-          <li><b>Dicionário:</b> CC-CEDICT (CC BY-SA 4.0). Mais da metade dos significados em português foi escrita ou revisada um a um, com ajuda de inteligência artificial. Os demais são tradução automática (modelos do Firefox, Wikcionário CC BY-SA 4.0 e OpenWordnet-PT CC BY-SA) e aparecem marcados, com a definição original em inglês.</li>
+          <li><b>Dicionário:</b> CC-CEDICT (CC BY-SA 4.0). Os significados em português foram lidos um a um e escritos ou revisados com ajuda de inteligência artificial, sem revisão de um professor ou falante nativo. Parte dos textos vem de tradução automática (modelos do Firefox), do Wikcionário (CC BY-SA 4.0) e do OpenWordnet-PT (CC BY-SA).</li>
           <li><b>Frases de exemplo:</b> hsk-sentences-audio (CC BY-SA 4.0). Mais de 200 foram reescritas aqui para soar mais naturais. As marcadas como tradução automática podem ter falhas.</li>
           <li><b>Frequência das palavras:</b> langle. <b>Radicais e traços:</b> Unihan, hanzi e cjk-decomp (MIT).</li>
           <li><b>Ordem dos traços:</b> Make Me a Hanzi e hanzi-writer-data (Arphic Public License) e hanzi-writer (MIT).</li>
