@@ -1,170 +1,133 @@
+// Aba Escrever e tela de escrita de uma palavra: ordem dos traços, prática com e sem contorno, significado e pronúncia.
 import { useEffect, useMemo, useRef, useState } from "react";
-import HanziWriter from "hanzi-writer";
-import { MAPA_PALAVRAS, TODAS_PALAVRAS } from "./exercicios.js";
+import { buscar, palavrasCom, resumo, separar, useCaracteres, useDicionario, verbete, verbetes } from "./dicionario.js";
+import { formaDoRadical, radical } from "./radicais.js";
+import { alinhar, ehHanzi } from "./pinyin.js";
+import { abrirEscrita, abrirVerbete } from "./abertos.js";
+import { cumprir, definir, ganharXP, ler } from "./store.js";
 import { falar } from "./tts.js";
-import { ganharXP, definir, vibrar } from "./store.js";
-
-// Dados de traçado: Make Me a Hanzi / hanzi-writer-data (Arphic Public License), carregados sob demanda.
-let tracos = null, carga = null;
-const carregarTracos = () => (carga ||= fetch("hanzi/tracos.json").then((r) => r.json()).then((d) => { tracos = d; return d; }));
-const ehHanzi = (c) => c >= "一" && c <= "鿿";
+import Quadro from "./Quadro.jsx";
+import { LinhaVerbete } from "./Verbete.jsx";
+import { Hz, Icone, Ouvir, Py, Selo, Tela } from "./pecas.jsx";
 
 const REGRAS = [
-  ["1. De cima para baixo", "Escreva primeiro o que está no alto. Ex.: 三 — traço de cima, do meio, de baixo."],
-  ["2. Da esquerda para a direita", "Comece pelo lado esquerdo. Ex.: 川 — esquerdo, central, direito."],
-  ["3. Horizontais antes de verticais", "Quando se cruzam, a horizontal vem primeiro. Ex.: 十 e 土."],
-  ["4. Traço que desce à esquerda antes do que desce à direita", "Quando se cruzam: o 撇 (piě) vem antes do 捺 (nà). Ex.: 人 e 文."],
-  ["5. De fora para dentro", "Faça a moldura primeiro, depois o interior. Ex.: 月 e 同."],
-  ["6. Feche a caixa por último", "Em caracteres fechados, o traço de baixo fecha por último. Ex.: 日 e 国."],
-  ["7. Traço central antes dos laterais", "Quando o centro é simétrico, ele vem antes. Ex.: 小 e 水."],
-  ["8. Pontos por último", "Pontos pequenos costumam ser os últimos. Ex.: 玉 e 求."],
+  ["De cima para baixo", "三: o traço do alto, o do meio, o de baixo."],
+  ["Da esquerda para a direita", "川: esquerdo, central, direito."],
+  ["Horizontal antes da vertical", "Quando se cruzam, como em 十 e 土."],
+  ["丿 antes de 乀", "O traço que desce à esquerda vem antes do que desce à direita: 人 e 文."],
+  ["De fora para dentro", "Primeiro a moldura, depois o interior: 月 e 同."],
+  ["Feche a caixa por último", "O traço de baixo fecha 日 e 国 no fim."],
+  ["O centro antes dos lados", "Quando o meio é o eixo, ele vem primeiro: 小 e 水."],
+  ["Pontos por último", "Os pontinhos do alto à direita e de dentro fecham o caractere: 玉 e 求."],
 ];
 const TIPOS = [
-  ["一", "héng", "horizontal, da esquerda para a direita"], ["丨", "shù", "vertical, de cima para baixo"], ["丿", "piě", "diagonal que desce para a esquerda"],
-  ["乀", "nà", "diagonal que desce para a direita"], ["丶", "diǎn", "ponto curto"], ["𠄌", "tí", "subida curta, da esquerda baixa para a direita alta"],
-  ["乚", "gōu", "gancho no fim do traço"], ["𠃍", "zhé", "dobra: o traço muda de direção"],
+  ["一", "héng", "horizontal, da esquerda para a direita"], ["丨", "shù", "vertical, de cima para baixo"], ["丿", "piě", "desce para a esquerda"],
+  ["㇏", "nà", "desce para a direita e engrossa no fim"], ["丶", "diǎn", "ponto curto"], ["㇀", "tí", "sobe curto, da esquerda para a direita"],
+  ["亅", "gōu", "gancho no fim do traço"], ["𠃍", "zhé", "dobra: o traço muda de direção"],
 ];
+const treinados = new Set();
 
-function infoDaPalavra(h) {
-  const w = MAPA_PALAVRAS.get(h);
-  if (w) return w;
-  const cont = TODAS_PALAVRAS.find((x) => x.h.includes(h));
-  return cont ? { h, p: "", t: "", e: "", parte: cont } : { h, p: "", t: "", e: "" };
-}
-const silabas = (w) => { const s = (w.p || "").split(" ").filter(Boolean); return s.length === [...w.h].length ? s : null; };
+export function Escrita({ h, p = "" }) {
+  const pronto = useDicionario(), m = useCaracteres();
+  const chars = useMemo(() => [...h].filter(ehHanzi), [h]);
+  const [i, setI] = useState(0);
+  const [modo, setModo] = useState("ver"), [versao, setVersao] = useState(0);
+  const [passo, setPasso] = useState(0), [total, setTotal] = useState(0);
+  const [msg, setMsg] = useState("");
+  const quadro = useRef(null);
+  const v = pronto ? verbete(h, p) : null;
+  const silabas = useMemo(() => { const a = alinhar(chars.join(""), (v?.p || p).replace(/[^\p{L}\s']/gu, "")); return a ? a.map((x) => x[1]) : null; }, [chars, v, p]);
+  const c = chars[Math.min(i, chars.length - 1)];
+  const sil = silabas?.[Math.min(i, chars.length - 1)] || "";
+  const vc = pronto && c ? verbete(c, sil) : null;
+  const d = m?.get(c);
+  const outras = useMemo(() => (pronto && c ? palavrasCom(c, 9).filter((x) => x.h !== h).slice(0, 6) : []), [pronto, c, h]);
 
-export default function Escrever({ aprendidas }) {
-  const [palavra, setPalavra] = useState(() => (aprendidas[0] ? aprendidas[0].h : "你好"));
-  const [i, setI] = useState(0);                 // índice do caractere dentro da palavra
-  const [busca, setBusca] = useState("");
-  const [msg, setMsg] = useState("Escolha um modo abaixo e toque no quadro.");
-  const [modo, setModo] = useState("ver");       // ver | passo | guia | desafio
-  const [passo, setPasso] = useState(0);
-  const [total, setTotal] = useState(0);
-  const [pronto, setPronto] = useState(false);
-  const alvo = useRef(null), escritor = useRef(null), feitos = useRef(new Set());
-  const chars = useMemo(() => [...palavra].filter(ehHanzi), [palavra]);
-  const c = chars[Math.min(i, chars.length - 1)] || "你";
-  const info = infoDaPalavra(palavra), infoC = infoDaPalavra(c);
-  const sil = silabas(info);
-  const resultados = useMemo(() => {
-    const q = busca.trim().toLowerCase(); if (!q) return [];
-    return TODAS_PALAVRAS.filter((w) => w.h.includes(q) || w.p.toLowerCase().includes(q) || (w.t || "").toLowerCase().includes(q)).slice(0, 24);
-  }, [busca]);
-  const comEsteChar = useMemo(() => TODAS_PALAVRAS.filter((w) => w.h.includes(c) && w.h !== palavra).slice(0, 8), [c, palavra]);
+  useEffect(() => { setI(0); }, [h]);
+  useEffect(() => { setModo("ver"); setPasso(0); setMsg("Veja a ordem dos traços e depois desenhe com o dedo."); }, [c, h]);
+  if (!c) return <p className="mini">Esta palavra não tem caracteres chineses para escrever.</p>;
 
-  useEffect(() => { carregarTracos().then(() => setPronto(true)); }, []);
-
-  // (re)cria o escritor quando o caractere muda
-  useEffect(() => {
-    if (!pronto || !alvo.current) return;
-    alvo.current.innerHTML = "";
-    const L = Math.min(320, alvo.current.clientWidth || 300);
-    const w = HanziWriter.create(alvo.current, c, {
-      width: L, height: L, padding: 14, showCharacter: false, showOutline: true,
-      strokeAnimationSpeed: 1.1, delayBetweenStrokes: 250, drawingWidth: 14, leniency: 1.25, showHintAfterMisses: 2, highlightOnComplete: true,
-      strokeColor: "#5b3b5e", outlineColor: "#d3bcc8", highlightColor: "#e0678a", drawingColor: "#7d617f", radStrokeColor: "#e0678a",
-      charDataLoader: (ch, ok, erro) => (tracos && tracos[ch] ? ok({ strokes: tracos[ch].s, medians: tracos[ch].m }) : erro()),
-      onLoadCharDataError: () => setMsg("Não tenho os traços deste caractere."),
-    });
-    escritor.current = w; setPasso(0); setModo("ver");
-    w.getCharacterData?.().then?.((d) => setTotal(d.strokes.length)).catch?.(() => {});
-    if (tracos[c]) setTotal(tracos[c].s.length);
-    w.showCharacter(); setMsg("Veja o caractere. Toque em “Animação” para ver a ordem dos traços.");
-    return () => { try { w.cancelQuiz(); } catch { /* ok */ } };
-  }, [pronto, c]);
-
-  const W = () => escritor.current;
-  function animacao() { const w = W(); if (!w) return; w.cancelQuiz(); setModo("ver"); w.hideCharacter(); w.animateCharacter({ onComplete: () => setMsg("Pronto! Repita quantas vezes quiser.") }); setMsg(`Observe a ordem dos ${total} traços…`); }
-  function proximoTraco() {
-    const w = W(); if (!w) return; w.cancelQuiz(); setModo("passo");
-    const n = modo === "passo" ? passo : 0;
-    if (n === 0) { w.hideCharacter(); }
-    if (n >= total) { setPasso(0); w.hideCharacter(); setMsg("De novo desde o início."); return; }
-    w.animateStroke(n, { onComplete: () => {} }); setPasso(n + 1); setMsg(`Traço ${n + 1} de ${total}`);
+  const depois = (f) => { setModo("ver"); setTimeout(f, 40); };
+  const animar = () => { setPasso(0); setMsg(`Observe a ordem dos ${total} traços.`); depois(async () => { if (await quadro.current?.animar()) setMsg("Agora é a sua vez: toque em Praticar."); }); };
+  const passar = () => { const n = passo >= total ? 0 : passo; setPasso(n + 1); setMsg(`Traço ${n + 1} de ${total}.`); depois(() => quadro.current?.traco(n)); };
+  const praticar = (mo) => { setPasso(0); setModo(mo); setVersao(versao + 1); };
+  function completar(erros) {
+    const k = c + modo;
+    if (!treinados.has(k)) { treinados.add(k); ganharXP(erros ? 2 : 4); }
+    definir({ escritos: (ler().escritos || 0) + 1 }); cumprir("escrita");
+    if (i + 1 < chars.length) setTimeout(() => setI(i + 1), 1100);
   }
-  function praticar(guia) {
-    const w = W(); if (!w) return; w.cancelQuiz(); setModo(guia ? "guia" : "desafio");
-    w.hideCharacter(); guia ? w.showOutline() : w.hideOutline(); setMsg(guia ? "Desenhe cada traço com o dedo, seguindo o contorno." : "Desafio: escreva de memória, sem guia!");
-    w.quiz({
-      showOutline: guia,
-      onCorrectStroke: (d) => { vibrar(10); setMsg(`✔ Traço ${d.strokeNum + 1} de ${total}`); },
-      onMistake: (d) => { vibrar(40); setMsg(`Quase! Tente o traço ${d.strokeNum + 1} de novo${d.mistakesOnStroke >= 2 ? " (veja a dica)" : ""}.`); },
-      onComplete: (r) => {
-        const ok = r.totalMistakes === 0; setMsg(ok ? "🌟 Perfeito! Sem erros." : `Muito bem! ${r.totalMistakes} erro(s).`);
-        if (!feitos.current.has(c + modo)) { feitos.current.add(c + modo); ganharXP(ok ? 4 : 2); }
-        definir({ escritos: (JSON.parse(localStorage.getItem("mandarim_v2") || "{}").escritos || 0) + 1 });
-      },
-    });
-  }
-  function limpar() { const w = W(); if (!w) return; w.cancelQuiz(); w.showCharacter(); w.showOutline(); setModo("ver"); setPasso(0); setMsg("Quadro limpo."); }
-  function escolher(h) { const p = [...h].filter(ehHanzi).join(""); if (!p) return; setPalavra(p); setI(0); setBusca(""); }
-
   return (
-    <div>
-      <h2 className="titulo-pg">Escrever 写字</h2>
-      <input className="input" type="search" aria-label="Buscar ou digitar um caractere" placeholder="Digite um caractere, pinyin ou português" value={busca}
-        onChange={(e) => setBusca(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter" && [...busca].some(ehHanzi)) escolher(busca); }} />
-      {busca && (
-        <div className="resultados">
-          {[...busca].some(ehHanzi) && <button className="chip on" onClick={() => escolher(busca)}>Escrever “{[...busca].filter(ehHanzi).join("")}”</button>}
-          {resultados.map((w) => <button key={w.h} className="chip" onClick={() => escolher(w.h)}><span lang="zh">{w.h}</span> {w.t.split(";")[0]}</button>)}
-        </div>
-      )}
-      {!busca && aprendidas.length > 0 && (
-        <div className="rolagem" aria-label="Palavras que você aprendeu">
-          {aprendidas.slice(-30).reverse().map((w) => <button key={w.h} className={"chip" + (w.h === palavra ? " on" : "")} onClick={() => escolher(w.h)}><span lang="zh">{w.h}</span></button>)}
-        </div>
-      )}
-
+    <>
       <section className="cartao quadro-cartao">
         <div className="cab-char">
           <div className="chars-sel" role="tablist" aria-label="Caracteres da palavra">
-            {chars.map((ch, k) => <button key={k} role="tab" aria-selected={k === i} className={"char-tab" + (k === i ? " on" : "")} onClick={() => setI(k)} lang="zh">{ch}{sil && <small>{sil[k]}</small>}</button>)}
+            {chars.map((ch, k) => <button type="button" key={k} role="tab" aria-selected={k === i} className={"char-tab" + (k === i ? " on" : "")} onClick={() => setI(k)}><Hz h={ch} p={silabas?.[k] || ""} />{silabas?.[k] && <small>{silabas[k]}</small>}</button>)}
           </div>
-          <button className="btn-som" onClick={() => falar(palavra)}>🔊 Ouvir</button>
+          <Ouvir texto={h} pinyin={p || v?.p} />
         </div>
-        <div className="quadro" role="img" aria-label={`Quadro para escrever ${c}`}>
-          <div className="grade-guia" aria-hidden="true" />
-          <div ref={alvo} className="alvo" />
-          {!pronto && <div className="carregando-q">Carregando traços…</div>}
-        </div>
+        <Quadro ref={quadro} key={c} c={c} modo={modo} versao={versao} aoAvisar={setMsg} aoCompletar={completar} aoCarregar={setTotal} />
         <p className="msg-q" role="status" aria-live="polite">{msg}</p>
         <div className="botoes-q">
-          <button className={"btn-q" + (modo === "ver" ? " on" : "")} onClick={animacao}>▶ Animação</button>
-          <button className={"btn-q" + (modo === "passo" ? " on" : "")} onClick={proximoTraco}>⏭ Traço a traço{modo === "passo" && passo ? ` (${passo}/${total})` : ""}</button>
-          <button className={"btn-q" + (modo === "guia" ? " on" : "")} onClick={() => praticar(true)}>✍ Praticar</button>
-          <button className={"btn-q" + (modo === "desafio" ? " on" : "")} onClick={() => praticar(false)}>🎯 Desafio</button>
-          <button className="btn-q" onClick={limpar}>↺ Limpar</button>
+          <button type="button" className="btn-c" disabled={!total} onClick={animar}><Icone nome="tocar" t={18} /><span>Animação</span></button>
+          <button type="button" className="btn-c" disabled={!total} onClick={passar}><Icone nome="ir" t={18} /><span>Traço a traço</span></button>
+          <button type="button" className={"btn-c" + (modo === "guia" ? " on" : "")} disabled={!total} onClick={() => praticar("guia")}><Icone nome="escrever" t={18} /><span>Praticar</span></button>
+          <button type="button" className={"btn-c" + (modo === "memoria" ? " on" : "")} disabled={!total} onClick={() => praticar("memoria")}><Icone nome="brilho" t={18} /><span>De memória</span></button>
         </div>
       </section>
-
       <section className="cartao info-char">
-        <div className="info-topo"><span className="hanzi-gg" lang="zh">{c}</span>
-          <div><div className="pinyin">{(sil ? sil[Math.min(i, sil.length - 1)] : "") || infoC.p || info.p}</div><b>{infoC.t || info.t || (infoC.parte ? `usado em ${infoC.parte.h}: ${infoC.parte.t}` : "—")}</b>
-            <div className="mini">{total} traços{infoC.n ? ` · HSK ${infoC.n >= 7 ? "7–9" : infoC.n}` : ""}</div></div></div>
-        {[...palavra].length > 1 && <div className="palavra-completa"><span lang="zh" className="hz">{palavra}</span><span className="pinyin">{info.p}</span><span>{info.t}</span></div>}
-        {info.e && <p className="mini">EN: {info.e}</p>}
+        <div className="info-topo">
+          <Hz h={c} p={sil || vc?.p} className="info-hz" />
+          <div>
+            <p><Py p={sil || vc?.p || ""} /> <Ouvir texto={c} pinyin={sil || vc?.p} /></p>
+            <p><b>{vc ? resumo(vc) : ""}</b></p>
+            {d && <p className="mini">{d.total} {d.total === 1 ? "traço" : "traços"} · radical <b lang="zh">{formaDoRadical(d.r)}</b> ({radical(d.r).nome})</p>}
+          </div>
+        </div>
+        {chars.length > 1 && v && <button type="button" className="palavra-completa" onClick={() => abrirVerbete(v.h, v.p)}><Hz h={v.h} p={v.p} className="linha-hz" /><Py p={v.p} /><Selo n={v.n} /><span>{resumo(v)}</span></button>}
       </section>
+      {outras.length > 0 && <section className="bloco"><h3>Palavras com <span lang="zh">{c}</span></h3><div className="lista">{outras.map((x) => <LinhaVerbete key={x.i} v={x} aoAbrir={abrirEscrita} />)}</div></section>}
+    </>
+  );
+}
 
-      {comEsteChar.length > 0 && (
-        <section className="cartao"><h3>Palavras com {c}</h3>
-          <div className="lista-cc">{comEsteChar.map((w) => <button key={w.h} className="linha-palavra" onClick={() => escolher(w.h)}><b className="hz" lang="zh">{w.h}</b><span className="pinyin">{w.p}</span><span className="sig">{w.t.split(";")[0]}</span></button>)}</div></section>
+export function TelaEscrita({ h, p, aoVoltar }) {
+  return <Tela titulo="Escrever" aoVoltar={aoVoltar}><Escrita h={h} p={p} /></Tela>;
+}
+
+export default function Escrever({ aprendidas }) {
+  const [alvo, setAlvo] = useState(() => { const w = aprendidas[aprendidas.length - 1]; return w ? { h: w.h, p: w.p } : { h: "你好", p: "nǐ hǎo" }; });
+  const [campo, setCampo] = useState(""), [q, setQ] = useState("");
+  const pronto = useDicionario();
+  useEffect(() => { const t = setTimeout(() => setQ(campo), 220); return () => clearTimeout(t); }, [campo]);
+  const achados = useMemo(() => (pronto && q.trim() ? buscar(q).flatMap((g) => g.itens.slice(0, 8)).filter((v, i, l) => l.findIndex((x) => x.h === v.h) === i).slice(0, 14) : []), [pronto, q]);
+  const escolher = (h, p = "") => { setAlvo({ h, p }); setCampo(""); setQ(""); falar(h, { pinyin: p }); window.scrollTo(0, 0); };
+  const digitado = [...campo].filter(ehHanzi).join("");
+  return (
+    <div>
+      <h1 className="titulo-pg">Escrever</h1>
+      <div className="busca">
+        <span aria-hidden="true"><Icone nome="dicionario" t={20} /></span>
+        <input type="search" autoCapitalize="off" autoCorrect="off" autoComplete="off" spellCheck="false" aria-label="Escolher o que escrever" placeholder="O que você quer escrever?" value={campo} onChange={(e) => setCampo(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter" && digitado) escolher(digitado); }} />
+        {campo && <button type="button" className="btn-i" aria-label="Limpar" onClick={() => setCampo("")}><Icone nome="fechar" t={20} /></button>}
+      </div>
+      {campo.trim() ? (
+        <div className="lista">
+          {digitado.length > 1 && pronto && !verbetes(digitado).length && <button type="button" className="linha" onClick={() => escolher(digitado, separar(digitado).map((x) => verbete(x)?.p || "").join(" "))}><span className="linha-abre"><span className="linha-hz" lang="zh">{digitado}</span><span className="linha-pt">Escrever exatamente isto</span></span></button>}
+          {achados.map((v) => <LinhaVerbete key={v.i} v={v} aoAbrir={escolher} />)}
+        </div>
+      ) : (
+        <>
+          {aprendidas.length > 0 && <div className="rolagem" aria-label="Palavras que você aprendeu">{aprendidas.slice(-30).reverse().map((w) => <button type="button" key={w.h} className={"chip" + (w.h === alvo.h ? " on" : "")} onClick={() => escolher(w.h, w.p)}><span lang="zh">{w.h}</span></button>)}</div>}
+          <Escrita h={alvo.h} p={alvo.p} />
+          <section className="cartao">
+            <h3>Regras da ordem dos traços</h3>
+            <ol className="regras">{REGRAS.map(([t, x]) => <li key={t}><b>{t}</b><br />{x}</li>)}</ol>
+            <details><summary>Os 8 traços básicos</summary>
+              <ul className="tipos">{TIPOS.map(([g, n, x]) => <li key={n}><span lang="zh">{g}</span><div><b>{n}</b><br />{x}</div></li>)}</ul></details>
+          </section>
+        </>
       )}
-
-      <section className="cartao">
-        <h3>Como escrever — tutorial</h3>
-        <ol className="passos">
-          <li><b>Observe.</b> Toque em <i>Animação</i> e veja a ordem e a direção de cada traço.</li>
-          <li><b>Siga.</b> Use <i>Traço a traço</i> para ver um traço por vez, no seu ritmo.</li>
-          <li><b>Pratique com guia.</b> Em <i>Praticar</i>, desenhe sobre o contorno. Se errar duas vezes, o app mostra a dica.</li>
-          <li><b>Escreva de memória.</b> Em <i>Desafio</i> não há contorno: só você e o quadro. Cada caractere concluído rende XP.</li>
-        </ol>
-        <details><summary>Regras da ordem dos traços</summary>
-          <ul className="regras">{REGRAS.map(([t, d]) => <li key={t}><b>{t}</b><br />{d}</li>)}</ul></details>
-        <details><summary>Os 8 traços básicos</summary>
-          <ul className="regras">{TIPOS.map(([g, p, d]) => <li key={p}><span className="hz" lang="zh">{g}</span> <b>{p}</b> — {d}</li>)}</ul></details>
-      </section>
     </div>
   );
 }

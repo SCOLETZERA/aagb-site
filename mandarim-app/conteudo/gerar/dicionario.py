@@ -225,9 +225,12 @@ def verbetes(fontes):
     hsk = {l.split("\t")[1] for l in Path(CONTEUDO, "hsk-oficial.tsv").read_text(encoding="utf8").splitlines() if l and l[0] != "#"}
     guia = set(re.findall(r"^([\u3400-\u9fff])\t", (fontes / "hanzi/x/lib/data/tongyong-guifan-2013.txt").read_text(encoding="utf8"), re.M))
     extras = {l.split("=")[0].split("(")[0].strip() for l in Path(CONTEUDO, "vocabulario/extras.txt").read_text(encoding="utf8").replace("|", "\n").splitlines() if "=" in l}
-    out = {}
+    out, peso = {}, defaultdict(float)
     for t, s, p, en in ler_fontes(fontes):
         r = freq.get(s, 10 ** 6)
+        if s in freq and len(p.split()) == len(s) > 1:       # quanto cada leitura de um caractere aparece nas palavras
+            for c, x in zip(s, p.lower().replace("u:", "ü").split()):
+                peso[c, x] += 1 / (r + 30)
         fixa = s in hsk or s in extras or (len(s) == 1 and s in guia)
         if not fixa and (r >= LIMITE or (p[0].isupper() and r > 30000)):
             continue
@@ -240,8 +243,9 @@ def verbetes(fontes):
         if t != s and t not in v["t"]:
             v["t"].append(t)
         alvo += [g for g in en if g not in alvo]
-    for v in out.values():
+    for k, v in out.items():
         v["en"] += v.pop("nome")
+        v["peso"] = peso[k]
     return out
 
 
@@ -344,6 +348,7 @@ def montar():
             if not cands:
                 sem_par.append(h)
         v["mao"] = m
+        v["app"] = True
         v["pin"] = m["p"]
     junto = lambda v: re.sub(r"[ '’]", "", v["pin"]).lower()
     faltando = []
@@ -394,11 +399,12 @@ def montar():
                 tam += len(g)
             num_tons = "".join(str(tom(x)) for x in v["pin"].split())
             campos = [h, "/".join(v["t"]), v["pin"], letras(v["pin"]) + num_tons, n, c, marca + tirar_cl(pt), tirar_cl("; ".join(en_txt)), ",".join(x for x in cl if x != h)]
-            linhas.append((v["r"], 0 if "mao" in v else 1, 0 if v["pin"][:1].islower() else 1, "\t".join(campos).rstrip("\t")))
+            # leituras da mesma palavra: primeiro a que o app ensina, depois a mais usada
+            linhas.append((v["r"], h, int(n or 9), 0 if v.get("app") else 1, 0 if v["pin"][:1].islower() else 1, -v.get("peso", 0), "\t".join(campos).rstrip("\t")))
             usados.append(h)
             total += 1
     linhas.sort()
-    gravar("dic.txt", "\n" + "\n".join(l[3] for l in linhas) + "\n")
+    gravar("dic.txt", "\n" + "\n".join(l[-1] for l in linhas) + "\n")
     if len(sys.argv) > 4:
         Path(sys.argv[4]).write_text("\n".join("\t".join(map(str, d)) for d in sorted(duvidas)), encoding="utf8")
     print(total, "verbetes |", auto, "com tradução automática |", fracos, "só em inglês |", vazios, "sem significado |", len(sem_par), "do app fora do CC-CEDICT:", " ".join(sem_par[:60]))

@@ -31,6 +31,11 @@ export async function conferirVoz(recarregar = false) {
 const primeiraConferencia = conferirVoz();
 if (noAndroid) VozAndroid.addListener("mudou", () => conferirVoz());
 
+// Enquanto lê, o Android avisa em que palavra está (só para quem pediu, pela chave).
+const avisosDePalavra = new Map();
+let ultimaChave = 0;
+if (noAndroid) VozAndroid.addListener("palavra", ({ chave, inicio, fim }) => avisosDePalavra.get(chave)?.(inicio, fim));
+
 export function useVoz() {
   const [v, setV] = useState(estadoVoz);
   useEffect(() => { ouvintes.add(setV); setV(estadoVoz); return () => { ouvintes.delete(setV); }; }, []);
@@ -74,10 +79,10 @@ function trechos(texto) {
   return lista;
 }
 
-async function dizerGravada(texto, lento, valendo) {
+async function dizerGravada(texto, velocidade, valendo) {
   await carga;
   const partes = trechos(texto);
-  for (const arq of partes) if (!valendo() || !(await tocarArquivo(arq, lento ? 0.65 : 1))) return false;
+  for (const arq of partes) if (!valendo() || !(await tocarArquivo(arq, velocidade))) return false;
   return partes.length > 0 && valendo();
 }
 
@@ -86,25 +91,29 @@ async function dizerGravada(texto, lento, valendo) {
 let turno = 0;
 const esperar = (ms) => new Promise((r) => setTimeout(r, ms));
 
-async function dizer(texto, { lento = false, pinyin = "" }, valendo) {
+async function dizer(texto, { lento = false, pinyin = "", ritmo = 1, aoPalavra = null }, valendo) {
   // Caractere solto com mais de uma leitura (还 hái/huán): fala outro caractere com o mesmo som.
   const dito = (pinyin && HOMOFONOS[`${texto} ${pinyin.toLowerCase()}`]) || texto;
   await Promise.race([primeiraConferencia, esperar(1500)]);
   if (!valendo()) return false;
   if (usaAndroid()) {
     const p = ler().prefs;
+    const chave = aoPalavra ? `p${++ultimaChave}` : "";
+    if (chave) avisosDePalavra.set(chave, aoPalavra);
     try {
-      const r = await VozAndroid.falar({ texto: dito, velocidade: p.velocidade * (lento ? 0.6 : 1), tom: p.tom, voz: p.vozId });
+      const velocidade = Math.max(0.3, Math.min(2, p.velocidade * (lento ? 0.6 : 1) * ritmo));
+      const r = await VozAndroid.falar({ texto: dito, velocidade, tom: p.tom, voz: p.vozId, chave });
       return r.ateOFim && valendo();
     } catch {
       if (!valendo()) return false;
       semRespostaAte = Date.now() + 60000;
-    }
+    } finally { avisosDePalavra.delete(chave); }
   }
-  return dizerGravada(dito, lento, valendo);
+  await carga;
+  return dizerGravada(manifesto[dito] ? dito : texto, (lento ? 0.65 : 1) * ritmo, valendo);
 }
 
-/** Fala um texto. opcoes: { lento, pinyin }. Devolve true se falou até o fim. */
+/** Fala um texto. opcoes: { lento, pinyin, ritmo, aoPalavra(inicio, fim) }. Devolve true se falou até o fim. */
 export async function falar(texto, opcoes = {}) {
   const meu = ++turno, valendo = () => meu === turno;
   pausarGravacao();
@@ -114,15 +123,17 @@ export async function falar(texto, opcoes = {}) {
   return ok;
 }
 
-/** Lê vários textos em sequência. aoMudar(i) avisa qual está sendo lido e aoMudar(-1), que acabou. */
-export async function falarLista(textos, { de = 0, lento = false, pausa = 300, aoMudar = () => {} } = {}) {
+/** Lê vários textos em sequência. aoMudar(i) avisa qual está sendo lido e aoMudar(-1), que acabou.
+    textos: ["文字"] ou [{ texto, pinyin }]; aoPalavra(i, inicio, fim): onde a voz está dentro do texto i. */
+export async function falarLista(textos, { de = 0, lento = false, ritmo = 1, pausa = 300, aoMudar = () => {}, aoPalavra = null } = {}) {
   const meu = ++turno, valendo = () => meu === turno;
   pausarGravacao();
   duck(true);
   let ok = true;
   for (let i = de; i < textos.length && ok; i++) {
     aoMudar(i);
-    ok = await dizer(textos[i], { lento }, valendo);
+    const { texto, pinyin } = typeof textos[i] === "string" ? { texto: textos[i] } : textos[i];
+    ok = await dizer(texto, { lento, ritmo, pinyin, aoPalavra: aoPalavra && ((a, b) => aoPalavra(i, a, b)) }, valendo);
     if (ok) await esperar(pausa);
     ok = ok && valendo();
   }

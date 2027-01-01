@@ -50,12 +50,12 @@ export function tons(h, p) {
   return a ? a.map(([c, , s]) => (ehHanzi(c) ? tomDe(s) : -1)) : [...h].map(() => -1);
 }
 
-/** Aceita pinyin com acento, com número ou sem tom. Devolve { letras: "bangmang", tons: "12" | "" }. */
+/** Aceita pinyin com acento, com número ou sem tom. Devolve { letras: "bangmang", tons: "12" | "", trema }. */
 export function lerPinyin(texto) {
   const t = texto.trim().toLowerCase();
-  if (!t || /[^a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü1-5\s'’·-]/.test(t)) return null;
+  if (!t || /[^a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü0-5\s'’·-]/.test(t)) return null;
   let tonsLidos = "";
-  if (/\d/.test(t)) tonsLidos = t.replace(/[^1-5]/g, "").replace(/5/g, "0");
+  if (/\d/.test(t)) tonsLidos = t.replace(/[^0-5]/g, "").replace(/5/g, "0");
   else if (tomDe(t)) tonsLidos = t.split(/[\s'’·-]+/).filter(Boolean).map((s) => tomDe(s)).join("");
-  return { letras: soLetras(t), tons: tonsLidos };
+  return { letras: soLetras(t), tons: tonsLidos, trema: /[üvǖǘǚǜ]/.test(t) };
 }
