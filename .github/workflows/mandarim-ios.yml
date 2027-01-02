@@ -1,0 +1,67 @@
+# Compila o Mandarim para iPhone num Mac do GitHub e testa num iPhone simulado.
+# O .ipa sai sem assinatura da Apple: quem instala assina com o próprio Apple ID (veja mandarim-app/INSTALAR-IPHONE.md).
+name: Build Mandarim iOS
+on:
+  workflow_dispatch:
+  push:
+    paths: ["mandarim-app/frontend/**", ".github/workflows/mandarim-ios.yml"]
+permissions:
+  contents: read
+concurrency:
+  group: mandarim-ios-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  ios:
+    strategy:
+      fail-fast: false
+      matrix:
+        tarefa: [ipa, teste]
+    name: ${{ matrix.tarefa }}
+    runs-on: macos-15
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: mandarim-app/frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: npm ci
+      - run: npm run build
+      - run: npx cap copy ios
+      - run: pod install
+        working-directory: mandarim-app/frontend/ios/App
+      - name: Gerar o .ipa
+        if: matrix.tarefa == 'ipa'
+        working-directory: mandarim-app/frontend/ios/App
+        run: |
+          set -o pipefail
+          xcodebuild -version
+          xcodebuild -workspace App.xcworkspace -scheme App -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath build CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build | grep -E "error|warning: .*(VozPlugin|App/App)|BUILD" 
+          mkdir -p saida/Payload
+          cp -R build/Build/Products/Release-iphoneos/App.app saida/Payload/
+          cd saida && zip -qry Mandarim.ipa Payload && ls -l Mandarim.ipa
+      - uses: actions/upload-artifact@v4
+        if: matrix.tarefa == 'ipa'
+        with:
+          name: mandarim-iphone
+          path: mandarim-app/frontend/ios/App/saida/Mandarim.ipa
+          compression-level: 0
+      - name: Testar no iPhone simulado
+        if: matrix.tarefa == 'teste'
+        working-directory: mandarim-app/frontend/ios/App
+        run: |
+          set -o pipefail
+          ID=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print([x for k in sorted(d) if 'iOS' in k for x in d[k] if x['name'].startswith('iPhone')][-1]['udid'])")
+          xcrun simctl list devices | grep "$ID"
+          xcrun simctl bootstatus "$ID" -b > /dev/null
+          xcodebuild -workspace App.xcworkspace -scheme App -configuration Debug -destination "id=$ID" -derivedDataPath build -resultBundlePath testes.xcresult -parallel-testing-enabled NO test | grep -E "error|Test Case|VOZ:|FALA:|SOM:|TEST|Executed|skipped"
+      - name: Fotos das telas
+        if: always() && matrix.tarefa == 'teste'
+        working-directory: mandarim-app/frontend/ios/App
+        run: xcrun xcresulttool export attachments --path testes.xcresult --output-path fotos || true
+      - uses: actions/upload-artifact@v4
+        if: always() && matrix.tarefa == 'teste'
+        with:
+          name: fotos-iphone
+          path: mandarim-app/frontend/ios/App/fotos

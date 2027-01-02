@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { noIPhone, ponte } from "./ponte.js";
 
 const KEY = "mandarim_v2";
 
@@ -77,6 +78,6 @@ export function concluirLicao(id, estrelas, onde = "feitas") { estado[onde] = { 
 export function ajustarForca(h, ok) { estado.forca = { ...estado.forca, [h]: Math.max(0, Math.min(5, (estado.forca[h] || 0) + (ok ? 1 : -1))) }; salvar(); }
 export function definir(parcial) { estado = { ...estado, ...parcial }; salvar(); }
 export const preferir = (parcial) => definir({ prefs: { ...estado.prefs, ...parcial } });
-export function vibrar(ms = 15) { if (estado.prefs.vibrar && navigator.vibrate) navigator.vibrate(ms); }
+export function vibrar(ms = 15) { if (!estado.prefs.vibrar) return; if (noIPhone) ponte.vibrar({ ms }).catch(() => {}); else navigator.vibrate?.(ms); }
 /** Apaga o progresso; nome, foto, meta, preferências e lembrete continuam. */
 export function reiniciar() { const { nome, foto, meta, prefs, lembrete } = estado; estado = { ...inicial(), boasVindas: true, nome, foto, meta, prefs, lembrete }; salvar(); }

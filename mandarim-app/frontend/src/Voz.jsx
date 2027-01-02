@@ -1,16 +1,17 @@
-// Voz do app: a do Android em mandarim (padrão) ou a gravada, com velocidade, tom e instalação.
+// Voz do app: a do celular em mandarim (padrão) ou a gravada, com velocidade, tom e instalação.
 import { useEffect, useState } from "react";
 import { preferir, useEstado } from "./store.js";
 import { abrirAjustesDeVoz, conferirVoz, falar, instalarVoz, useVoz } from "./tts.js";
+import { noIPhone, SISTEMA } from "./ponte.js";
 import { Deslizador, Icone } from "./pecas.jsx";
 
 const TEXTOS = {
-  verificando: ["Conferindo a voz do Android…", ""],
-  instalada: ["Voz do Android em mandarim pronta", "Funciona sem internet."],
-  internet: ["Voz do Android em mandarim, só com internet", "Para usar sem internet, instale o pacote de voz. Sem conexão, o app usa a voz gravada."],
+  verificando: [`Conferindo a voz do ${SISTEMA}…`, ""],
+  instalada: [`Voz do ${SISTEMA} em mandarim pronta`, "Funciona sem internet."],
+  internet: [`Voz do ${SISTEMA} em mandarim, só com internet`, "Para usar sem internet, instale o pacote de voz. Sem conexão, o app usa a voz gravada."],
   baixar: ["Falta baixar a voz em mandarim", "Ligue a internet do celular e toque em Instalar. Até lá, o app usa a voz gravada."],
-  ausente: ["Este celular ainda não tem voz em mandarim", "Toque em Instalar e baixe Chinês (China). Até lá, o app usa a voz gravada."],
-  "sem-android": ["Usando a voz gravada", "A voz do Android só existe no aplicativo instalado no celular."],
+  ausente: ["Este celular ainda não tem voz em mandarim", noIPhone ? "Até baixar uma nos Ajustes, o app usa a voz gravada." : "Toque em Instalar e baixe Chinês (China). Até lá, o app usa a voz gravada."],
+  "sem-celular": ["Usando a voz gravada", "A voz do celular só existe no aplicativo instalado no celular."],
 };
 export const faltaVoz = (v) => v.situacao === "ausente" || v.situacao === "baixar";
 const TESTE = "你好！很高兴认识你。我们一起学中文吧！";
@@ -26,9 +27,12 @@ function pessoas(vozes) {
   return [...m.values()].filter((v) => v.instalada);
 }
 
+const CaminhoNoIPhone = () => <p className="mini">No iPhone, abra <b>Ajustes, Acessibilidade, Conteúdo Falado, Vozes, Chinês</b> e baixe uma voz da China continental marcada como Aprimorada ou Premium. O nome do menu muda um pouco conforme a versão do iOS.</p>;
+
 export function BotoesInstalar() {
   const [erro, setErro] = useState("");
   const abrir = (f) => f().then(() => setErro("")).catch(() => setErro("Não achei essa tela neste celular. Abra as configurações do Android e procure por “conversão de texto em voz”."));
+  if (noIPhone) return <CaminhoNoIPhone />;
   return (
     <>
       <div className="acoes">
@@ -52,7 +56,7 @@ function Controle({ rotulo, min, max, valor, aoMudar, de, ate }) {
 export default function Voz() {
   const v = useVoz(), { prefs } = useEstado();
   const [titulo, desc] = TEXTOS[v.situacao] || TEXTOS.ausente;
-  const android = prefs.voz !== "gravada" && v.situacao !== "sem-android";
+  const doCelular = prefs.voz !== "gravada" && v.situacao !== "sem-celular";
   const opcoes = pessoas(v.vozes);
   const escolhida = opcoes.some((x) => x.id === prefs.vozId) ? prefs.vozId : "";
   useEffect(() => { conferirVoz(); }, []);
@@ -64,30 +68,31 @@ export default function Voz() {
       {(faltaVoz(v) || v.situacao === "internet") && (
         <>
           <BotoesInstalar />
-          <details><summary>Passo a passo</summary>
+          {!noIPhone && <details><summary>Passo a passo</summary>
             <ol className="passos">
               <li>Conecte o celular à internet e toque em <b>Instalar voz</b>.</li>
               <li>Na lista de idiomas, toque em <b>Chinês (China)</b> ou <b lang="zh">中文（中国）</b> e baixe.</li>
               <li>Volte para o app: ele reconhece a voz sozinho.</li>
               <li>Se a lista não tiver chinês, toque em <b>Ajustes de voz</b> e escolha o motor do Google (Reconhecimento e síntese de voz do Google).</li>
             </ol>
-          </details>
+          </details>}
         </>
       )}
-      {v.situacao !== "sem-android" && (
+      {noIPhone && v.situacao === "instalada" && <details><summary>Quer uma voz mais natural?</summary><CaminhoNoIPhone /></details>}
+      {v.situacao !== "sem-celular" && (
         <div className="chips" role="radiogroup" aria-label="Qual voz usar">
-          {[["android", "Voz do Android"], ["gravada", "Voz gravada"]].map(([id, n]) => <button type="button" key={id} role="radio" aria-checked={(prefs.voz === "gravada") === (id === "gravada")} className={"chip" + ((prefs.voz === "gravada") === (id === "gravada") ? " on" : "")} onClick={() => mudar({ voz: id })}>{n}</button>)}
+          {[["android", `Voz do ${SISTEMA}`], ["gravada", "Voz gravada"]].map(([id, n]) => <button type="button" key={id} role="radio" aria-checked={(prefs.voz === "gravada") === (id === "gravada")} className={"chip" + ((prefs.voz === "gravada") === (id === "gravada") ? " on" : "")} onClick={() => mudar({ voz: id })}>{n}</button>)}
         </div>
       )}
-      {android && opcoes.length > 1 && (
+      {doCelular && opcoes.length > 1 && (
         <>
           <b className="mt">Quem fala</b>
           <div className="chips" role="radiogroup" aria-label="Quem fala">
-            {[{ id: "" }, ...opcoes].map((x, i) => <button type="button" key={x.id} role="radio" aria-checked={escolhida === x.id} className={"chip" + (escolhida === x.id ? " on" : "")} onClick={async () => { preferir({ vozId: x.id }); await conferirVoz(); falar(TESTE); }}>{i ? `Voz ${i}` : "Padrão do Android"}{x.internet ? " (internet)" : ""}</button>)}
+            {[{ id: "" }, ...opcoes].map((x, i) => <button type="button" key={x.id} role="radio" aria-checked={escolhida === x.id} className={"chip" + (escolhida === x.id ? " on" : "")} onClick={async () => { preferir({ vozId: x.id }); await conferirVoz(); falar(TESTE); }}>{i ? x.nome || `Voz ${i}` : `Padrão do ${SISTEMA}`}{x.internet ? " (internet)" : ""}</button>)}
           </div>
         </>
       )}
-      {android && (
+      {doCelular && (
         <>
           <Controle rotulo="Velocidade" min="0.5" max="1.3" valor={prefs.velocidade} aoMudar={(x) => preferir({ velocidade: x })} de="mais devagar" ate="mais rápida" />
           <Controle rotulo="Tom da voz" min="0.7" max="1.3" valor={prefs.tom} aoMudar={(x) => preferir({ tom: x })} de="mais grave" ate="mais aguda" />
@@ -95,7 +100,7 @@ export default function Voz() {
       )}
       <div className="acoes">
         <button type="button" className="btn-c" onClick={() => falar(TESTE)}><Icone nome="som" /><span>Testar a voz</span></button>
-        {android && (prefs.velocidade !== 0.9 || prefs.tom !== 1 || prefs.vozId) && <button type="button" className="btn-c" onClick={async () => { preferir({ velocidade: 0.9, tom: 1, vozId: "" }); await conferirVoz(); }}><Icone nome="repetir" /><span>Voltar ao padrão</span></button>}
+        {doCelular && (prefs.velocidade !== 0.9 || prefs.tom !== 1 || prefs.vozId) && <button type="button" className="btn-c" onClick={async () => { preferir({ velocidade: 0.9, tom: 1, vozId: "" }); await conferirVoz(); }}><Icone nome="repetir" /><span>Voltar ao padrão</span></button>}
       </div>
     </section>
   );

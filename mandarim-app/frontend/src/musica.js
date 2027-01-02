@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { noIPhone } from "./ponte.js";
 
 // Faixas originais (compostas para o app, sem direitos de terceiros).
 export const FAIXAS = [
@@ -18,7 +19,15 @@ let st = { atual: salvo.atual || null, escondida: true, tocando: false, vol: sal
 let duckAtivo = false, urlAtual = null, voltar = false;
 const ouvintes = new Set();
 const emitir = () => { localStorage.setItem(KEY, JSON.stringify({ atual: st.atual, vol: st.vol, aleatorio: st.aleatorio })); ouvintes.forEach((f) => f({ ...st })); };
-const aplicarVol = () => { audio.volume = Math.max(0, Math.min(1, st.vol * (duckAtivo ? 0.35 : 1))); };
+// No iPhone o volume do <audio> não muda: a música passa por um controle próprio, criado no primeiro toque.
+let som = null, ganho = null;
+function ligarGanho() {
+  const C = window.AudioContext || window.webkitAudioContext;
+  if (!noIPhone || !C) return;
+  if (!ganho) { som = new C(); ganho = som.createGain(); som.createMediaElementSource(audio).connect(ganho); ganho.connect(som.destination); aplicarVol(); }
+  if (som.state !== "running") som.resume().catch(() => {});
+}
+const aplicarVol = () => { const v = Math.max(0, Math.min(1, st.vol * (duckAtivo ? 0.35 : 1))); if (ganho) ganho.gain.value = v; else audio.volume = v; };
 aplicarVol();
 
 // ---- músicas do próprio usuário (ficam só no aparelho, em IndexedDB) ----
@@ -46,6 +55,7 @@ export function tocar(id) {
     if (f.blob) { urlAtual = URL.createObjectURL(f.blob); audio.src = urlAtual; } else audio.src = f.arq;
     st.atual = id;
   }
+  ligarGanho();
   audio.play().then(() => { st.tocando = true; st.escondida = false; emitir(); }).catch(() => { st.tocando = false; emitir(); });
 }
 export function pausar() { audio.pause(); st.tocando = false; emitir(); }
@@ -65,7 +75,7 @@ export function duck(on) { duckAtivo = on; aplicarVol(); }
 audio.addEventListener("ended", proxima);
 document.addEventListener("visibilitychange", () => {
   if (document.hidden) { voltar = st.tocando; if (st.tocando) audio.pause(); }
-  else if (voltar) { audio.play().catch(() => {}); voltar = false; }
+  else if (voltar) { ligarGanho(); audio.play().catch(() => {}); voltar = false; }
 });
 carregarUsuario();
 

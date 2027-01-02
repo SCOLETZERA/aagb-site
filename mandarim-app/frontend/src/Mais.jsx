@@ -1,4 +1,5 @@
 // Mais: as outras partes do app, recursos recomendados e créditos.
+import { SISTEMA } from "./ponte.js";
 import { ComZh, Icone, Tela } from "./pecas.jsx";
 
 const ITENS = [
@@ -76,7 +77,7 @@ export function Sobre({ aoVoltar }) {
           <li><b>Frases de exemplo:</b> hsk-sentences-audio (CC BY-SA 4.0). Mais de 200 foram reescritas aqui para soar mais naturais. As marcadas como tradução automática podem ter falhas.</li>
           <li><b>Frequência das palavras:</b> langle. <b>Radicais e traços:</b> Unihan, hanzi e cjk-decomp (MIT).</li>
           <li><b>Ordem dos traços:</b> Make Me a Hanzi e hanzi-writer-data (Arphic Public License) e hanzi-writer (MIT).</li>
-          <li><b>Voz:</b> a do próprio Android. A voz gravada de reserva usa o modelo Baker (matcha-icefall-zh-baker, sherpa-onnx), só para uso não comercial.</li>
+          <li><b>Voz:</b> a do próprio {SISTEMA}. A voz gravada de reserva usa o modelo Baker (matcha-icefall-zh-baker, sherpa-onnx), só para uso não comercial.</li>
           <li><b>Letras:</b> Source Sans 3 e Playfair Display (OFL). <b>Músicas:</b> composições originais.</li>
         </ul>
       </section>

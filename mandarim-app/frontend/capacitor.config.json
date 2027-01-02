@@ -1,0 +1,9 @@
+{
+  "appId": "com.mandarim.app",
+  "appName": "Mandarim",
+  "webDir": "dist",
+  "loggingBehavior": "none",
+  "server": { "androidScheme": "https", "cleartext": false },
+  "android": { "allowMixedContent": false, "webContentsDebuggingEnabled": false },
+  "ios": { "contentInset": "never", "backgroundColor": "#cbb3c9", "webContentsDebuggingEnabled": false }
+}

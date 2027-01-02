@@ -7,7 +7,7 @@ import { ehHanzi, soLetras } from "./pinyin.js";
 import { adicionar, chave, remover, useCartoes } from "./cartoes.js";
 import { abrirEscrita, abrirVerbete } from "./abertos.js";
 import { cumprir, definir, ler, vibrar } from "./store.js";
-import { escutar, falar, temMicrofone } from "./tts.js";
+import { erroDaEscuta, escutar, falar, temMicrofone } from "./tts.js";
 import { Carregando, Hz, Icone, Janela, Ouvir, Py, Selo, Tela, Vazio } from "./pecas.jsx";
 import { ComoLembrar } from "./Memoria.jsx";
 import { ComoSeLe, Ilustra } from "./Som.jsx";
@@ -53,7 +53,7 @@ export function LinhaVerbete({ v, direita, aoAbrir }) {
   );
 }
 
-/** Pede para a pessoa falar e compara com a palavra (usa a digitação por voz do Android). */
+/** Pede para a pessoa falar e compara com a palavra (usa o reconhecimento de voz do celular). */
 function Falar({ h, p }) {
   const [r, setR] = useState(null);
   async function ouvir() {
@@ -66,7 +66,7 @@ function Falar({ h, p }) {
       const certo = textos.some((t) => t.includes(h)), perto = !certo && textos.some((t) => som(t).includes(alvo));
       vibrar(certo ? 20 : 40); cumprir("som");
       setR({ certo, perto, texto: textos[0] });
-    } catch (e) { setR({ erro: e?.code === "SEM_RECONHECIMENTO" ? "Este celular não tem a digitação por voz do Google. Instale ou ative o app Google para usar." : "Não consegui ouvir agora. Confira a internet e a permissão do microfone." }); }
+    } catch (e) { setR({ erro: erroDaEscuta(e) }); }
   }
   return (
     <>
