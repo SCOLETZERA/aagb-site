@@ -4,7 +4,7 @@ import { buscar, resumo, useCaracteres, useDicionario, verbete, verbetes } from 
 import { RADICAIS, radical } from "./radicais.js";
 import { abrirVerbete } from "./abertos.js";
 import { definir, useEstado } from "./store.js";
-import { erroDaEscuta, escutar, temMicrofone } from "./tts.js";
+import { escutar, temMicrofone } from "./tts.js";
 import { LinhaVerbete } from "./Verbete.jsx";
 import Desenho from "./Desenho.jsx";
 import { Abas, CampoBusca, Carregando, ComZh, Hz, Icone, Py, Tela, Vazio } from "./pecas.jsx";
@@ -103,7 +103,7 @@ function Busca() {
   async function porVoz() {
     setAviso("");
     try { const t = await escutar("Fale em chinês"); if (t.length) { setCampo(t[0]); setQ(t[0]); } }
-    catch (e) { setAviso(erroDaEscuta(e)); }
+    catch (e) { setAviso(e?.code === "SEM_RECONHECIMENTO" ? "Este celular não tem a digitação por voz do Google. Instale ou ative o app Google para usar." : "Não consegui ouvir agora. Confira a internet e a permissão do microfone."); }
   }
   const recentes = pronto ? s.buscas.slice(0, 8).map((h) => verbete(h)).filter(Boolean) : [];
   return (

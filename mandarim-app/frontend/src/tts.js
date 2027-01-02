@@ -1,20 +1,22 @@
-// Voz do app, nesta ordem: 1) voz do próprio celular (Android ou iPhone) em mandarim; 2) voz gravada que vem no app;
+// Voz do app, nesta ordem: 1) voz do próprio Android em mandarim; 2) voz gravada que vem no app;
 // 3) voz gravada palavra por palavra (ou sílaba por sílaba, pelo pinyin), para o que não tem gravação própria.
 import { useEffect, useState } from "react";
-import { noCelular, noIPhone, ponte } from "./ponte.js";
+import { Capacitor, registerPlugin } from "@capacitor/core";
 import { duck } from "./musica.js";
 import { ler } from "./store.js";
 import { HOMOFONOS } from "./homofonos.js";
 import { alinhar, ehHanzi, semTom, tomDe } from "./pinyin.js";
 
+const noAndroid = Capacitor.isPluginAvailable("VozAndroid");
+const VozAndroid = registerPlugin("VozAndroid");
 
 let manifesto = {};
 const carga = fetch("audio/manifest.json").then((r) => r.json()).then((m) => { manifesto = m; }).catch(() => {});
 
-// ---------------------------------------------------------------- situação da voz do celular
+// ---------------------------------------------------------------- situação da voz do Android
 
-// situacao: verificando | instalada | internet | baixar | ausente | sem-celular (navegador)
-let estadoVoz = { situacao: noCelular ? "verificando" : "sem-celular", vozes: [], atual: "", motorNome: "" };
+// situacao: verificando | instalada | internet | baixar | ausente | sem-android (navegador)
+let estadoVoz = { situacao: noAndroid ? "verificando" : "sem-android", vozes: [], atual: "", motorNome: "" };
 const ouvintes = new Set();
 // Depois de uma falha, usa a gravada por 10 s em vez de esperar de novo; se continuar falhando, por até 1 minuto.
 let semRespostaAte = 0, falhas = 0;
@@ -22,24 +24,24 @@ let semRespostaAte = 0, falhas = 0;
 function emitir(novo) { estadoVoz = { ...estadoVoz, ...novo }; ouvintes.forEach((f) => f(estadoVoz)); }
 
 export async function conferirVoz(recarregar = false) {
-  if (!noCelular) return estadoVoz;
+  if (!noAndroid) return estadoVoz;
   const antes = estadoVoz.situacao;
-  try { emitir(await ponte.estado({ voz: ler().prefs.vozId, recarregar })); }
+  try { emitir(await VozAndroid.estado({ voz: ler().prefs.vozId, recarregar })); }
   catch { emitir({ situacao: "ausente", vozes: [], atual: "" }); }
   if (estadoVoz.situacao !== antes) semRespostaAte = falhas = 0;
   return estadoVoz;
 }
 const primeiraConferencia = conferirVoz();
-if (noCelular) {
-  ponte.addListener("mudou", () => conferirVoz());
+if (noAndroid) {
+  VozAndroid.addListener("mudou", () => conferirVoz());
   // Enquanto o Android baixa a voz, confere de tempos em tempos.
   setInterval(() => { if (estadoVoz.situacao === "baixar" && !document.hidden) conferirVoz(); }, 15000);
 }
 
-// Enquanto lê, o celular avisa em que palavra está (só para quem pediu, pela chave).
+// Enquanto lê, o Android avisa em que palavra está (só para quem pediu, pela chave).
 const avisosDePalavra = new Map();
 let ultimaChave = 0;
-if (noCelular) ponte.addListener("palavra", ({ chave, inicio, fim }) => avisosDePalavra.get(chave)?.(inicio, fim));
+if (noAndroid) VozAndroid.addListener("palavra", ({ chave, inicio, fim }) => avisosDePalavra.get(chave)?.(inicio, fim));
 
 export function useVoz() {
   const [v, setV] = useState(estadoVoz);
@@ -47,10 +49,10 @@ export function useVoz() {
   return v;
 }
 
-export const instalarVoz = () => ponte.instalar();
-export const abrirAjustesDeVoz = () => ponte.ajustes();
+export const instalarVoz = () => VozAndroid.instalar();
+export const abrirAjustesDeVoz = () => VozAndroid.ajustes();
 
-const usaCelular = () => noCelular && ler().prefs.voz !== "gravada" && Date.now() > semRespostaAte
+const usaAndroid = () => noAndroid && ler().prefs.voz !== "gravada" && Date.now() > semRespostaAte
   && ["instalada", "internet", "baixar"].includes(estadoVoz.situacao);
 
 // ---------------------------------------------------------------- voz gravada
@@ -108,13 +110,13 @@ async function dizer(texto, { lento = false, pinyin = "", ritmo = 1, aoPalavra =
   const dito = (pinyin && HOMOFONOS[`${texto} ${pinyin.toLowerCase()}`]) || texto;
   await Promise.race([primeiraConferencia, esperar(1500)]);
   if (!valendo()) return false;
-  if (usaCelular()) {
+  if (usaAndroid()) {
     const p = ler().prefs;
     const chave = aoPalavra ? `p${++ultimaChave}` : "";
     if (chave) avisosDePalavra.set(chave, aoPalavra);
     try {
       const velocidade = Math.max(0.3, Math.min(2, p.velocidade * (lento ? 0.6 : 1) * ritmo));
-      const r = await ponte.falar({ texto: dito, velocidade, tom: p.tom, voz: p.vozId, chave });
+      const r = await VozAndroid.falar({ texto: dito, velocidade, tom: p.tom, voz: p.vozId, chave });
       falhas = 0;
       return r.ateOFim && valendo();
     } catch {
@@ -157,20 +159,14 @@ export function calar() {
   turno++;
   pausarGravacao();
   duck(false);
-  if (noCelular) ponte.parar().catch(() => {});
+  if (noAndroid) VozAndroid.parar().catch(() => {});
 }
 
-// ---------------------------------------------------------------- microfone (reconhecimento de voz do celular)
+// ---------------------------------------------------------------- microfone (digitação por voz do Android)
 
-export const temMicrofone = noCelular;
-/** Abre a escuta em chinês. Devolve a lista de textos entendidos (vazia se a pessoa cancelar). */
+export const temMicrofone = noAndroid;
+/** Abre a escuta do Android em chinês. Devolve a lista de textos entendidos (vazia se a pessoa cancelar). */
 export async function escutar(aviso = "") {
   calar();
-  return (await ponte.ouvir({ aviso })).textos;
+  return (await VozAndroid.ouvir({ aviso })).textos;
 }
-/** O que dizer quando a escuta falha. */
-export const erroDaEscuta = (e) => ({
-  SEM_RECONHECIMENTO: noIPhone ? "Este iPhone não reconhece fala em chinês." : "Este celular não tem a digitação por voz do Google. Instale ou ative o app Google para usar.",
-  SEM_PERMISSAO: "Permita o microfone e o reconhecimento de fala em Ajustes, Mandarim.",
-  SEM_INTERNET: "O reconhecimento de fala precisa de internet agora. Conecte e tente de novo.",
-}[e?.code] || "Não consegui ouvir agora. Confira a internet e a permissão do microfone.");

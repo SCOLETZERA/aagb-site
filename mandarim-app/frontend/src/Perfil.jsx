@@ -5,7 +5,6 @@ import { definir, preferir, useEstado } from "./store.js";
 import { configurarLembrete } from "./notif.js";
 import { etapasFeitas, palavrasAprendidas } from "./progresso.js";
 import Voz from "./Voz.jsx";
-import { SISTEMA } from "./ponte.js";
 import { Icone, Interruptor, Tela } from "./pecas.jsx";
 
 async function prepararFoto(arquivo) {
@@ -50,7 +49,7 @@ export default function Perfil({ aoVoltar, pedirReset }) {
   async function lembrete(ativo, hora) {
     const ok = await configurarLembrete(ativo, hora);
     definir({ lembrete: { ativo: ativo && ok, hora } });
-    setAviso(ativo && !ok ? `Não foi possível ativar: permita as notificações do app nas configurações do ${SISTEMA}.` : "");
+    setAviso(ativo && !ok ? "Não foi possível ativar: permita as notificações do app nas configurações do Android." : "");
   }
   return (
     <Tela titulo="Perfil e voz" aoVoltar={aoVoltar}>
